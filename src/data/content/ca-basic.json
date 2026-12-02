@@ -1246,6 +1246,97 @@
         }
       ],
       "file": "content/basic/B-005/B-005-013.md"
+    },
+    "B-006-001": {
+      "title": "Transmission lines and characteristic impedance",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The transmission line</strong> (feed line) carries RF between your transceiver and\nyour antenna.</p>\n<p><strong>Characteristic impedance (Z₀)</strong> is a property of the line&#39;s <strong>construction</strong>:\nthe <strong>size and spacing of its conductors</strong> and the insulation between them. It\ndoes <strong>not</strong> depend on the line&#39;s length, the frequency, or what&#39;s connected\nat the end. Cut a 52 Ω line in half and each piece is still <strong>52 Ω</strong>.</p>\n<ul>\n<li><strong>Coax:</strong> Z₀ depends on the <strong>ratio of the shield&#39;s diameter to the centre\nconductor&#39;s diameter</strong>, so thick and thin cables can both be 50 Ω.</li>\n<li><strong>Open-wire line:</strong> Z₀ depends on the <strong>conductor diameter and the spacing\nbetween conductor centres</strong>.</li>\n</ul>\n<p><strong>Matching the load.</strong> A line ending in a resistance <strong>equal to its Z₀</strong> (50 Ω\non 50 Ω coax) absorbs all the power. If the load is very different, the\nimpedance measured at the input <strong>depends on the line&#39;s length</strong>.</p>\n<p><strong>Velocity factor</strong> (how fast signals travel in the line compared with free\nspace) depends mostly on the <strong>dielectric</strong> (insulating material).</p>\n<p><strong>Coax can be buried directly</strong> in the ground for some distance; parallel\nlines can&#39;t.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-001.md"
+    },
+    "B-006-002": {
+      "title": "Types of line and baluns",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Line types.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Line</th>\n<th>Built as</th>\n<th>Balanced?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Coaxial cable</strong></td>\n<td>centre wire, insulation, then a metal shield over it</td>\n<td><strong>unbalanced</strong>: the shield is the grounded conductor</td>\n</tr>\n<tr>\n<td><strong>Window line</strong></td>\n<td>two wires <strong>side by side in insulating material</strong>, with &quot;windows&quot; cut out</td>\n<td>balanced</td>\n</tr>\n<tr>\n<td><strong>Open-wire line</strong></td>\n<td>two wires held a fixed distance apart by <strong>insulated spreaders (rods)</strong></td>\n<td>balanced</td>\n</tr>\n</tbody></table>\n<p>A <strong>balanced line</strong> is <strong>two parallel wires</strong>, neither one grounded. A line is\n<strong>unbalanced</strong> when <strong>one conductor is grounded</strong>, as coax&#39;s shield is.</p>\n<p><strong>The balun</strong> (&quot;<strong>bal</strong>anced to <strong>un</strong>balanced&quot;) <strong>connects balanced and\nunbalanced parts of a system</strong>:</p>\n<ul>\n<li>Feeding a <strong>dipole</strong> (balanced) with <strong>coax</strong> (unbalanced): put the balun\n<strong>between the coax and the antenna</strong>.</li>\n<li>Joining <strong>coax to window line</strong>: use a balun.</li>\n<li>If your tuner has only an unbalanced (coax) output and you want window line:\nuse a balun <strong>between the tuner and the line</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-002.md"
+    },
+    "B-006-003": {
+      "title": "Coax in practice and connectors",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Why most stations use coax.</strong> Coax <strong>works in a wide variety of settings</strong>.\nIts field stays inside the shield, so it can run <strong>along metal fences</strong>,\nthrough walls and in <strong>icy weather</strong> without trouble. Parallel lines (twin-lead,\nwindow, open-wire) are upset by nearby metal and ice.</p>\n<p><strong>Coax construction.</strong></p>\n<ul>\n<li><strong>Foam dielectric:</strong> <strong>lower loss</strong>.</li>\n<li><strong>Solid dielectric:</strong> sturdier. It&#39;s preferred when winding coax tightly on a\nferrite core for a choke, because the centre conductor can&#39;t migrate and\nshort.</li>\n<li>A <strong>solid shield</strong> gives the best shielding.</li>\n</ul>\n<p><strong>Connectors.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Connector</th>\n<th>Typical use</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>PL-259 (&quot;UHF&quot;)</strong></td>\n<td>HF transceivers, often on RG-213</td>\n</tr>\n<tr>\n<td><strong>SMA</strong></td>\n<td>small connector on modern hand-helds</td>\n</tr>\n<tr>\n<td><strong>BNC</strong></td>\n<td>low-power radios and test instruments, quick bayonet lock</td>\n</tr>\n<tr>\n<td><strong>N</strong></td>\n<td><strong>moisture-resistant</strong>, good for outdoor and VHF/UHF use</td>\n</tr>\n</tbody></table>\n<p><strong>Maintenance:</strong> clean and tighten connectors regularly to keep <strong>contact\nresistance low</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-003.md"
+    },
+    "B-006-004": {
+      "title": "Transmission line loss",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Every feed line wastes some power.</strong> Loss is stated in <strong>decibels per unit\nlength</strong> (for example, dB per 100 m).</p>\n<p><strong>Loss goes up with:</strong></p>\n<ul>\n<li><strong>Length.</strong> Twice as long means <strong>twice the loss in dB</strong> (+100%). If 15 m of\ncable will do, don&#39;t use 60 m: <strong>cut off the extra</strong>. Coiling it doesn&#39;t help.</li>\n<li><strong>Frequency.</strong> Loss <strong>rises with frequency</strong> because of losses inside the\nline. Thin <strong>RG-58</strong> is fine on HF but very lossy at <strong>70 cm</strong>.</li>\n<li><strong>Thinner cable.</strong> Switching from RG-213 to the thinner RG-58 means <strong>less\npower reaches the antenna</strong>.</li>\n</ul>\n<p><strong>Open-wire line</strong> has the <strong>lowest loss on HF</strong>, and it can run at <strong>high SWR\nwithout excessive loss</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-004.md"
+    },
+    "B-006-005": {
+      "title": "SWR and standing waves",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Standing waves.</strong> If the antenna&#39;s impedance <strong>doesn&#39;t match</strong> the line&#39;s\nimpedance, some power is reflected back down the line. Forward and reflected\nwaves combine into <strong>standing waves</strong>, and <strong>less RF energy is transferred to\nthe antenna</strong>.</p>\n<p><strong>SWR (standing wave ratio)</strong> measures this. An SWR meter works it out from the\n<strong>forward and reflected voltage</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>SWR</th>\n<th>Meaning</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>1:1</strong></td>\n<td>perfect match</td>\n</tr>\n<tr>\n<td><strong>under 1.5:1</strong></td>\n<td>a fairly good match</td>\n</tr>\n<tr>\n<td><strong>very high</strong></td>\n<td>look for an <strong>open or short circuit</strong> in the antenna system</td>\n</tr>\n<tr>\n<td><strong>jumping around</strong></td>\n<td>look for an <strong>intermittent connection</strong></td>\n</tr>\n</tbody></table>\n<p><strong>Main effect of high SWR:</strong> <strong>more loss in the transmission line</strong>.</p>\n<p><strong>Line loss can hide a mismatch.</strong> Loss weakens the reflected wave before it\ngets back to the meter, so a lossy line <strong>reads a lower SWR</strong> than the antenna\nreally has.</p>\n<p><strong>Antenna analyzer.</strong> It shows <strong>SWR over a range of frequencies</strong>, which is\nhandy for <strong>trimming an antenna to length</strong>. It doesn&#39;t measure gain or\nradiation pattern.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-005.md"
+    },
+    "B-006-006": {
+      "title": "Impedance matching and antenna tuners",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Maximum power transfer.</strong> With purely resistive impedances, a load takes the\nmost power when its <strong>impedance equals the source impedance</strong>.</p>\n<p><strong>Solid-state rigs protect themselves.</strong> Modern solid-state transceivers\n<strong>automatically reduce power</strong> when they see a large mismatch. An <strong>antenna\ntuner</strong> lets them <strong>deliver full rated power</strong> into a mismatched antenna\nsystem.</p>\n<p><strong>How a tuner works.</strong> It <strong>adds inductive or capacitive reactance</strong> to\ntransform the antenna system&#39;s impedance into what the radio wants. A tuner\nat the radio matches the radio to the line, but the line itself still has the\nmismatch and its losses. To <strong>cut line losses</strong>, match <strong>where the line meets\nthe antenna</strong>, for example with a tuner at the feed point.</p>\n<p><strong>Once the antenna is matched to the line,</strong> the <strong>line&#39;s length doesn&#39;t affect\nthe match</strong>.</p>\n<p><strong>Transformers for matching</strong> work over a <strong>wide bandwidth</strong>. Impedance ratios:</p>\n<ul>\n<li>An end-fed half-wave antenna has a very high feed impedance, so it needs a\nstep-down <strong>transformer</strong> to 50 Ω.</li>\n<li>50 Ω coax to a 300 Ω folded dipole: 300 ÷ 50 = <strong>6:1</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-006.md"
+    },
+    "B-006-007": {
+      "title": "Polarization and the isotropic antenna",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Polarization</strong> is the direction of a radio wave&#39;s <strong>electric field compared\nwith the Earth&#39;s surface</strong>:</p>\n<ul>\n<li><strong>Horizontal:</strong> the electric field is <strong>parallel</strong> to the ground.</li>\n<li><strong>Vertical:</strong> the electric field is <strong>perpendicular</strong> to the ground.</li>\n</ul>\n<p>An antenna&#39;s polarization follows the way its <strong>elements are mounted</strong>: a Yagi\nwith horizontal elements is horizontally polarized; a dipole or half-wave\nantenna <strong>mounted vertically</strong> is vertically polarized.</p>\n<p><strong>Match polarizations.</strong> A vertical antenna receives a vertically polarized\nwave <strong>much more strongly</strong> than a horizontal antenna does. VHF mobiles use\nvertical whips, so base stations should use a <strong>vertical ground-plane</strong>\nantenna. A <strong>ground wave</strong> keeps its polarization, so a vertical wave arrives\nvertical.</p>\n<p><strong>The isotropic antenna</strong> is a <strong>hypothetical point source</strong> that radiates\nequally in all directions: its pattern is a <strong>sphere</strong>. It&#39;s used as a\nreference for comparing real antennas.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-007.md"
     }
   },
   "explanations": {
@@ -4055,6 +4146,310 @@
     },
     "B-005-013-010": {
       "html": "<p><strong>Accuracy</strong> is how close the displayed value is to the true value.</p>",
+      "status": "draft"
+    },
+    "B-006-001-001": {
+      "html": "<p>A <strong>transmission line</strong> (feed line) carries the RF between the transceiver and\nthe antenna.</p>",
+      "status": "draft"
+    },
+    "B-006-001-002": {
+      "html": "<p>Characteristic impedance is set by the <strong>physical size and spacing of the\nconductors</strong>, not by length, frequency or load.</p>",
+      "status": "draft"
+    },
+    "B-006-001-003": {
+      "html": "<p>Characteristic impedance doesn&#39;t depend on length, so the shorter piece is\nstill <strong>52 ohms</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-001-004": {
+      "html": "<p>Coax impedance depends on the <strong>ratio of the conductor diameters</strong>, so a thick\nand a thin cable can both be 50 Ω.</p>",
+      "status": "draft"
+    },
+    "B-006-001-005": {
+      "html": "<p><strong>Coaxial cable</strong> has its field contained inside the shield, so it can be\nburied directly for some distance.</p>",
+      "status": "draft"
+    },
+    "B-006-001-006": {
+      "html": "<p>A load <strong>equal to the line&#39;s impedance</strong>, 50 ohms, absorbs all the power with\nno reflection.</p>",
+      "status": "draft"
+    },
+    "B-006-001-007": {
+      "html": "<p>Velocity factor depends mainly on the <strong>dielectric material</strong> between the\nconductors.</p>",
+      "status": "draft"
+    },
+    "B-006-001-008": {
+      "html": "<p>Besides conductor diameter, open-wire impedance depends on the <strong>spacing\nbetween the conductors</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-001-009": {
+      "html": "<p>With a badly mismatched load, the impedance at the input becomes <strong>a value\nthat depends on the line&#39;s length</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-001-010": {
+      "html": "<p>Open-wire line&#39;s impedance depends on the <strong>spacing between the conductor\ncentres and the conductor diameter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-001-011": {
+      "html": "<p>Coax impedance depends on the <strong>ratio of the shield&#39;s diameter to the inner\nconductor&#39;s diameter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-002-001": {
+      "html": "<p>A centre wire inside insulation, covered by a metal shield, is <strong>coaxial\ncable</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-002-002": {
+      "html": "<p>Two wires side by side embedded in insulating material is <strong>window line</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-002-003": {
+      "html": "<p>Two conductors held apart by insulated rods is <strong>open-wire line</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-002-004": {
+      "html": "<p>A balun <strong>connects balanced and unbalanced systems</strong>, such as coax and a\ndipole.</p>",
+      "status": "draft"
+    },
+    "B-006-002-005": {
+      "html": "<p>Install the balun <strong>between the coax and the antenna</strong>, where the unbalanced\nline meets the balanced dipole.</p>",
+      "status": "draft"
+    },
+    "B-006-002-006": {
+      "html": "<p>A line is unbalanced when <strong>one conductor is connected to ground</strong>, like coax&#39;s\nshield.</p>",
+      "status": "draft"
+    },
+    "B-006-002-007": {
+      "html": "<p>A <strong>balun</strong> lets an unbalanced line such as coax feed a balanced antenna.</p>",
+      "status": "draft"
+    },
+    "B-006-002-008": {
+      "html": "<p>Coax is unbalanced and window line is balanced, so join them with a <strong>balun</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-002-009": {
+      "html": "<p>A balanced transmission line is <strong>made of two parallel wires</strong>, neither one\ngrounded.</p>",
+      "status": "draft"
+    },
+    "B-006-002-010": {
+      "html": "<p>A <strong>balun</strong> converts the tuner&#39;s unbalanced output to suit balanced window line.</p>",
+      "status": "draft"
+    },
+    "B-006-002-011": {
+      "html": "<p>Two conductors kept a constant distance apart by insulated spreaders is\n<strong>open-wire line</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-003-001": {
+      "html": "<p><strong>Coaxial cable</strong> keeps its field inside the shield, so a metal fence nearby\ndoesn&#39;t affect it.</p>",
+      "status": "draft"
+    },
+    "B-006-003-002": {
+      "html": "<p>With solid dielectric, the <strong>centre conductor is less likely to move and short</strong>\nwhen the cable is wound tightly on a toroid.</p>",
+      "status": "draft"
+    },
+    "B-006-003-003": {
+      "html": "<p>Coax is <strong>usable in a wide variety of settings</strong>: near metal, in walls,\noutdoors and underground.</p>",
+      "status": "draft"
+    },
+    "B-006-003-004": {
+      "html": "<p>RG-213 for HF usually gets a <strong>PL-259</strong> connector, also called a &quot;UHF&quot;\nconnector.</p>",
+      "status": "draft"
+    },
+    "B-006-003-005": {
+      "html": "<p>Modern hand-helds usually use the small <strong>SMA</strong> connector for their antennas.</p>",
+      "status": "draft"
+    },
+    "B-006-003-006": {
+      "html": "<p>The <strong>N</strong> connector is designed to be moisture-resistant, which suits outdoor\nuse.</p>",
+      "status": "draft"
+    },
+    "B-006-003-007": {
+      "html": "<p>The <strong>BNC</strong> connector, with its quick bayonet lock, is common on low-power\nradios and test gear.</p>",
+      "status": "draft"
+    },
+    "B-006-003-008": {
+      "html": "<p>Cleaning and tightening keeps <strong>contact resistance to a minimum</strong>, avoiding\nlosses and erratic behaviour.</p>",
+      "status": "draft"
+    },
+    "B-006-003-009": {
+      "html": "<p>A <strong>solid shield</strong> gives the best shielding. Braid and foil leave tiny gaps.</p>",
+      "status": "draft"
+    },
+    "B-006-003-010": {
+      "html": "<p><strong>Coaxial cable</strong> isn&#39;t affected by ice on its outside, unlike parallel lines.</p>",
+      "status": "draft"
+    },
+    "B-006-003-011": {
+      "html": "<p>Foam dielectric&#39;s main advantage is <strong>lower loss</strong>: the foam is mostly air,\nwhich wastes less energy.</p>",
+      "status": "draft"
+    },
+    "B-006-004-001": {
+      "html": "<p>At 70 cm, thin RG-58 has <strong>excessive RF loss</strong>, so much of your power never\nreaches the antenna.</p>",
+      "status": "draft"
+    },
+    "B-006-004-002": {
+      "html": "<p>Open-wire line <strong>can run at high SWR without excessive loss</strong>, which makes\nmulti-band antennas practical.</p>",
+      "status": "draft"
+    },
+    "B-006-004-003": {
+      "html": "<p><strong>Shorten the excess cable.</strong> Loss depends on length, so 45 m of extra coax\nwastes power even when coiled up.</p>",
+      "status": "draft"
+    },
+    "B-006-004-004": {
+      "html": "<p>Loss <strong>increases as the line gets longer</strong>. Each metre adds its share.</p>",
+      "status": "draft"
+    },
+    "B-006-004-005": {
+      "html": "<p>Loss <strong>increases with frequency</strong>, which is why thin coax is poor at UHF.</p>",
+      "status": "draft"
+    },
+    "B-006-004-006": {
+      "html": "<p>RG-58 has more loss than RG-213, so <strong>less RF power is radiated</strong> by the\nantenna.</p>",
+      "status": "draft"
+    },
+    "B-006-004-007": {
+      "html": "<p><strong>Open-wire line</strong> has the lowest loss on HF. Its mostly-air insulation\nwastes very little power.</p>",
+      "status": "draft"
+    },
+    "B-006-004-008": {
+      "html": "<p>Line loss is given in <strong>decibels per unit length</strong>, such as dB per 100 m.</p>",
+      "status": "draft"
+    },
+    "B-006-004-009": {
+      "html": "<p>Doubling the length doubles the loss in dB, an <strong>increase of 100%</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-004-010": {
+      "html": "<p>Loss <strong>increases with frequency because of losses inside the line</strong> (in its\nconductors and dielectric).</p>",
+      "status": "draft"
+    },
+    "B-006-005-001": {
+      "html": "<p>An SWR of 1:1 means <strong>the best possible impedance match</strong>: no power is\nreflected.</p>",
+      "status": "draft"
+    },
+    "B-006-005-002": {
+      "html": "<p>An SWR below 1.5:1 means <strong>a fairly good impedance match</strong>, fine for most\noperation.</p>",
+      "status": "draft"
+    },
+    "B-006-005-003": {
+      "html": "<p>Erratic SWR readings usually mean an <strong>intermittent connection</strong> somewhere in\nthe antenna system.</p>",
+      "status": "draft"
+    },
+    "B-006-005-004": {
+      "html": "<p>An <strong>open or short circuit</strong> in the antenna system reflects almost all the\npower, so SWR is high.</p>",
+      "status": "draft"
+    },
+    "B-006-005-005": {
+      "html": "<p>High SWR&#39;s main drawback is <strong>more loss in the transmission line</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-005-006": {
+      "html": "<p>An <strong>antenna analyzer</strong> shows SWR across frequencies, so you can tell whether\nto lengthen or shorten the antenna.</p>",
+      "status": "draft"
+    },
+    "B-006-005-007": {
+      "html": "<p>A mismatch <strong>produces standing waves in the line</strong>, because part of the power\nis reflected.</p>",
+      "status": "draft"
+    },
+    "B-006-005-008": {
+      "html": "<p>Standing waves mean part of the power is reflected, so <strong>less RF energy reaches\nthe antenna</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-005-009": {
+      "html": "<p>An SWR meter compares <strong>forward and reflected voltage</strong> to work out the SWR.</p>",
+      "status": "draft"
+    },
+    "B-006-005-010": {
+      "html": "<p>An antenna analyzer shows the <strong>SWR of the antenna system over a range of\nfrequencies</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-005-011": {
+      "html": "<p>Line loss <strong>lowers the SWR reading</strong>, because the reflected energy is weakened\non its way back to the meter.</p>",
+      "status": "draft"
+    },
+    "B-006-006-001": {
+      "html": "<p>A large <strong>impedance mismatch between the transceiver and the line</strong> makes a\nmodern solid-state rig cut its power to protect itself.</p>",
+      "status": "draft"
+    },
+    "B-006-006-002": {
+      "html": "<p>An antenna tuner <strong>matches the transceiver to a mismatched antenna system</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-006-003": {
+      "html": "<p>A <strong>transformer</strong> can step the EFHW&#39;s very high feed impedance down to suit\n50 Ω coax.</p>",
+      "status": "draft"
+    },
+    "B-006-006-004": {
+      "html": "<p>Maximum power reaches the load when the <strong>load impedance equals the source\nimpedance</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-006-005": {
+      "html": "<p>A tuner at the feed point means the line runs matched, so there&#39;s <strong>less\ntransmission line loss</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-006-006": {
+      "html": "<p>A tuner <strong>adds capacitive or inductive reactance</strong> to cancel and transform the\nmismatch.</p>",
+      "status": "draft"
+    },
+    "B-006-006-007": {
+      "html": "<p>A transformer <strong>can match impedances over a wide bandwidth</strong>, unlike a narrow\ntuned network.</p>",
+      "status": "draft"
+    },
+    "B-006-006-008": {
+      "html": "<p>To cut line losses, match <strong>where the line meets the antenna</strong>, so the whole\nline runs matched.</p>",
+      "status": "draft"
+    },
+    "B-006-006-009": {
+      "html": "<p>Once the antenna is matched to the line, the <strong>line&#39;s length has no effect on\nthe match</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-006-010": {
+      "html": "<p>A tuner <strong>lets the transceiver deliver its rated power</strong> into a mismatched\nantenna system instead of cutting back.</p>",
+      "status": "draft"
+    },
+    "B-006-006-011": {
+      "html": "<p>300 Ω ÷ 50 Ω = 6, so the matching transformer needs a <strong>6:1</strong> impedance ratio.</p>",
+      "status": "draft"
+    },
+    "B-006-007-001": {
+      "html": "<p>Horizontal polarization means the wave&#39;s <strong>electric field is parallel to the\nEarth&#39;s surface</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-007-002": {
+      "html": "<p>Vertical polarization means the wave&#39;s <strong>electric field is perpendicular to the\nEarth&#39;s surface</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-007-003": {
+      "html": "<p>With its elements parallel to the ground, a Yagi is <strong>horizontally</strong>\npolarized.</p>",
+      "status": "draft"
+    },
+    "B-006-007-004": {
+      "html": "<p>A half-wave antenna standing perpendicular to the ground is <strong>vertically</strong>\npolarized.</p>",
+      "status": "draft"
+    },
+    "B-006-007-005": {
+      "html": "<p>Polarization is set by <strong>the electric field&#39;s orientation relative to the\nEarth&#39;s surface</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-007-006": {
+      "html": "<p>An isotropic antenna is <strong>a hypothetical point source</strong> that radiates equally\nin every direction.</p>",
+      "status": "draft"
+    },
+    "B-006-007-007": {
+      "html": "<p>Radiating equally in all directions, an isotropic radiator&#39;s pattern is <strong>a\nsphere</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-007-008": {
+      "html": "<p>Mobile whips are vertical, so use a <strong>vertical ground-plane antenna</strong> to match\ntheir polarization.</p>",
+      "status": "draft"
+    },
+    "B-006-007-009": {
+      "html": "<p>A dipole gives vertical polarization when it&#39;s <strong>mounted vertically</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-007-010": {
+      "html": "<p>A ground wave keeps its polarization, so it arrives <strong>vertically</strong> polarized.</p>",
+      "status": "draft"
+    },
+    "B-006-007-011": {
+      "html": "<p>A matching vertical antenna receives a vertical wave <strong>at higher strength</strong>.\nCross-polarization causes a big loss.</p>",
       "status": "draft"
     }
   }
