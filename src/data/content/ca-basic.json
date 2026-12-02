@@ -1077,6 +1077,97 @@
         }
       ],
       "file": "content/basic/B-004/B-004-006.md"
+    },
+    "B-005-001": {
+      "title": "Metric prefixes and unit conversion",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The prefixes you need:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Prefix</th>\n<th>Symbol</th>\n<th>Factor</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>giga</td>\n<td>G</td>\n<td>1 000 000 000</td>\n</tr>\n<tr>\n<td>mega</td>\n<td>M</td>\n<td>1 000 000</td>\n</tr>\n<tr>\n<td>kilo</td>\n<td>k</td>\n<td>1 000</td>\n</tr>\n<tr>\n<td>milli</td>\n<td>m</td>\n<td>0.001 (1/1 000)</td>\n</tr>\n<tr>\n<td>micro</td>\n<td>µ</td>\n<td>0.000 001</td>\n</tr>\n<tr>\n<td>pico</td>\n<td>p</td>\n<td>0.000 000 000 001</td>\n</tr>\n</tbody></table>\n<p><strong>The trick:</strong> each step in the table (G → M → k → base → m → µ) is a factor\nof <strong>1 000</strong>.</p>\n<ul>\n<li>Going to a <strong>smaller unit</strong> (MHz → kHz), the number gets <strong>bigger</strong>:\n<strong>multiply by 1 000</strong>. 3.525 MHz = 3 525 kHz.</li>\n<li>Going to a <strong>bigger unit</strong> (kHz → MHz, MHz → GHz), the number gets\n<strong>smaller</strong>: <strong>divide by 1 000</strong>. 7040 kHz = 7.040 MHz.</li>\n</ul>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>3000 mA = <strong>3 A</strong>; 500 mW = <strong>0.5 W</strong>; ¼ A = <strong>250 mA</strong>; 2 V = <strong>2000 mV</strong>.</li>\n<li>10 000 µH = <strong>10 mH</strong>.</li>\n<li>1 000 000 pF = <strong>1 µF</strong> (pico to micro is two steps, ÷ 1 000 000).</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-001.md"
+    },
+    "B-005-002": {
+      "title": "Conductors, insulators and resistance",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Conductors</strong> let current flow easily because they have <strong>low resistance</strong>.\nGood conductors: <strong>silver, copper, gold, aluminum</strong>. Of the common choices,\n<strong>copper</strong> is the best.</p>\n<p><strong>Insulators</strong> resist current: <strong>glass, air, porcelain, plastic, mica,\nTeflon</strong>.</p>\n<p><strong>Key terms.</strong></p>\n<ul>\n<li><strong>Current:</strong> the <strong>flow of electric charge</strong>, in amperes.</li>\n<li><strong>Resistance (R):</strong> opposition to current, in ohms. It <strong>changes with\ntemperature</strong>.</li>\n<li><strong>Conductance:</strong> the <strong>inverse of resistance</strong>.</li>\n<li><strong>Voltage drop:</strong> the voltage <strong>lost as current flows through part of a\ncircuit</strong>.</li>\n<li><strong>Polarity:</strong> the <strong>direction of current</strong> (+ and −) in a DC circuit.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-002.md"
+    },
+    "B-005-003": {
+      "title": "Power and circuit faults",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Power</strong> is the <strong>rate at which electrical energy is used</strong>, measured in\n<strong>watts</strong>:</p>\n<p><strong>P = E × I</strong> (watts = volts × amperes)</p>\n<p>A 100 W bulb uses energy faster than a 40 W bulb. A resistor that gets hot\nand burns is <strong>dissipating too much power</strong> for its rating.</p>\n<p><strong>Circuit conditions.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Condition</th>\n<th>What happens</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Closed circuit</strong></td>\n<td>a complete path: current flows. This is <strong>continuity</strong>.</td>\n</tr>\n<tr>\n<td><strong>Open circuit</strong></td>\n<td>a break in the path: <strong>no current</strong></td>\n</tr>\n<tr>\n<td><strong>Short circuit</strong></td>\n<td>a path with almost no resistance: <strong>far too much current</strong>, and fuses blow</td>\n</tr>\n</tbody></table>\n<p>If a supply&#39;s fuse <strong>blows the moment you switch on</strong>, suspect a <strong>short\ncircuit</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-003.md"
+    },
+    "B-005-004": {
+      "title": "Ohm's law",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Ohm&#39;s law</strong> links voltage (E, in volts), current (I, in amperes) and\nresistance (R, in ohms):</p>\n<ul>\n<li><strong>E = I × R</strong> (voltage)</li>\n<li><strong>I = E ÷ R</strong> (current)</li>\n<li><strong>R = E ÷ I</strong> (resistance)</li>\n</ul>\n<p><strong>Triangle trick:</strong> write <strong>E</strong> on top, with <strong>I</strong> and <strong>R</strong> underneath. Cover\nthe one you want: E is I × R; I is E over R; R is E over I.</p>\n<p><strong>Convert milliamperes to amperes first</strong> (÷ 1000).</p>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>0.5 A through 2 Ω: E = 0.5 × 2 = <strong>1 V</strong></li>\n<li>12 V at 0.25 A: R = 12 ÷ 0.25 = <strong>48 Ω</strong></li>\n<li>9 V at 10 mA (0.01 A): R = 9 ÷ 0.01 = <strong>900 Ω</strong></li>\n<li>6 V across 30 Ω: I = 6 ÷ 30 = <strong>0.2 A</strong></li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-004.md"
+    },
+    "B-005-005": {
+      "title": "Series and parallel resistors",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Series</strong> (one after another, a single path):</p>\n<ul>\n<li><strong>R total = R1 + R2 + R3 …</strong></li>\n<li>The total is <strong>greater than any single resistor</strong>.</li>\n<li>Five 10 Ω in series = <strong>50 Ω</strong>; five 24 Ω = <strong>120 Ω</strong>.</li>\n</ul>\n<p><strong>Parallel</strong> (side by side, several paths):</p>\n<ul>\n<li>The total is <strong>less than the smallest resistor</strong>.</li>\n<li><strong>Equal resistors:</strong> R total = <strong>R ÷ number of resistors</strong>. Ten equal\nresistors: R/10; four 68 Ω: 68 ÷ 4 = <strong>17 Ω</strong>.</li>\n<li><strong>Total current = the sum of the branch currents.</strong></li>\n<li>Each branch gets the <strong>same voltage</strong>, so a branch with <strong>half the\nresistance carries twice the current</strong>.</li>\n</ul>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>Four 100 Ω in parallel = 25 Ω. On 12 V: I = 12 ÷ 25 = 0.48 A = <strong>480 mA</strong>.</li>\n<li>Two 1000 Ω in parallel = 500 Ω. On 12 V: I = 12 ÷ 500 = 0.024 A = <strong>24 mA</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-005.md"
+    },
+    "B-005-006": {
+      "title": "Power calculations and resistor ratings",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Three ways to calculate power:</strong></p>\n<ul>\n<li><strong>P = E × I</strong></li>\n<li><strong>P = I² × R</strong></li>\n<li><strong>P = E² ÷ R</strong>. Because voltage is squared, <strong>doubling the voltage\nquadruples the power</strong>.</li>\n</ul>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>12 V at 5 A: <strong>60 W</strong>, so the transformer must be rated for at least 60 W.</li>\n<li>12 V at 500 mA (0.5 A): <strong>6 W</strong>.</li>\n<li>A 12 V, 30 W bulb: I = P ÷ E = 30 ÷ 12 = <strong>2.5 A</strong>.</li>\n<li>Two 10 Ω in series (20 Ω) on 10 V: I = 0.5 A, P = 10 × 0.5 = <strong>5 W</strong>.</li>\n</ul>\n<p><strong>Resistor power ratings.</strong> A resistor&#39;s wattage rating comes from <strong>how much\nheat it can safely get rid of</strong>. Bigger resistors handle <strong>more power</strong>.</p>\n<ul>\n<li>Two equal resistors, in series <strong>or</strong> in parallel, share the power equally,\nso two 1 W resistors can handle <strong>2 W</strong> in total.</li>\n<li>Two 100 Ω in parallel give the <strong>same 50 Ω</strong> as one 50 Ω resistor, with\n<strong>twice the power rating</strong>.</li>\n<li><strong>Dummy load example:</strong> four 200 Ω, 2 W resistors in parallel = <strong>50 Ω and 8\nW</strong>, safely above 5 W.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-006.md"
+    },
+    "B-005-007": {
+      "title": "AC, frequency and wavelength",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Frequency</strong> is the number of <strong>complete cycles per second</strong>, measured in\n<strong>hertz (Hz)</strong>. 60 Hz means <strong>60 cycles per second</strong>. Household power is a\n<strong>sine wave</strong>.</p>\n<p><strong>Audio frequencies</strong> run from about <strong>20 Hz to 20 000 Hz</strong>, the range the\nhuman ear can hear.</p>\n<p><strong>Radio frequency ranges</strong> (for the exam):</p>\n<table>\n<thead>\n<tr>\n<th>Range</th>\n<th>Frequencies</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>MF</td>\n<td>300 kHz – 3 MHz</td>\n</tr>\n<tr>\n<td><strong>HF</strong></td>\n<td><strong>3 – 30 MHz</strong> (so 7125 kHz is HF)</td>\n</tr>\n<tr>\n<td>VHF</td>\n<td>30 – 300 MHz</td>\n</tr>\n</tbody></table>\n<p><strong>Wavelength</strong> is the <strong>distance a wave travels during one cycle</strong>. Frequency\nand wavelength are <strong>inversely related</strong>: <strong>higher frequency, shorter\nwavelength</strong>, and the reverse.</p>\n<p><code>wavelength (m) = 300 ÷ frequency (MHz)</code></p>\n<p><strong>Phase</strong> is the <strong>timing difference</strong> between two waves of the same frequency\nthat don&#39;t start their cycles together.</p>\n<p><strong>Harmonics</strong> are <strong>whole-number multiples</strong> of a fundamental: 4 kHz is the\nsecond harmonic of 2 kHz.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-007.md"
     }
   },
   "explanations": {
@@ -3318,6 +3409,314 @@
     },
     "B-004-006-011": {
       "html": "<p>Red (2), violet (7), then yellow (×10 000): 27 × 10 000 = <strong>270 kilohms</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-001-001": {
+      "html": "<p>kHz is a smaller unit than MHz, so multiply by 1000: 3.525 MHz = <strong>3525 kHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-001-002": {
+      "html": "<p>3000 mA ÷ 1000 = <strong>3 amperes</strong>, since 1000 milliamperes make one ampere.</p>",
+      "status": "draft"
+    },
+    "B-005-001-003": {
+      "html": "<p>&quot;Kilo&quot; means one thousand, so 1 kHz = <strong>1000 Hz</strong>. A kilohertz is a thousand cycles per second.</p>",
+      "status": "draft"
+    },
+    "B-005-001-004": {
+      "html": "<p>Pico to micro is a factor of one million: 1 000 000 pF = <strong>1 µF</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-001-005": {
+      "html": "<p>500 mW ÷ 1000 = <strong>0.5 watts</strong>, since 1000 milliwatts make one watt.</p>",
+      "status": "draft"
+    },
+    "B-005-001-006": {
+      "html": "<p>&quot;Kilo&quot; means one thousand, so a kilohm is <strong>1000 ohms</strong>. For example, 4.7 kΩ is 4700 Ω.</p>",
+      "status": "draft"
+    },
+    "B-005-001-007": {
+      "html": "<p>MHz is the bigger unit, so divide by 1000: 7040 kHz = <strong>7.040 MHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-001-008": {
+      "html": "<p>¼ A = 0.25 A, and 0.25 × 1000 = <strong>250 milliamperes</strong>. Multiply amperes by 1000 to get milliamperes.</p>",
+      "status": "draft"
+    },
+    "B-005-001-009": {
+      "html": "<p>mV is the smaller unit, so multiply by 1000: 2 V = <strong>2000 mV</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-001-010": {
+      "html": "<p>GHz is a bigger unit than MHz, so <strong>divide by 1000</strong>. For example, 2400 MHz =\n2.4 GHz.</p>",
+      "status": "draft"
+    },
+    "B-005-001-011": {
+      "html": "<p>1000 µH = 1 mH, so 10 000 µH ÷ 1000 = <strong>10 millihenries</strong>. Moving to the bigger unit makes the number smaller.</p>",
+      "status": "draft"
+    },
+    "B-005-002-001": {
+      "html": "<p><strong>Gold, silver and aluminum</strong> are all metals and good conductors. Paper, mica\nand wood are insulators.</p>",
+      "status": "draft"
+    },
+    "B-005-002-002": {
+      "html": "<p><strong>Glass, air and porcelain</strong> are all good insulators. Copper, carbon and\naluminum conduct.</p>",
+      "status": "draft"
+    },
+    "B-005-002-003": {
+      "html": "<p>The flow of electric charge is <strong>current</strong>, measured in amperes.</p>",
+      "status": "draft"
+    },
+    "B-005-002-004": {
+      "html": "<p><strong>Copper</strong> is the best conductor in this list, which is why it&#39;s used for most\nwiring.</p>",
+      "status": "draft"
+    },
+    "B-005-002-005": {
+      "html": "<p>A <strong>conductor</strong> lets current flow easily. An insulator or dielectric blocks\nit.</p>",
+      "status": "draft"
+    },
+    "B-005-002-006": {
+      "html": "<p><strong>Low resistance</strong> lets an object conduct electricity very well.</p>",
+      "status": "draft"
+    },
+    "B-005-002-007": {
+      "html": "<p>In circuit formulas, &quot;R&quot; stands for <strong>resistance</strong>, measured in ohms.</p>",
+      "status": "draft"
+    },
+    "B-005-002-008": {
+      "html": "<p>The inverse of resistance is <strong>conductance</strong>: the lower the resistance, the\nhigher the conductance.</p>",
+      "status": "draft"
+    },
+    "B-005-002-009": {
+      "html": "<p>A voltage drop is the <strong>loss of voltage when current flows through part of a\ncircuit</strong>, such as a resistor or wire.</p>",
+      "status": "draft"
+    },
+    "B-005-002-010": {
+      "html": "<p>A conductor&#39;s resistance changes with <strong>temperature</strong>. For most metals, it\nrises as they heat up.</p>",
+      "status": "draft"
+    },
+    "B-005-002-011": {
+      "html": "<p>In a DC circuit, <strong>polarity</strong> (+ and −) describes the direction of current.</p>",
+      "status": "draft"
+    },
+    "B-005-003-001": {
+      "html": "<p><strong>Power</strong> is the rate at which electrical energy is used, measured in watts.</p>",
+      "status": "draft"
+    },
+    "B-005-003-002": {
+      "html": "<p>The <strong>100-watt bulb</strong> uses energy at the highest rate, since its power is the\nlargest.</p>",
+      "status": "draft"
+    },
+    "B-005-003-003": {
+      "html": "<p>The basic unit of electrical power is the <strong>watt</strong>. One watt is one volt times one ampere.</p>",
+      "status": "draft"
+    },
+    "B-005-003-004": {
+      "html": "<p>An <strong>open circuit</strong> means the path is broken, so no current can flow from the\nbattery.</p>",
+      "status": "draft"
+    },
+    "B-005-003-005": {
+      "html": "<p>A <strong>short circuit</strong> has almost no resistance, so it draws far too much current.</p>",
+      "status": "draft"
+    },
+    "B-005-003-006": {
+      "html": "<p>Power is expressed in <strong>watts</strong>. Amperes, volts and ohms measure other things.</p>",
+      "status": "draft"
+    },
+    "B-005-003-007": {
+      "html": "<p>Power = <strong>voltage × current</strong> (P = E × I). A radio drawing 2 A at 12 V uses 24 W.</p>",
+      "status": "draft"
+    },
+    "B-005-003-008": {
+      "html": "<p><strong>Volts × amperes = watts</strong>, the same relationship as P = E × I.</p>",
+      "status": "draft"
+    },
+    "B-005-003-009": {
+      "html": "<p>A resistor that overheats is <strong>dissipating more power</strong> (heat) than it&#39;s rated\nfor.</p>",
+      "status": "draft"
+    },
+    "B-005-003-010": {
+      "html": "<p>Continuity means the circuit is <strong>closed</strong>: there&#39;s a complete path for\ncurrent.</p>",
+      "status": "draft"
+    },
+    "B-005-003-011": {
+      "html": "<p>A fuse blowing at once points to a <strong>short circuit</strong>, which draws excessive\ncurrent.</p>",
+      "status": "draft"
+    },
+    "B-005-004-001": {
+      "html": "<p>E = I × R = 0.5 A × 2 Ω = <strong>1.0 volt</strong>. More current or more resistance means more voltage across the resistor.</p>",
+      "status": "draft"
+    },
+    "B-005-004-002": {
+      "html": "<p><strong>Current equals voltage divided by resistance</strong> (I = E ÷ R).</p>",
+      "status": "draft"
+    },
+    "B-005-004-003": {
+      "html": "<p><strong>Resistance equals voltage divided by current</strong> (R = E ÷ I).</p>",
+      "status": "draft"
+    },
+    "B-005-004-004": {
+      "html": "<p><strong>Voltage equals current multiplied by resistance</strong> (E = I × R).</p>",
+      "status": "draft"
+    },
+    "B-005-004-005": {
+      "html": "<p>R = E ÷ I = 12 V ÷ 0.25 A = <strong>48 ohms</strong>. Check: 0.25 A × 48 Ω gives back 12 V.</p>",
+      "status": "draft"
+    },
+    "B-005-004-006": {
+      "html": "<p>Convert first: 10 mA = 0.01 A. R = 9 V ÷ 0.01 A = <strong>900 ohms</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-004-007": {
+      "html": "<p>E = I × R = 0.44 A × 50 Ω = <strong>22 volts</strong>. Check: 22 V ÷ 50 Ω gives back 0.44 A.</p>",
+      "status": "draft"
+    },
+    "B-005-004-008": {
+      "html": "<p>I = E ÷ R = 6 V ÷ 30 Ω = <strong>0.2 amperes</strong>. Check: 0.2 A × 30 Ω gives back 6 V.</p>",
+      "status": "draft"
+    },
+    "B-005-004-009": {
+      "html": "<p>200 mA = 0.2 A. E = I × R = 0.2 A × 25 Ω = <strong>5 volts</strong>. Remember to convert mA to A before multiplying.</p>",
+      "status": "draft"
+    },
+    "B-005-004-010": {
+      "html": "<p>Resistance is voltage over current: <strong>R = E / I</strong>. E is voltage and I is current, in volts and amperes.</p>",
+      "status": "draft"
+    },
+    "B-005-004-011": {
+      "html": "<p>300 mA = 0.3 A. R = E ÷ I = 3 V ÷ 0.3 A = <strong>10 ohms</strong>. Always convert mA to A before dividing.</p>",
+      "status": "draft"
+    },
+    "B-005-005-001": {
+      "html": "<p>In a parallel circuit, the total current <strong>equals the sum of the branch\ncurrents</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-005-002": {
+      "html": "<p>Four 100 Ω in parallel make 25 Ω. I = 12 V ÷ 25 Ω = 0.48 A = <strong>480 mA</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-005-003": {
+      "html": "<p>In parallel, the total resistance is <strong>less than the smallest resistor</strong>, since\neach branch adds another path for current.</p>",
+      "status": "draft"
+    },
+    "B-005-005-004": {
+      "html": "<p>Two 1000 Ω in parallel make 500 Ω. I = 12 V ÷ 500 Ω = <strong>24 milliamperes</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-005-005": {
+      "html": "<p>In series the resistances add, so the total is <strong>greater than any one\nresistor</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-005-006": {
+      "html": "<p>In series, add them: 5 × 10 Ω = <strong>50 ohms</strong>. In series, every resistor adds to the total.</p>",
+      "status": "draft"
+    },
+    "B-005-005-007": {
+      "html": "<p><strong>Five 24-ohm resistors</strong> in series give 5 × 24 = 120 Ω. The other combinations don&#39;t add up to 120 Ω.</p>",
+      "status": "draft"
+    },
+    "B-005-005-008": {
+      "html": "<p>For N equal resistors in parallel, divide R by N: <strong>R / 10</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-005-009": {
+      "html": "<p>Four equal resistors in parallel: 68 Ω ÷ 4 = <strong>17 ohms</strong>, which is less than\nany single resistor, as it should be.</p>",
+      "status": "draft"
+    },
+    "B-005-005-010": {
+      "html": "<p>Both resistors have the same voltage, so the one carrying twice the current\nhas <strong>half the resistance</strong>: &quot;A&quot; is half of &quot;B&quot;.</p>",
+      "status": "draft"
+    },
+    "B-005-005-011": {
+      "html": "<p>The total current in a parallel circuit is the <strong>sum of the currents through\nall the branches</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-006-001": {
+      "html": "<p>A larger resistor can <strong>get rid of more power as heat</strong> than a smaller one of\nthe same value.</p>",
+      "status": "draft"
+    },
+    "B-005-006-002": {
+      "html": "<p>P = E × I = 12 V × 5 A = <strong>60 watts</strong>, the minimum transformer rating.</p>",
+      "status": "draft"
+    },
+    "B-005-006-003": {
+      "html": "<p>P = E × I = 12 V × 0.5 A = <strong>6 watts</strong>. Convert 500 mA to 0.5 A first.</p>",
+      "status": "draft"
+    },
+    "B-005-006-004": {
+      "html": "<p>Equal resistors share the power equally, so two 1 W resistors in series can\nhandle <strong>2 watts</strong> in total.</p>",
+      "status": "draft"
+    },
+    "B-005-006-005": {
+      "html": "<p>In parallel, equal resistors also share the power, so two 1 W resistors handle\n<strong>2 watts</strong> in total.</p>",
+      "status": "draft"
+    },
+    "B-005-006-006": {
+      "html": "<p>Power is E² ÷ R, so doubling the voltage makes the power <strong>four times\ngreater</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-006-007": {
+      "html": "<p><strong>Four 200 Ω, 2 W resistors in parallel</strong> give 50 Ω and can handle 8 W, more\nthan the 5 W needed.</p>",
+      "status": "draft"
+    },
+    "B-005-006-008": {
+      "html": "<p>I = P ÷ E = 30 W ÷ 12 V = <strong>2.5 amperes</strong>. Rearranging P = E × I gives I = P ÷ E.</p>",
+      "status": "draft"
+    },
+    "B-005-006-009": {
+      "html": "<p>20 Ω total on 10 V draws 0.5 A. P = 10 V × 0.5 A = <strong>5 watts</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-006-010": {
+      "html": "<p>Two 100 Ω in parallel make <strong>the same 50 Ω with twice the power rating</strong>,\nbecause each resistor carries half the heat.</p>",
+      "status": "draft"
+    },
+    "B-005-006-011": {
+      "html": "<p>A resistor&#39;s wattage rating is <strong>set by how much heat it can safely\ndissipate</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-007-001": {
+      "html": "<p>The number of complete cycles per second is the <strong>frequency</strong>, measured in\nhertz.</p>",
+      "status": "draft"
+    },
+    "B-005-007-002": {
+      "html": "<p>Most people can hear about <strong>20 Hz to 20 000 Hz</strong>, and the range narrows with\nage.</p>",
+      "status": "draft"
+    },
+    "B-005-007-003": {
+      "html": "<p>They&#39;re called audio frequencies <strong>because the human ear can hear sound in\nthat range</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-007-004": {
+      "html": "<p>7125 kHz = 7.125 MHz, which falls in <strong>HF</strong> (3 to 30 MHz). The 40 m amateur band is in this range.</p>",
+      "status": "draft"
+    },
+    "B-005-007-005": {
+      "html": "<p>The distance a wave travels in one complete cycle is its <strong>wavelength</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-007-006": {
+      "html": "<p>As frequency goes up, wavelength <strong>goes down</strong>. They&#39;re inversely related.</p>",
+      "status": "draft"
+    },
+    "B-005-007-007": {
+      "html": "<p>As wavelength gets shorter, frequency <strong>goes up</strong>: the same relationship\nfrom the other side.</p>",
+      "status": "draft"
+    },
+    "B-005-007-008": {
+      "html": "<p>60 Hz means <strong>60 cycles per second</strong>. Hertz counts cycles each second.</p>",
+      "status": "draft"
+    },
+    "B-005-007-009": {
+      "html": "<p>The timing difference between two waves of the same frequency is their\n<strong>phase</strong> difference.</p>",
+      "status": "draft"
+    },
+    "B-005-007-010": {
+      "html": "<p>Household electricity is a <strong>sine wave</strong>, a smooth, regular wave.</p>",
+      "status": "draft"
+    },
+    "B-005-007-011": {
+      "html": "<p>4 kHz is twice 2 kHz, so it&#39;s a <strong>harmonic</strong>: the second harmonic of the\nfundamental.</p>",
       "status": "draft"
     }
   }
