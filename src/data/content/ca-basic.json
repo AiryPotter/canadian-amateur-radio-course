@@ -397,6 +397,158 @@
         }
       ],
       "file": "content/basic/B-001/B-001-017.md"
+    },
+    "B-001-018": {
+      "title": "Repeaters, retransmission and test carriers",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A repeater</strong> is an amateur station that <strong>automatically retransmits</strong> other\nstations&#39; signals. It usually sits on a hilltop or tower, so low-power\nhandheld radios can reach much farther.</p>\n<p>RBR-4 section 11 sets two technical rules on the exam.</p>\n<p><strong>1. Automatic retransmission below 29.5 MHz.</strong> Signals may not be\nautomatically retransmitted on a frequency <strong>below 29.5 MHz</strong> unless they come\nfrom a station whose operator is qualified for the bands <strong>below 30 MHz</strong>.\nIn practice, the lowest repeater output a <strong>Basic-only</strong> operator can use is\n<strong>29.500 MHz</strong>. That&#39;s the top segment of the 10 m band, <strong>29.500–29.700\nMHz</strong>, the &quot;FM repeater&quot; part of 10 m.</p>\n<table>\n<thead>\n<tr>\n<th>Repeater output</th>\n<th>Basic-only operator?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>29.500–29.700 MHz</td>\n<td>✅ Yes, the lowest segment allowed</td>\n</tr>\n<tr>\n<td>Below 29.5 MHz</td>\n<td>❌ No (HF qualification needed)</td>\n</tr>\n<tr>\n<td>6 m, 2 m, 70 cm and up</td>\n<td>✅ Yes</td>\n</tr>\n</tbody></table>\n<p><strong>2. Unmodulated carriers below 30 MHz.</strong> A steady carrier with no\nmodulation may be sent below 30 MHz <strong>only for brief tests</strong>. It&#39;s not a way\nto &quot;hold&quot; a frequency for a net. Morse (CW) communication is a different thing\n(a keyed carrier), and low power doesn&#39;t create an exception.</p>\n<p><strong>Memory hook:</strong> <em>&quot;29.5 is the floor for Basic repeaters.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 11 (unmodulated carriers below 30 MHz; automatic retransmission below 29.5 MHz)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-018)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-018.md"
+    },
+    "B-001-019": {
+      "title": "Frequency stability and modulation limits",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>RBR-4 section 11 sets a few technical standards every station must meet.</p>\n<p><strong>1. Frequency stability.</strong> Below <strong>148 MHz</strong>, your transmitter&#39;s frequency\nmust be <strong>as stable as crystal control</strong>. Crystal control means using a\nquartz crystal, which holds a frequency very steadily.</p>\n<p><strong>2. Know your frequency.</strong> Every station must have a way of <strong>determining its\ntransmit frequency</strong> about as accurately as a crystal calibrator. That\napplies whatever the mode. If you can&#39;t tell where you are, you can&#39;t tell\nwhether you&#39;re inside the band.</p>\n<p><strong>3. Don&#39;t overmodulate.</strong></p>\n<ul>\n<li><em>Modulation</em> is how a voice is put onto a radio signal. In\namplitude-based voice modes (AM and SSB), too much audio drive causes\n<strong>overmodulation</strong>. That distorts your voice and spreads a dirty, wide\nsignal (&quot;splatter&quot;) onto nearby frequencies.</li>\n<li>An AM signal is limited to <strong>100% modulation</strong> at most.</li>\n<li>Voice (radiotelephone) transmitters need a way to <strong>indicate or prevent\novermodulation</strong>. Overmodulation is the signal-quality problem specific to\nvoice.</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>Requirement</th>\n<th>Detail</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Stability</td>\n<td>Crystal-control level, below 148 MHz</td>\n</tr>\n<tr>\n<td>Frequency measurement</td>\n<td>Required for all stations</td>\n</tr>\n<tr>\n<td>Modulation</td>\n<td>No more than 100%</td>\n</tr>\n<tr>\n<td>Overmodulation</td>\n<td>Indicate or prevent it on voice (e.g. SSB)</td>\n</tr>\n</tbody></table>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 11 (100% modulation limit for AM; crystal-control stability below 148 MHz; means to determine frequency and to indicate or prevent overmodulation)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-019)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-019.md"
+    },
+    "B-001-020": {
+      "title": "The ITU and talking to other countries",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The ITU is the world&#39;s radio rule-maker.</strong> The <strong>International\nTelecommunication Union</strong> writes the <strong>Radio Regulations</strong>, an international\ntreaty. Countries build their own rules on top of it. Canadian amateurs follow\nthe Radiocommunication Act and Regulations, <strong>and</strong> the ITU&#39;s Radio\nRegulations. RAC and the IARU are amateur organizations, not regulators.</p>\n<p><strong>Article 25 of the ITU Radio Regulations sets the international rules for\namateurs:</strong></p>\n<ul>\n<li><strong>Contacts with other countries are allowed</strong>, unless one of the countries&#39;\nadministrations has <strong>notified the ITU that it objects</strong>.</li>\n<li>Messages between countries are limited to topics <strong>related to the purposes\nof amateur radio</strong> and <strong>remarks of a personal nature</strong>. Not &quot;anything goes&quot;,\nand not anything commercial.</li>\n<li><strong>Morse code:</strong> each <strong>administration decides</strong> whether its amateurs must\nshow Morse proficiency. The ITU no longer requires it worldwide.</li>\n<li>The ITU doesn&#39;t prescribe certification requirements. Those are set by each\ncountry.</li>\n<li>Payment for messages is never part of amateur radio.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Allowed unless someone objects. Personal and radio talk\nonly. Morse is each country&#39;s call.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ITU Radio Regulations, Article 25 (amateur service), reproduced in ITU-R amateur handbook material",
+          "url": "https://www.itu.int/dms_pub/itu-r/oth/0a/06/R0A060000670001MSWE.docx"
+        },
+        {
+          "label": "RBR-4, s. 7, the ITU Radio Regulations and ITU regions apply",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-020)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-020.md"
+    },
+    "B-001-021": {
+      "title": "ITU regions and operating outside Canada",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Three ITU regions.</strong> The ITU divides the world into three regions for\nfrequency planning (RBR-4, s. 7):</p>\n<table>\n<thead>\n<tr>\n<th>Region</th>\n<th>Covers</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Region 1</strong></td>\n<td><strong>Europe and Africa</strong> (plus the Middle East and northern Asia)</td>\n</tr>\n<tr>\n<td><strong>Region 2</strong></td>\n<td><strong>The Americas</strong>, including <strong>Canada</strong></td>\n</tr>\n<tr>\n<td><strong>Region 3</strong></td>\n<td><strong>Asia-Pacific</strong>: <strong>Australia, Japan, Southeast Asia</strong></td>\n</tr>\n</tbody></table>\n<p>There is no Region 4.</p>\n<p><strong>Outside Canada, the local rules apply.</strong> RBR-4 says amateurs outside Canada,\nand not in international waters or airspace, follow the rules of the place\nwhere they&#39;re operating. So a Canadian operating <strong>in Florida</strong>, or <strong>just off\nits coast</strong> (still within US waters, not international waters), follows the\n<strong>US band limits</strong>.</p>\n<p><strong>In the United States (RIC-3, s. 8.1).</strong> Under the Canada–US convention,\nCanadians with just a <strong>Basic</strong> qualification may operate in the US without a\npermit, using their Canadian privileges within US band edges. On voice they\nidentify with their <strong>Canadian call sign + &quot;portable&quot; or &quot;mobile&quot; + the US\ncall-area prefix</strong>, and give their city and state at least once per contact.</p>\n<p><strong>In Europe with CEPT (RIC-3, s. 8.2.1).</strong> A CEPT licence lets you operate\nwhile visiting participating countries. You need <strong>Basic and Advanced</strong>, with\nyour call sign on your certificate. On voice you identify with <strong>the visited\ncountry&#39;s prefix, &quot;stroke&quot;, then your Canadian call sign</strong>.</p>\n<p><strong>Memory hook:</strong> <em>&quot;In the US, your call comes first. In Europe, their prefix\ncomes first.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 7 (operation outside Canada; ITU Regions 1, 2 and 3) and Schedules II–IV",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED, RIC-3, s. 8.1 (Canada–US convention) and s. 8.2.1 (CEPT T/R 61-01 needs Basic and Advanced)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-021)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-021.md"
+    },
+    "B-001-022": {
+      "title": "Exams, fees and accommodations",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Who gives the exam.</strong> Most exams are given by <strong>accredited examiners</strong>:\nvolunteers who hold <strong>Basic, Morse code and Advanced</strong> qualifications. If no\nexaminer is available, ISED staff may be able to help.</p>\n<p><strong>What it costs.</strong></p>\n<ul>\n<li>At an <strong>ISED office</strong>: <strong>no charge</strong>. ISED has rescinded its exam fee.</li>\n<li>With an <strong>accredited examiner</strong>: the examiner <strong>may charge a fee to recover\nthe cost</strong> of running the exam. None of it goes to ISED.</li>\n</ul>\n<p><strong>Accommodations, but no exemptions (RIC-3, s. 7.2–7.3).</strong></p>\n<ul>\n<li><strong>No candidate can be exempted</strong> from any part of a qualification&#39;s exam.</li>\n<li>A candidate with a disability may get an <strong>accommodated</strong> exam, given\norally or adapted to their abilities. For Morse code sending, they might\nrecite the code as sounds. The examiner may ask for a doctor&#39;s note.</li>\n<li>A candidate who fails a written exam because their usual language isn&#39;t\nEnglish or French, or because of reading difficulties, may be given an\n<strong>oral</strong> exam.</li>\n<li>An <strong>interpreter is not</strong> part of the rules.</li>\n<li>As with everyone, after passing Basic, the other exams can be taken in any\norder.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Accommodate, never exempt. Oral yes, interpreter no.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED, RIC-3, s. 6.1 (examiners may recover costs), s. 7.2 (disabilities; no exemptions), s. 7.3 (oral exams), preface (ISED exam fee rescinded)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED amateur radio FAQ (examiners hold Basic, Morse code and Advanced)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-022)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-022.md"
+    },
+    "B-001-023": {
+      "title": "Antenna structures and public consultation",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Who&#39;s in charge.</strong> Under the Radiocommunication Act, the <strong>federal\nMinister</strong> (Innovation, Science and Industry) approves antenna sites and the\nmasts and towers that hold them up. The rules for doing so are in ISED&#39;s\n<strong>Client Procedures Circular CPC-2-0-03</strong>, and they apply to everyone,\n<strong>amateurs included</strong>. Municipalities don&#39;t approve towers, but they do get\nconsulted.</p>\n<p><strong>The usual steps (CPC-2-0-03, s. 4).</strong></p>\n<ol>\n<li><p><strong>Contact the land-use authority</strong> (usually the municipality) to learn its\nlocal requirements, unless an exclusion applies.</p>\n</li>\n<li><p><strong>If it has its own consultation process, follow it.</strong> It decides how\npublic consultation works, and may exclude more antennas than ISED does\n(personal amateur antennas, for example).</p>\n</li>\n<li><p><strong>If it has no process, follow ISED&#39;s default process</strong>, which has three\nsteps:</p>\n<ul>\n<li><strong>written notice</strong> to the public, the land-use authority and ISED, with\n<strong>at least 30 days</strong> for written comments;</li>\n<li><strong>address relevant questions, comments and concerns</strong>;</li>\n<li>give the public a chance to <strong>reply in writing</strong> about how\nreasonable and relevant concerns were handled.</li>\n</ul>\n<p>Public meetings are not one of the required steps. You must address the\n<strong>reasonable and relevant</strong> concerns sent <strong>in writing</strong> during the 30-day\nperiod, not every objection or media comment.</p>\n</li>\n</ol>\n<p><strong>Exclusions (s. 6).</strong> Some proposals don&#39;t need land-use or public\nconsultation. A key one for amateurs: a <strong>new antenna system under 15 m</strong>\nabove ground. A land-use authority can exclude more under its own process,\nso the tallest antenna you can put up without consultation is <strong>whatever is\nexempted by the land-use authority or by ISED</strong>. An antenna can be excluded\nby <strong>either</strong> one. Even when excluded, you must still meet ISED&#39;s general\nrequirements (Safety Code 6, interference, aeronautical safety and so on),\nand consulting anyway is often wise.</p>\n<p><strong>Disputes (s. 5).</strong> If a proponent and a stakeholder other than the general\npublic reach an impasse, <strong>ISED makes the final decision</strong>.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Ottawa approves; the town is consulted; 30 days, in\nwriting, reasonable and relevant.&quot;</em></p>\n<p>ISED reviews CPC-2-0-03 from time to time, so check the current issue before\nyou build.</p>",
+      "sources": [
+        {
+          "label": "ISED, CPC-2-0-03 issue 6 (2022), s. 1.1–1.2 (Minister's authority; applies to amateurs), s. 4 (land-use authority and default consultation), s. 5 (dispute resolution), s. 6 (exclusions)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/procedures/client-procedures-circulars-cpc/cpc-2-0-03-radiocommunication-and-broadcasting-antenna-systems"
+        },
+        {
+          "label": "Radiocommunication Act, s. 5 (Minister may approve antenna-supporting structures)",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-023)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-023.md"
+    },
+    "B-001-024": {
+      "title": "RF exposure and Safety Code 6",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What Safety Code 6 is.</strong> <strong>Health Canada</strong> publishes <strong>Safety Code 6</strong>, which\nsets <strong>limits on human exposure to RF energy</strong> from 3 kHz to 300 GHz. ISED\nrequires radio installations in Canada, amateur stations included, to meet\nit. It doesn&#39;t set antenna heights, transmitter power or frequency\nallocations.</p>\n<p><strong>What it limits.</strong> Safety Code 6 limits what reaches the <strong>body</strong>, not what\nthe transmitter puts out:</p>\n<ul>\n<li><strong>specific absorption rate (SAR)</strong>, the rate the body absorbs RF energy\n(W/kg);</li>\n<li><strong>internal electric fields</strong> and <strong>induced currents</strong>;</li>\n<li><strong>contact currents</strong> you could draw from touching ungrounded or poorly\ngrounded objects;</li>\n<li><strong>electric field strength</strong> (V/m), <strong>magnetic field strength</strong> (A/m) and\n<strong>power density</strong> (W/m²). Electric and magnetic fields use different units.</li>\n</ul>\n<p>Because the limits are about exposure, <strong>no transmitter type is exempt</strong>, not\nhand-helds, not low-power radios and not broadcasters, and the code gives\n<strong>no maximum safe power</strong> for a hand-held. Exposure depends on <strong>power,\nfrequency, antenna gain and distance</strong> together.</p>\n<p><strong>Two environments.</strong></p>\n<ul>\n<li><strong>Controlled:</strong> people know they may be exposed, the fields are measured,\nand they can take steps to limit their exposure.</li>\n<li><strong>Uncontrolled:</strong> everywhere else, including the general public. Limits\nhere are <strong>lower</strong>.</li>\n</ul>\n<p><strong>Two established effects (s. 2).</strong> Short-term exposure can cause <strong>tissue\nheating</strong> and, mainly below about 10 MHz, <strong>nerve stimulation</strong>.</p>\n<p><strong>The most restrictive band.</strong> In the uncontrolled-environment table, the\nfield-strength limit is lowest from <strong>48 MHz to 300 MHz</strong>. The exam&#39;s reason:\nthe <strong>human body absorbs RF energy most efficiently</strong> in this range. This band\nincludes the 6 m, 2 m and 1.25 m amateur bands.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Health Canada guards the body, not the box.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Health Canada, Safety Code 6 (2015), Limits of Human Exposure to Radiofrequency Electromagnetic Energy, 3 kHz to 300 GHz (preface, s. 1–2, Tables 1–8)",
+          "url": "https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/limits-human-exposure-radiofrequency-electromagnetic-energy-range-3-300.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-024)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-024.md"
+    },
+    "B-001-025": {
+      "title": "Interference complaints and EMCAB-2",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The problem.</strong> Your neighbour&#39;s stereo, TV or alarm acts up when you\ntransmit. Is your station at fault, or is their equipment poorly protected\n(lacking <strong>immunity</strong>)? ISED&#39;s bulletin <strong>EMCAB-2</strong> gives a neutral test.</p>\n<p><strong>Three categories of equipment.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Category</th>\n<th>Examples</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Broadcast receivers</strong></td>\n<td>radios and TVs that receive broadcast signals</td>\n</tr>\n<tr>\n<td><strong>Associated equipment</strong></td>\n<td>home-entertainment devices used with broadcast receivers, like recorders, players and amplifiers. They aren&#39;t strictly radio apparatus.</td>\n</tr>\n<tr>\n<td><strong>Radio-sensitive equipment (RSE)</strong></td>\n<td>all other non-radio electronic equipment that radio signals can upset</td>\n</tr>\n</tbody></table>\n<p><strong>The test: field strength on the neighbour&#39;s premises.</strong> ISED measures your\nsignal&#39;s field strength where the affected equipment is:</p>\n<ul>\n<li><strong>above</strong> the criterion for that category → <strong>your transmission</strong> is\ndeemed the cause;</li>\n<li><strong>below</strong> the criterion → the <strong>equipment&#39;s lack of immunity</strong> is deemed the\ncause.</li>\n</ul>\n<p>The criteria are 1.83 V/m for broadcast receivers and associated equipment,\nand 3.16 V/m for other RSE. It doesn&#39;t matter that you&#39;re within your power\nlimit, or that the trouble stops when you stop transmitting. Only the\nmeasured field strength decides.</p>\n<p>EMCAB-2 doesn&#39;t apply to complaints about AM, FM or TV broadcast\ntransmitters; those follow broadcasting rules.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Over the line, it&#39;s mine; under the line, it&#39;s theirs.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED, EMCAB-2, Criteria for Resolution of Immunity Complaints Involving Fundamental Emissions of Radiocommunications Transmitters (interference criteria, field strength table, Annex)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/electromagnetic-compatibility-advisory-bulletins-emcab/emcab-2-criteria-resolution-immunity-complaints-involving-fundamental-emissions-radiocommunications"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-025)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-025.md"
     }
   },
   "explanations": {
@@ -982,6 +1134,218 @@
     },
     "B-001-017-010": {
       "html": "<p>Without Advanced, carrier power for modes other than SSB is limited to <strong>190\nW</strong> (RBR-4, s. 10.2).</p>",
+      "status": "draft"
+    },
+    "B-001-018-001": {
+      "html": "<p>A station that <strong>automatically retransmits</strong> other stations&#39; signals is a\n<strong>repeater</strong>. A beacon only sends its own one-way signal.</p>",
+      "status": "draft"
+    },
+    "B-001-018-002": {
+      "html": "<p>RBR-4 section 11 allows an unmodulated carrier below 30 MHz <strong>only for brief\ntests</strong>. It&#39;s not for holding a net frequency, it&#39;s not CW communication, and\nlow power isn&#39;t an exception.</p>",
+      "status": "draft"
+    },
+    "B-001-018-003": {
+      "html": "<p>Automatic retransmission below 29.5 MHz is limited to signals from operators\nwith HF privileges. So the lowest repeater output a Basic-only operator can\nuse is <strong>29.500 MHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-018-004": {
+      "html": "<p>The lowest segment open to Basic-only operators for repeater outputs is\n<strong>29.500–29.700 MHz</strong>, at the top of the 10 m band. Below 29.5 MHz needs HF\nqualifications.</p>",
+      "status": "draft"
+    },
+    "B-001-019-001": {
+      "html": "<p>RBR-4 requires frequency stability <strong>equal to crystal control below 148 MHz</strong>.\nThe other figures (0.05%, 2 ppm, 10 Hz) don&#39;t appear in the rule.</p>",
+      "status": "draft"
+    },
+    "B-001-019-002": {
+      "html": "<p><strong>SSB</strong> is an amplitude-based voice mode, so too much audio drive overmodulates\nit. Voice transmitters need a way to indicate or prevent that. CW and RTTY\naren&#39;t voice modes.</p>",
+      "status": "draft"
+    },
+    "B-001-019-003": {
+      "html": "<p>The voice-specific problem stations must be able to detect or prevent is\n<strong>overmodulation</strong>. Overmodulation distorts the signal and spreads it onto\nnearby frequencies.</p>",
+      "status": "draft"
+    },
+    "B-001-019-004": {
+      "html": "<p>RBR-4 limits amplitude modulation to <strong>100%</strong>. Going beyond that is\novermodulation.</p>",
+      "status": "draft"
+    },
+    "B-001-019-005": {
+      "html": "<p>Whatever the mode, every station must be able to measure its <strong>frequency</strong>\nreliably, to the accuracy of a crystal calibrator. SWR, modulation and power\nmeters are useful but not required by this rule.</p>",
+      "status": "draft"
+    },
+    "B-001-019-006": {
+      "html": "<p>The maximum modulation for voice is <strong>100%</strong> (RBR-4, s. 11). Beyond 100% the\nsignal overmodulates.</p>",
+      "status": "draft"
+    },
+    "B-001-020-001": {
+      "html": "<p>Under ITU Article 25, international messages are limited to <strong>topics related to\namateur radio and remarks of a personal nature</strong>. Not &quot;any type&quot;, even with a\nthird-party agreement.</p>",
+      "status": "draft"
+    },
+    "B-001-020-002": {
+      "html": "<p>The operator must keep international contacts <strong>within the purposes of amateur\nradio or personal remarks</strong>. Charging money or conducting business is never\nallowed. A foreign power limit is not what this rule is about.</p>",
+      "status": "draft"
+    },
+    "B-001-020-003": {
+      "html": "<p>ITU Article 25 says contacts between amateurs of different countries are\n<strong>permitted unless an administration has registered an objection</strong>. They are\nnot &quot;always permitted&quot;, certification isn&#39;t set by the ITU, and cost recovery\nisn&#39;t allowed.</p>",
+      "status": "draft"
+    },
+    "B-001-020-004": {
+      "html": "<p>Article 25 leaves it to <strong>each administration to decide</strong> whether Morse\nproficiency is required for an amateur licence. Canada offers Morse as an\noptional qualification.</p>",
+      "status": "draft"
+    },
+    "B-001-020-005": {
+      "html": "<p>Besides Canada&#39;s Act and Regulations, Canadian amateurs must follow the Radio\nRegulations of the <strong>International Telecommunication Union (ITU)</strong>. RAC and the\nIARU are amateur associations, not regulators, and the keyed answer isn&#39;t a\nprovincial department.</p>",
+      "status": "draft"
+    },
+    "B-001-021-001": {
+      "html": "<p>Canada is in <strong>ITU Region 2</strong>, the Americas. There are only three regions.</p>",
+      "status": "draft"
+    },
+    "B-001-021-002": {
+      "html": "<p>Operating in Florida, you follow the rules of the jurisdiction you&#39;re in, so\n<strong>US band limits</strong> apply. ITU regional tables don&#39;t override local law.</p>",
+      "status": "draft"
+    },
+    "B-001-021-003": {
+      "html": "<p>Seven kilometres off Florida is still US waters, not international waters, so\n<strong>US band limits</strong> apply (RBR-4, s. 7).</p>",
+      "status": "draft"
+    },
+    "B-001-021-004": {
+      "html": "<p>Australia, Japan and Southeast Asia are in <strong>Region 3</strong>, the Asia-Pacific\nregion.</p>",
+      "status": "draft"
+    },
+    "B-001-021-005": {
+      "html": "<p>Europe and Africa (along with the Middle East and northern Asia) are in\n<strong>Region 1</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-021-006": {
+      "html": "<p>RIC-3 says a Canadian needs <strong>Basic and Advanced</strong> to qualify for a CEPT\nlicence. The exam&#39;s answer is &quot;Advanced&quot;.</p>",
+      "status": "draft"
+    },
+    "B-001-021-007": {
+      "html": "<p>In a CEPT country, voice identification is <strong>the visited country&#39;s prefix,\n&quot;stroke&quot;, then your Canadian call sign</strong>. The prefix comes first.</p>",
+      "status": "draft"
+    },
+    "B-001-021-008": {
+      "html": "<p>Under the Canada–US convention, a <strong>Basic</strong> qualification is enough to operate\nin the US (RIC-3, s. 8.1). No extra permit is needed.</p>",
+      "status": "draft"
+    },
+    "B-001-021-009": {
+      "html": "<p>In the US on voice, give <strong>your Canadian call sign, then &quot;portable&quot; or\n&quot;mobile&quot;, then the US call-area prefix</strong>. Your call sign comes first, the\nreverse of CEPT practice.</p>",
+      "status": "draft"
+    },
+    "B-001-022-001": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. ISED doesn&#39;t charge for exams\nat its offices, so a &quot;$5 per qualification&quot; fee is incorrect. The others are\ntrue: examiners hold Basic, Advanced and Morse code, and may recover their\ncosts.</p>",
+      "status": "draft"
+    },
+    "B-001-022-002": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. RIC-3 says <strong>no candidate may\nbe exempted</strong> from any part of an exam. Accommodations such as oral exams,\nreciting Morse sounds or tailored formats are allowed, but exemptions aren&#39;t.</p>",
+      "status": "draft"
+    },
+    "B-001-022-003": {
+      "html": "<p>An accredited examiner <strong>may charge a fee to recover costs</strong> (RIC-3, s. 6.1).\nThere&#39;s no fixed $20 fee, and fees are not forbidden.</p>",
+      "status": "draft"
+    },
+    "B-001-022-004": {
+      "html": "<p>Exams at an ISED office carry <strong>no charge</strong>. ISED rescinded its examination fee\n(RIC-3 preface).</p>",
+      "status": "draft"
+    },
+    "B-001-022-005": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. RIC-3 provides <strong>oral exams</strong>\nfor candidates who struggle with written English or French, and lets\nexaminers ask for medical evidence. Bringing an <strong>interpreter</strong> isn&#39;t part of\nthe rules, so that statement is the incorrect one.</p>",
+      "status": "draft"
+    },
+    "B-001-023-001": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. You can&#39;t put up any size of\nantenna without consulting anyone: unless an exclusion applies, CPC-2-0-03\nrequires contact with the land-use authority and, where needed, public\nconsultation.</p>",
+      "status": "draft"
+    },
+    "B-001-023-002": {
+      "html": "<p>The Radiocommunication Act gives the federal <strong>Minister of Innovation, Science\nand Industry</strong> authority over antenna sites and supporting structures.\nMunicipalities are consulted but don&#39;t have the final say.</p>",
+      "status": "draft"
+    },
+    "B-001-023-003": {
+      "html": "<p>You may skip contacting the land-use authority only when an <strong>ISED exclusion\ncriterion</strong> applies (CPC-2-0-03, s. 6). Being rural, using low power or being\nan amateur doesn&#39;t excuse you on its own.</p>",
+      "status": "draft"
+    },
+    "B-001-023-004": {
+      "html": "<p>When the land-use authority has no consultation process, you must follow\n<strong>ISED&#39;s default public consultation process</strong> (CPC-2-0-03, s. 4.2).</p>",
+      "status": "draft"
+    },
+    "B-001-023-005": {
+      "html": "<p>This question asks what is <strong>not</strong> part of the default process. Its three\nsteps are written notice, addressing concerns, and a written public reply.\n<strong>Public meetings</strong> are not a required step.</p>",
+      "status": "draft"
+    },
+    "B-001-023-006": {
+      "html": "<p>The default process requires you to address <strong>reasonable and relevant\nconcerns sent in writing within the 30-day comment period</strong>, not every\nobjection or comment in the media.</p>",
+      "status": "draft"
+    },
+    "B-001-023-007": {
+      "html": "<p>Consultation may be skipped if the system is excluded by <strong>either</strong> the\nmunicipal process <strong>or</strong> CPC-2-0-03. One exclusion is enough; you don&#39;t need\nboth.</p>",
+      "status": "draft"
+    },
+    "B-001-023-008": {
+      "html": "<p>When a proponent and a stakeholder other than the general public can&#39;t agree,\n<strong>ISED makes the final decision</strong> (CPC-2-0-03, s. 5).</p>",
+      "status": "draft"
+    },
+    "B-001-023-009": {
+      "html": "<p>No single height is the answer for everyone. The limit is <strong>whatever the\nland-use authority or ISED exempts</strong>. ISED&#39;s own exclusion is under 15 m, but\na municipality may exempt more.</p>",
+      "status": "draft"
+    },
+    "B-001-023-010": {
+      "html": "<p>Where a municipality has its own process, <strong>the municipality or land-use\nauthority</strong> decides how public consultation is done. You must follow it.</p>",
+      "status": "draft"
+    },
+    "B-001-024-001": {
+      "html": "<p><strong>Health Canada</strong> publishes Safety Code 6, the RF exposure limits for the\nhuman body.</p>",
+      "status": "draft"
+    },
+    "B-001-024-002": {
+      "html": "<p>Safety Code 6 sets <strong>RF exposure limits for the human body</strong>. It doesn&#39;t deal\nwith antenna heights, power limits for interference or frequency allocations.</p>",
+      "status": "draft"
+    },
+    "B-001-024-003": {
+      "html": "<p>The limits are lowest from <strong>48 MHz to 300 MHz</strong>, so that&#39;s where RF energy\nposes the greatest risk according to Safety Code 6.</p>",
+      "status": "draft"
+    },
+    "B-001-024-004": {
+      "html": "<p>Limits are lowest from 48 to 300 MHz because the <strong>body absorbs RF energy\nmost</strong> in that range. It has nothing to do with how many transmitters are\nthere.</p>",
+      "status": "draft"
+    },
+    "B-001-024-005": {
+      "html": "<p>Safety Code 6 limits exposure, not transmitter output, so the maximum safe\npower for a hand-held is <strong>not specified</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-024-006": {
+      "html": "<p>Safety Code 6 covers <strong>controlled and uncontrolled environments</strong>, with lower\nlimits for the uncontrolled one.</p>",
+      "status": "draft"
+    },
+    "B-001-024-007": {
+      "html": "<p>Besides energy absorption (heating), the other established effect is <strong>nerve\nstimulation</strong>, mainly at lower frequencies, below about 10 MHz.</p>",
+      "status": "draft"
+    },
+    "B-001-024-008": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. Hand-held transmitters are\n<strong>not</strong> excluded from Safety Code 6. The other statements are true: different\nunits for E and H fields, lower public limits in uncontrolled areas, and\nexposure depending on gain, distance, power and frequency.</p>",
+      "status": "draft"
+    },
+    "B-001-024-009": {
+      "html": "<p><strong>No transmitters are exempt.</strong> Safety Code 6 limits apply whatever the RF\nsource.</p>",
+      "status": "draft"
+    },
+    "B-001-024-010": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. Safety Code 6 does <strong>not</strong>\nset limits on power fed into antennas. It does limit contact currents, induced\ncurrents, field strengths and SAR.</p>",
+      "status": "draft"
+    },
+    "B-001-025-001": {
+      "html": "<p>The stereo&#39;s lack of immunity is deemed the cause when your signal&#39;s <strong>field\nstrength on the neighbour&#39;s premises is below</strong> ISED&#39;s immunity criterion.\nYour power level and the fact that it stops when you stop don&#39;t decide it.</p>",
+      "status": "draft"
+    },
+    "B-001-025-002": {
+      "html": "<p>Your transmission is deemed the cause when your signal&#39;s <strong>field strength on\nthe neighbour&#39;s premises is above</strong> ISED&#39;s immunity criterion.</p>",
+      "status": "draft"
+    },
+    "B-001-025-003": {
+      "html": "<p>Home-entertainment devices that work with broadcast receivers but aren&#39;t\nstrictly radio apparatus are <strong>associated equipment</strong> in EMCAB-2.</p>",
+      "status": "draft"
+    },
+    "B-001-025-004": {
+      "html": "<p>A garage door opener isn&#39;t a broadcast receiver and isn&#39;t home-entertainment\nequipment, so the exam classes it as <strong>radio-sensitive equipment</strong>, the\ncategory for all other electronic devices.</p>",
       "status": "draft"
     }
   }
