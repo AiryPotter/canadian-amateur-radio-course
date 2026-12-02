@@ -917,6 +917,88 @@
         }
       ],
       "file": "content/basic/B-003/B-003-015.md"
+    },
+    "B-003-016": {
+      "title": "Batteries",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A battery is a source of EMF</strong> (electromotive force). It has a <strong>positive and\na negative terminal</strong>. A car starter battery supplies about <strong>12 V</strong>.</p>\n<p><strong>Types.</strong></p>\n<ul>\n<li><strong>Primary</strong> batteries (ordinary alkaline) are used once.</li>\n<li><strong>Storage</strong> (secondary) batteries can be <strong>recharged</strong> many times: lead-acid,\n<strong>NiMH</strong>, <strong>lithium-ion</strong>. That&#39;s the main reason to choose NiMH over\nalkaline.</li>\n<li><strong>Lithium</strong> batteries hold <strong>more energy per kilogram</strong> than lead-acid,\nwhich is great for portable operation.</li>\n</ul>\n<p><strong>Internal resistance.</strong> Every battery has some, so its <strong>terminal voltage\ndrops when it supplies current</strong>.</p>\n<p><strong>Capacity</strong> is stated in <strong>ampere-hours (Ah)</strong>. Draw more current than the\nrating assumes and the battery <strong>runs down faster</strong> than specified.</p>\n<p><strong>Combining batteries</strong> (two 12 V, 20 Ah batteries):</p>\n<table>\n<thead>\n<tr>\n<th>Connection</th>\n<th>Voltage</th>\n<th>Capacity</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Series</strong> (+ to −)</td>\n<td><strong>adds</strong>: 24 V</td>\n<td>stays 20 Ah</td>\n</tr>\n<tr>\n<td><strong>Parallel</strong> (+ to +, − to −)</td>\n<td>stays 12 V</td>\n<td><strong>adds</strong>: 40 Ah</td>\n</tr>\n</tbody></table>\n<p><strong>Safety:</strong> <strong>never short-circuit a lithium-ion battery</strong>. The huge current can\ncause fire.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-016.md"
+    },
+    "B-003-017": {
+      "title": "Power supplies and DC wiring",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Home power.</strong> Homes get <strong>120 V and 240 V</strong> AC. A <strong>power supply</strong> converts\n120 V AC into the low DC voltage your radio needs (13.8 V is typical).\n(An inverter does the reverse.)</p>\n<p><strong>Choosing a supply.</strong> The key spec is <strong>output current</strong>: it must cover what\nthe radio draws on transmit.</p>\n<table>\n<thead>\n<tr>\n<th>Type</th>\n<th>Strength</th>\n<th>Weakness</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Linear</strong></td>\n<td><strong>low risk of RF noise</strong></td>\n<td>heavy, less efficient</td>\n</tr>\n<tr>\n<td><strong>Switching</strong></td>\n<td><strong>small and light</strong>, efficient</td>\n<td>can produce RF noise</td>\n</tr>\n</tbody></table>\n<p><strong>Supply troubles.</strong> An unregulated supply (transformer, rectifier and filter\nonly) sags under load, which can cause <strong>chirp</strong> on CW. A loud <strong>low-frequency\nhum</strong> on your signal points first to the <strong>power supply</strong>.</p>\n<p><strong>Mobile wiring.</strong></p>\n<ul>\n<li>Use <strong>heavy-gauge wire</strong> to keep <strong>voltage drop</strong> low.</li>\n<li>Fuse the positive lead <strong>as close to the battery as possible</strong>, so the whole\ncable is protected. An overcurrent fault could otherwise <strong>start a fire</strong>.</li>\n</ul>\n<p><strong>Wire-gauge example.</strong> Limit the drop to 0.5 V at 22 A with the battery 3 m\naway. Current flows <strong>both ways</strong>, so there are <strong>6 m</strong> of wire. #12: 6 × 0.11\n= 0.66 V (too much). <strong>#10: 6 × 0.07 = 0.42 V</strong> (fine).</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-017.md"
+    },
+    "B-003-018": {
+      "title": "Electrical safety",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Small currents can kill.</strong> The exam figures:</p>\n<ul>\n<li>Electrical current as small as <strong>20 mA</strong> can be fatal.</li>\n<li>The <strong>heart</strong> is the organ most at risk.</li>\n<li>Voltages from about <strong>30 V</strong> up are usually considered hazardous.</li>\n</ul>\n<p><strong>Car batteries.</strong> The voltage is low, but a short circuit can deliver a\n<strong>huge current</strong>, which can cause burns, sparks and fire.</p>\n<p><strong>Protecting equipment and people.</strong></p>\n<ul>\n<li>A <strong>key-operated switch</strong> on the station&#39;s main power keeps others from\nusing your station at home. In the car, <strong>take the microphone with you</strong>.</li>\n<li><strong>Interlock switches</strong> cut power when a high-voltage cabinet is opened, so\nnobody gets a shock.</li>\n<li>Before working on mains equipment: <strong>turn it off and unplug it</strong>. Working on\na live supply risks <strong>electric shock</strong>.</li>\n</ul>\n<p><strong>If someone is in contact with high voltage:</strong></p>\n<ol>\n<li><strong>De-energize the source first.</strong> Don&#39;t touch the person until the power is\noff.</li>\n<li><strong>Call for emergency help.</strong></li>\n<li><strong>Give first aid</strong> if needed.</li>\n</ol>\n<p><strong>Memory hook:</strong> <em>&quot;Power off, then help: never grab first.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-018.md"
+    },
+    "B-003-019": {
+      "title": "Grounding, fuses and capacitors",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Grounding for shock protection.</strong></p>\n<ul>\n<li><strong>Ground all station equipment.</strong> Connect every chassis to a <strong>single-point\nstation ground</strong>, not daisy-chained from box to box.</li>\n<li>The <strong>green wire</strong> in a three-wire AC cord goes to the <strong>chassis</strong>. If a\nfault occurs, current goes to ground and trips the fuse or breaker instead\nof <strong>energizing the chassis</strong>.</li>\n<li><strong>Bond all ground electrodes together</strong> with heavy wire, so there are <strong>no\nvoltage differences between them</strong> in a lightning strike.</li>\n<li>A good ground rod is <strong>copper-clad steel</strong>.</li>\n</ul>\n<p><strong>RF in the shack.</strong> A long ground wire (say 10 m down from a third floor) can\nhave <strong>high impedance at your operating frequency</strong>, so the equipment isn&#39;t\nreally at ground for RF and you can get an <strong>RF burn</strong>.</p>\n<p><strong>Fuses.</strong></p>\n<ul>\n<li>Never use a <strong>higher-rated fuse</strong> than specified. A fault could then cause\n<strong>permanent damage or a fire</strong>.</li>\n<li>A fuse&#39;s <strong>voltage rating</strong> is the voltage it can <strong>interrupt without\narcing</strong>.</li>\n</ul>\n<p><strong>Filter capacitors hold a charge</strong> even after a supply is unplugged. Once the\ncabinet is open, <strong>discharge them first</strong>, with an <strong>insulated shorting stick\nthat has a resistor in line</strong>. Don&#39;t rely on bleeder resistors.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-019.md"
+    },
+    "B-003-020": {
+      "title": "Lightning, towers and antenna safety",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Lightning.</strong></p>\n<ul>\n<li>The best protection is to <strong>disconnect equipment from power lines and\nantenna cables</strong> when not in use.</li>\n<li><strong>Ground antenna and rotator cables</strong> when the station is off, to help\nprotect the equipment and the building.</li>\n<li>Put a <strong>lightning surge protector outside, close to the earth ground</strong>.</li>\n</ul>\n<p><strong>Tower work.</strong></p>\n<ul>\n<li>The climber wears <strong>approved fall-arrest equipment</strong> to limit injuries in a\nfall.</li>\n<li>Helpers on the ground wear <strong>hard hats</strong> against dropped tools and parts.</li>\n<li>Before working on an antenna, <strong>turn off the transmitter and disconnect the\nfeed line</strong>.</li>\n</ul>\n<p><strong>Keep people away from RF.</strong></p>\n<ul>\n<li>Mount wire antennas <strong>high enough that nobody can touch them from the\nground</strong>. Touching a transmitting antenna can cause <strong>RF burns</strong>.</li>\n<li>Make sure <strong>nobody can touch open-wire feed line</strong> while you transmit; it\ncarries high RF voltages.</li>\n<li>For <strong>ground-mounted antennas</strong>, <strong>keep people at a safe distance</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-020.md"
+    },
+    "B-003-021": {
+      "title": "RF exposure safety",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What RF does to the body.</strong> Strong RF <strong>heats body tissue</strong> (Safety Code 6\nlists tissue heating as an established effect). The <strong>eyes</strong> are especially\nvulnerable to heating damage, because they don&#39;t carry heat away well.</p>\n<p><strong>Distance helps a lot.</strong> In free space, power density falls with the\n<strong>square of the distance</strong>: double the distance and you get a quarter of the\npower density.</p>\n<p><strong>Practical habits.</strong></p>\n<ul>\n<li><strong>Hand-helds:</strong> hold the antenna <strong>away from your head and away from\nothers</strong> while transmitting.</li>\n<li><strong>UHF and microwave:</strong> <strong>keep antennas away from your eyes</strong> when RF is\napplied, and put antennas <strong>where nobody can get near them</strong> while you\ntransmit.</li>\n<li>Before removing the shielding on a UHF amplifier, make sure it <strong>can&#39;t be\nswitched on accidentally</strong>.</li>\n<li><strong>Indoor antennas:</strong> place them <strong>as far as possible from rooms people will\nbe in</strong> while you operate.</li>\n<li>Mount <strong>high-gain beams above nearby structures</strong>, so they don&#39;t aim RF at\npeople next door.</li>\n<li>Put dipoles, <strong>ends and centre, as high as possible</strong> so nobody can touch\nthem.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Twice as far, a quarter as much.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Health Canada, Safety Code 6 (2015), s. 2 (tissue heating is an established effect of RF exposure)",
+          "url": "https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/limits-human-exposure-radiofrequency-electromagnetic-energy-range-3-300.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-021.md"
     }
   },
   "explanations": {
@@ -2541,7 +2623,7 @@
       "status": "draft"
     },
     "B-003-013-008": {
-      "html": "<p><strong>Phase modulation</strong> is the closest relative of FM. Both vary the carrier&#39;s\ntiming, not its amplitude.</p>",
+      "html": "<p><strong>Phase modulation</strong> is the closest relative of FM. Both change the carrier&#39;s\nphase or frequency, not its amplitude.</p>",
       "status": "draft"
     },
     "B-003-013-009": {
@@ -2642,6 +2724,270 @@
     },
     "B-003-015-011": {
       "html": "<p>Too much audio overdrives the transmitter and causes <strong>splatter or\nout-of-channel emissions</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-016-001": {
+      "html": "<p>A standard car starter battery supplies about <strong>12 volts</strong>: six lead-acid\ncells of about 2 V each.</p>",
+      "status": "draft"
+    },
+    "B-003-016-002": {
+      "html": "<p>A <strong>battery</strong> has positive and negative terminals. Resistors and fuses have no\npolarity.</p>",
+      "status": "draft"
+    },
+    "B-003-016-003": {
+      "html": "<p>A battery that can be recharged many times is a <strong>storage (secondary)\nbattery</strong>. A primary battery is single-use.</p>",
+      "status": "draft"
+    },
+    "B-003-016-004": {
+      "html": "<p>A <strong>lithium-ion battery</strong> is a source of electromotive force. Resistors, diodes\nand FETs don&#39;t generate EMF.</p>",
+      "status": "draft"
+    },
+    "B-003-016-005": {
+      "html": "<p>NiMH is often preferred because <strong>it can be recharged many times</strong>, while an\nalkaline battery is used once.</p>",
+      "status": "draft"
+    },
+    "B-003-016-006": {
+      "html": "<p>The voltage drops because of the battery&#39;s <strong>internal resistance</strong>. More\ncurrent means a bigger drop inside the battery.</p>",
+      "status": "draft"
+    },
+    "B-003-016-007": {
+      "html": "<p>Lithium batteries store <strong>much more energy per kilogram</strong> than lead-acid,\nwhich matters when you carry them.</p>",
+      "status": "draft"
+    },
+    "B-003-016-008": {
+      "html": "<p>Draw more current than the rating assumes and the battery <strong>runs down faster\nthan specified</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-016-009": {
+      "html": "<p>In parallel, voltage stays the same and capacity adds: <strong>12 V, 40 Ah</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-016-010": {
+      "html": "<p>In series, voltages add and capacity stays the same: <strong>24 V, 20 Ah</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-016-011": {
+      "html": "<p>A lithium-ion battery must <strong>never be short-circuited</strong>. The very high current\ncan make it overheat or catch fire.</p>",
+      "status": "draft"
+    },
+    "B-003-017-001": {
+      "html": "<p>A supply with no regulator lets its voltage sag under load, which can make a\nCW signal <strong>chirp</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-017-002": {
+      "html": "<p>A <strong>power supply</strong> converts 120 V AC to low-voltage DC. An inverter goes the\nother way.</p>",
+      "status": "draft"
+    },
+    "B-003-017-003": {
+      "html": "<p><strong>Output current capability</strong> matters most. The supply must deliver the\ncurrent the transceiver draws on transmit.</p>",
+      "status": "draft"
+    },
+    "B-003-017-004": {
+      "html": "<p>A linear supply has a <strong>lower risk of RF noise</strong> than a switching supply.</p>",
+      "status": "draft"
+    },
+    "B-003-017-005": {
+      "html": "<p>Fusing near the battery <strong>protects the entire cable run</strong>, not just the part\npast the fuse.</p>",
+      "status": "draft"
+    },
+    "B-003-017-006": {
+      "html": "<p>Besides efficiency, switching supplies are <strong>smaller and lighter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-017-007": {
+      "html": "<p>Heavy-gauge wire has low resistance, which <strong>keeps the voltage drop small</strong> at\nhigh current.</p>",
+      "status": "draft"
+    },
+    "B-003-017-008": {
+      "html": "<p>Canadian homes get nominal <strong>120 V and 240 V</strong> AC: 120 V for ordinary\noutlets, 240 V for large appliances.</p>",
+      "status": "draft"
+    },
+    "B-003-017-009": {
+      "html": "<p>Count both wires: 6 m in total. #12 gives 0.66 V (too much); <strong>#10 gives 0.42\nV</strong>, under the 0.5 V limit.</p>",
+      "status": "draft"
+    },
+    "B-003-017-010": {
+      "html": "<p>The fuse <strong>stops an overcurrent fault from starting a fire</strong> in the wiring.</p>",
+      "status": "draft"
+    },
+    "B-003-017-011": {
+      "html": "<p>A loud low-frequency hum usually comes from the <strong>power supply</strong>, such as a\nfailing filter capacitor. Check it first.</p>",
+      "status": "draft"
+    },
+    "B-003-018-001": {
+      "html": "<p>A <strong>key-operated switch</strong> on the main power line keeps anyone without the key\nfrom turning on your station.</p>",
+      "status": "draft"
+    },
+    "B-003-018-002": {
+      "html": "<p><strong>Take the microphone with you</strong> when you leave the car. Without it, nobody can\neasily transmit.</p>",
+      "status": "draft"
+    },
+    "B-003-018-003": {
+      "html": "<p>A starter battery can deliver a <strong>very high short-circuit current</strong>, enough to\ncause burns and fire despite its low voltage.</p>",
+      "status": "draft"
+    },
+    "B-003-018-004": {
+      "html": "<p>An interlock switch <strong>stops anyone who opens the cabinet from being shocked</strong>\nby dangerous high voltage.</p>",
+      "status": "draft"
+    },
+    "B-003-018-005": {
+      "html": "<p>The exam&#39;s figure for the smallest current that can be fatal is <strong>20\nmilliamperes</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-018-006": {
+      "html": "<p>The <strong>heart</strong> can be stopped or thrown out of rhythm by a very small current.</p>",
+      "status": "draft"
+    },
+    "B-003-018-007": {
+      "html": "<p>The exam&#39;s answer for the lowest voltage usually considered hazardous is <strong>30\nvolts</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-018-008": {
+      "html": "<p><strong>Turn off the power, call for emergency help and give first aid if needed.</strong>\nGrabbing the person could put you in the circuit too.</p>",
+      "status": "draft"
+    },
+    "B-003-018-009": {
+      "html": "<p><strong>De-energize the source before touching the person.</strong> Otherwise the current\ncan pass through you as well.</p>",
+      "status": "draft"
+    },
+    "B-003-018-010": {
+      "html": "<p><strong>Turn the power off and unplug the cord</strong> before you start looking for a\nfault.</p>",
+      "status": "draft"
+    },
+    "B-003-018-011": {
+      "html": "<p>Troubleshooting a live supply risks <strong>electric shock</strong> from exposed high\nvoltages.</p>",
+      "status": "draft"
+    },
+    "B-003-019-001": {
+      "html": "<p>Ground <strong>all station equipment</strong> so no chassis can sit at a dangerous voltage.</p>",
+      "status": "draft"
+    },
+    "B-003-019-002": {
+      "html": "<p>Bonding the electrodes together <strong>prevents voltage differences between\ndevices</strong> during a lightning strike.</p>",
+      "status": "draft"
+    },
+    "B-003-019-003": {
+      "html": "<p>A higher-rated fuse may not blow during a fault, so the fault <strong>may cause\npermanent damage or a fire</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-019-004": {
+      "html": "<p><strong>Copper-clad steel</strong> combines steel&#39;s strength with copper&#39;s good conductivity\nand corrosion resistance.</p>",
+      "status": "draft"
+    },
+    "B-003-019-005": {
+      "html": "<p><strong>Discharge the filter capacitors</strong> first. They can hold a dangerous charge\nlong after the power is off.</p>",
+      "status": "draft"
+    },
+    "B-003-019-006": {
+      "html": "<p>The green (ground) wire goes <strong>to the chassis</strong>, so a fault sends current to\nground instead of through you.</p>",
+      "status": "draft"
+    },
+    "B-003-019-007": {
+      "html": "<p>A 10 m ground wire can have <strong>high impedance at your operating frequency</strong>, so\nthe equipment isn&#39;t at RF ground.</p>",
+      "status": "draft"
+    },
+    "B-003-019-008": {
+      "html": "<p>Connect all chassis grounds to the <strong>station&#39;s single-point ground</strong>, not in a\nchain or to separate rods.</p>",
+      "status": "draft"
+    },
+    "B-003-019-009": {
+      "html": "<p>Use an <strong>insulated shorting stick with a resistor in line</strong>. The resistor\nlimits the discharge current, and the insulation protects you.</p>",
+      "status": "draft"
+    },
+    "B-003-019-010": {
+      "html": "<p>Grounding the chassis <strong>keeps it from becoming energized</strong>: a fault trips the\nfuse or breaker instead.</p>",
+      "status": "draft"
+    },
+    "B-003-019-011": {
+      "html": "<p>A fuse&#39;s voltage rating is the <strong>voltage it can interrupt without arcing</strong>\nwhen it blows.</p>",
+      "status": "draft"
+    },
+    "B-003-020-001": {
+      "html": "<p>Grounding the cables <strong>helps protect your equipment and building from\nlightning damage</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-020-002": {
+      "html": "<p>Put the surge protector <strong>outside, as close to the earth ground as possible</strong>,\nso the surge goes to ground before entering the house.</p>",
+      "status": "draft"
+    },
+    "B-003-020-003": {
+      "html": "<p>The best protection is to <strong>disconnect all equipment from power lines and\nantenna cables</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-020-004": {
+      "html": "<p>Wear <strong>approved fall-arrest equipment</strong>. A positioning belt alone won&#39;t stop a\nfall.</p>",
+      "status": "draft"
+    },
+    "B-003-020-005": {
+      "html": "<p>Fall-arrest equipment <strong>limits injuries if you fall</strong> by stopping the fall\nsafely.</p>",
+      "status": "draft"
+    },
+    "B-003-020-006": {
+      "html": "<p>Put it <strong>high enough that nobody can touch any part of it from the ground</strong>,\nand keep it away from power lines.</p>",
+      "status": "draft"
+    },
+    "B-003-020-007": {
+      "html": "<p>A hard hat <strong>protects your head from anything dropped from the tower</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-020-008": {
+      "html": "<p>Touching a transmitting antenna <strong>can cause RF burns</strong>, so put it out of reach.</p>",
+      "status": "draft"
+    },
+    "B-003-020-009": {
+      "html": "<p>Open-wire line carries <strong>high RF voltages that can burn</strong> anyone who touches it\nwhile you transmit.</p>",
+      "status": "draft"
+    },
+    "B-003-020-010": {
+      "html": "<p><strong>Turn off the transmitter and disconnect the feed line</strong> first, so nobody can\ntransmit while you work.</p>",
+      "status": "draft"
+    },
+    "B-003-020-011": {
+      "html": "<p>A ground-mounted antenna is within reach, so <strong>keep people at a safe\ndistance</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-021-001": {
+      "html": "<p><strong>Keep the antenna away from your eyes</strong> when RF is applied. The eyes are easily\ndamaged by RF heating.</p>",
+      "status": "draft"
+    },
+    "B-003-021-002": {
+      "html": "<p>Put the antenna <strong>where nobody can get near it while you transmit</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-021-003": {
+      "html": "<p><strong>Make sure the amplifier can&#39;t be turned on accidentally</strong> while the shielding\nis off.</p>",
+      "status": "draft"
+    },
+    "B-003-021-004": {
+      "html": "<p>Keeping the antenna away <strong>reduces your exposure to RF energy</strong>, because\nexposure falls quickly with distance.</p>",
+      "status": "draft"
+    },
+    "B-003-021-005": {
+      "html": "<p>Hold it <strong>away from your head and away from other people</strong>, so nobody is\nclose to the strongest RF field.</p>",
+      "status": "draft"
+    },
+    "B-003-021-006": {
+      "html": "<p>A large amount of RF energy <strong>heats body tissue</strong>, which is an established\neffect (Safety Code 6).</p>",
+      "status": "draft"
+    },
+    "B-003-021-007": {
+      "html": "<p>The <strong>eyes</strong> are most likely to be damaged by RF heating. They can&#39;t shed heat\neasily.</p>",
+      "status": "draft"
+    },
+    "B-003-021-008": {
+      "html": "<p>Power density <strong>falls as the square of the distance</strong>: twice as far gives a\nquarter of the power density.</p>",
+      "status": "draft"
+    },
+    "B-003-021-009": {
+      "html": "<p>Place indoor antennas <strong>as far as possible from rooms people will be in</strong> while\nyou operate.</p>",
+      "status": "draft"
+    },
+    "B-003-021-010": {
+      "html": "<p>Mounting them high means they <strong>won&#39;t aim RF energy at people in nearby\nbuildings</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-021-011": {
+      "html": "<p>Put the ends and centre <strong>as high as possible</strong> so nobody can come into\ncontact with the antenna.</p>",
       "status": "draft"
     }
   }
