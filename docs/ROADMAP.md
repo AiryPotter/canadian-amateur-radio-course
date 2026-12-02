@@ -70,7 +70,7 @@ download, and CI runs data verification.
 **Done when:** content builds and validates in CI, and the reference lesson
 and its explanations appear in the app.
 
-### Phase 4: Three learning paths (Pushes 4–5)
+### Phase 4: Three learning paths (Pushes 4–5) ✅
 - **Push 4: Guided path.** A "Start here" screen offering the three paths;
   a module map → topic lesson → topic quiz → mark complete; progress per
   module.

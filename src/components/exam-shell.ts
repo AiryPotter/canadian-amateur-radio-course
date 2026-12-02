@@ -30,7 +30,7 @@ import './lesson-view.js';
 import './start-here.js';
 import './course-map.js';
 import { COURSE } from '../data/course-content.js';
-import { COURSE_COMPLETED_KEY, STUDY_PLAN_KEY, markCompleted, nextTopic, type PathId, type StudyPlan } from '../lib/learning-paths.js';
+import { COURSE_COMPLETED_KEY, STUDY_PLAN_KEY, markCompleted, missedIdentities, nextTopic, studyPlanFromExam, type PathId, type StudyPlan } from '../lib/learning-paths.js';
 import './review-session.js';
 import './exam-session.js';
 import './install-dialog.js';
@@ -79,6 +79,8 @@ export class ExamShell extends LitElement {
   @state() courseCompleted: string[] = [];
   /** Latest test-first study plan. */
   @state() plan: StudyPlan | null = null;
+  /** Question-first: identities of questions the learner keeps missing. */
+  @state() missed: string[] = [];
   private tabTouched = false;
   private pathsLoadedFrom: ProgressStore | null = null;
   @state() view: View = { kind: 'practice-pick' };
@@ -188,6 +190,7 @@ export class ExamShell extends LitElement {
       bank.sections.map(id => [id, { id, total: questions.filter(q => q.section === id).length, studied: 0, correct: 0 }]),
     );
     const records = await this.progress.bankRecords(bank.id);
+    if (this.bank === bank) this.missed = missedIdentities(records).filter(id => questionsByIdentity.has(id));
     for (const r of records) {
       const matchingQuestions = questionsByIdentity.get(r.identity) ?? [];
       const stat = totals.get(matchingQuestions[0]?.section ?? '');
@@ -321,6 +324,8 @@ export class ExamShell extends LitElement {
       margin: 0 auto;
       padding: 20px 22px 60px;
     }
+
+    button.missed-drill { margin: 0 0 6px; font-weight: 600; }
 
     .home-head {
       display: flex;
@@ -470,6 +475,8 @@ export class ExamShell extends LitElement {
           <exam-session
             .store="${this.progress}"
             .bankId="${this.bank.id}"
+            @exam-submitted="${(e: CustomEvent) => void this.savePlan(e.detail.bank as string, e.detail.topicResults as Record<string, boolean>)}"
+            @open-topic="${(e: CustomEvent) => this.openTopic(e.detail.section as string, 'course')}"
           ></exam-session>
         `}
       </div>
@@ -504,6 +511,9 @@ export class ExamShell extends LitElement {
         </div>
         ${this.uiLang === 'fr' && this.bank.id.startsWith('us') ? html`
           <p class="lang-note">${t('us.englishNote')}</p>
+        ` : ''}
+        ${this.edition && this.missed.length ? html`
+          <button class="back missed-drill" @click="${() => this.startMissedDrill()}">${t('missed.drill', { n: this.missed.length })}</button>
         ` : ''}
         <chapter-list
         .blocks="${this.blocks}"
@@ -576,6 +586,18 @@ export class ExamShell extends LitElement {
   private async completeTopic(section: string): Promise<void> {
     this.courseCompleted = markCompleted(this.bank.sections, this.courseCompleted, section);
     try { await this.progress.setSetting(COURSE_COMPLETED_KEY, this.courseCompleted); } catch { /* full store: session still works */ }
+  }
+
+  private async savePlan(bankId: string, topicResults: Record<string, boolean>): Promise<void> {
+    if (!this.edition || bankId !== this.bank.id || !this.bank.oneQuestionPerSection) return;
+    this.plan = studyPlanFromExam(this.bank.sections, topicResults, Date.now());
+    try { await this.progress.setSetting(STUDY_PLAN_KEY, this.plan); } catch { /* full store: plan stays for this session */ }
+  }
+
+  private startMissedDrill(): void {
+    const byIdentity = new Map((bankData[this.bank.id] ?? []).map(q => [contentIdentityFromQuestion(q), q]));
+    const questions = this.missed.map(id => byIdentity.get(id)).filter((q): q is ExamQuestion => !!q);
+    if (questions.length) this.view = { kind: 'practice', questions, index: 0, section: t('missed.label'), origin: 'practice' };
   }
 
   private async loadPaths(): Promise<void> {

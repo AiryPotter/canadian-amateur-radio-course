@@ -84,3 +84,58 @@ describe('edition: Start here and the guided course', () => {
     expect([...el.shadowRoot!.querySelectorAll('button.tab')].map(b => b.getAttribute('data-tab'))).toEqual(['practice', 'review', 'exam']);
   });
 });
+
+import { STUDY_PLAN_KEY } from '../lib/learning-paths.js';
+import { CA_BASIC, BANKS, type ExamQuestion } from '../data/exam-banks.js';
+import { ExamSession } from './exam-session.js';
+import { contentIdentityFromQuestion } from '../lib/ident.js';
+
+describe('edition: test-first study plan', () => {
+  it('a submitted mock exam becomes a saved plan shown on the course map', async () => {
+    const el = await shell();
+    (q(el, 'button.tab[data-tab="exam"]') as HTMLButtonElement).click();
+    await settle(el);
+    const exam = q(el, 'exam-session') as any;
+    await exam.updateComplete;
+    const bank = BANKS.find(b => b.id === 'ca-basic')!;
+    const paper = ExamSession.sampleQuestions(bank, 42);
+    // right everywhere except the first 3 topics (wrong) and the last one (blank)
+    const answers = paper.map((pq, i) => (i < 3 ? (pq.correctIndex + 1) % 4 : i === paper.length - 1 ? null : pq.correctIndex));
+    exam.session = { bank: 'ca-basic', startedAt: Date.now(), savedAt: Date.now(), position: 0,
+      questionIdentities: paper.map(contentIdentityFromQuestion), answers };
+    exam.started = true;
+    (window as any).confirm = () => true;
+    await exam.updateComplete;
+    await exam.submit();
+    await settle(el); await exam.updateComplete;
+    const missed = [paper[0]!.section, paper[1]!.section, paper[2]!.section, paper[99]!.section];
+    expect(el.plan?.topics).toEqual(missed);
+    expect((await el.progress.getSetting<any>(STUDY_PLAN_KEY, null))?.topics).toEqual(missed);
+    const links = [...exam.shadowRoot.querySelectorAll('button.topic-link')].map((b: Element) => b.getAttribute('data-topic'));
+    expect(links).toEqual(missed);
+    // clicking a plan topic opens it in the course (B-001-001 has a lesson)
+    (exam.shadowRoot.querySelector('button.topic-link') as HTMLButtonElement).click();
+    await settle(el);
+    expect(el.tab).toBe('course');
+    expect(q(el, 'lesson-view')).not.toBeNull();
+    // and the map lists the plan
+    el.view = { kind: 'practice-pick' }; await settle(el);
+    const map = q(el, 'course-map')!; await (map as any).updateComplete;
+    expect(map.shadowRoot!.textContent).toContain('Your study plan: 4 topics');
+  });
+});
+
+describe('edition: question-first missed drill', () => {
+  it('offers a drill of the questions you keep missing', async () => {
+    const el = await shell();
+    const wrong = (CA_BASIC as unknown as ExamQuestion[]).slice(10, 13);
+    for (const w of wrong) await el.progress.recordAnswer(contentIdentityFromQuestion(w), false, Date.now());
+    (q(el, 'button.tab[data-tab="practice"]') as HTMLButtonElement).click();
+    await settle(el); await settle(el);
+    const btn = q(el, 'button.missed-drill') as HTMLButtonElement;
+    expect(btn?.textContent).toContain('(3)');
+    btn.click(); await el.updateComplete;
+    expect(q(el, '.session-bar')!.textContent).toContain('Missed questions');
+    expect(q(el, '.session-bar')!.textContent).toContain('1 / 3');
+  });
+});

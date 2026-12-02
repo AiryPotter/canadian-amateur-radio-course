@@ -15,6 +15,7 @@ import { contentIdentityFromQuestion } from '../lib/ident.js';
 import { getLang, onLangChange, t, type Lang } from '../lib/i18n.js';
 import { inFormControl, onWindowKey } from '../lib/keys.js';
 import { moduleBreakdown } from '../data/official-structure.js';
+import { topicTitle } from '../lib/learning-paths.js';
 import './question-card.js';
 
 /** Bank questions by id (the shipped v1 banks; parked banks resolve empty). */
@@ -152,6 +153,13 @@ export class ExamSession extends LitElement {
       text-align: left;
       font-family: var(--font-mono, monospace);
     }
+    .plan { text-align: left; margin: 20px auto 0; max-width: 560px; }
+    .plan h3 { font-size: 16px; margin: 0 0 4px; }
+    .plan-note { font-size: 13px; color: var(--tl-text-muted, #255665); margin: 0 0 8px; }
+    .plan ul { list-style: none; padding: 0; margin: 0; max-height: 320px; overflow: auto; }
+    button.topic-link { background: none; border: none; border-top: 1px solid var(--tl-border, #e5e0d5); width: 100%; text-align: left; padding: 7px 4px; cursor: pointer; font: inherit; font-size: 14px; color: inherit; }
+    button.topic-link:hover { background: var(--tl-choice-bg-hover, #f7f3ea); }
+    button.topic-link .code { font-family: var(--font-mono, monospace); font-size: 12px; opacity: 0.75; margin-right: 6px; }
     table.breakdown.modules td:first-child { font-family: var(--font-body, system-ui, sans-serif); }
     table.breakdown .code { font-family: var(--font-mono, monospace); opacity: 0.75; margin-right: 6px; }
 
@@ -450,7 +458,26 @@ export class ExamSession extends LitElement {
     });
     await this.store?.clearExamSession(s.bank);
     this.submitted = true;
+    // test-first path: the host turns per-topic results into a study plan
+    this.dispatchEvent(new CustomEvent('exam-submitted', {
+      detail: { bank: s.bank, topicResults: this.topicResults() },
+      bubbles: true, composed: true,
+    }));
     void this.refreshAttempts();
+  }
+
+  /** Per topic: answered correctly (true) or not (false, incl. unanswered). */
+  topicResults(): Record<string, boolean> {
+    const s = this.session;
+    if (!s) return {};
+    const out: Record<string, boolean> = {};
+    s.questionIdentities.forEach((identity, idx) => {
+      const q = this.questions().find(bq => identityOf(bq) === identity);
+      if (!q) return;
+      const ok = s.answers[idx] !== null && s.answers[idx] === q.correctIndex;
+      out[q.section] = (out[q.section] ?? true) && ok;
+    });
+    return out;
   }
 
   /** Count the paper like a real examiner: unanswered grades incorrect. */
@@ -550,6 +577,24 @@ export class ExamSession extends LitElement {
     `;
   }
 
+  /** Test-first: the topics to study next, each a link into the course. */
+  private renderMissedTopics() {
+    const results = this.topicResults();
+    const missed = this.bank!.sections.filter(sec => results[sec] !== true);
+    if (!missed.length) return html`<p class="plan-note">${t('plan.none')}</p>`;
+    return html`
+      <div class="plan">
+        <h3>${t('plan.title', { n: missed.length })}</h3>
+        <p class="plan-note">${t('plan.saved')}</p>
+        <ul>
+          ${missed.map(sec => html`<li><button class="topic-link" data-topic="${sec}" @click="${() => this.dispatchEvent(new CustomEvent('open-topic', { detail: { section: sec }, bubbles: true, composed: true }))}">
+            <span class="code">${sec}</span> ${topicTitle(sec)}
+          </button></li>`)}
+        </ul>
+      </div>
+    `;
+  }
+
   private renderVerdict() {
     const bank = this.bank!;
     const tl = this.tally();
@@ -575,6 +620,7 @@ export class ExamSession extends LitElement {
             `)}
           </table>
         `}
+        ${bank.oneQuestionPerSection ? this.renderMissedTopics() : nothing}
         <p><button class="primary" @click="${() => void this.abandon()}">${t('exam.done')}</button></p>
       </div>
     `;

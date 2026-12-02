@@ -29,8 +29,8 @@ questions, at no cost and with no account.
   back the questions you miss.
 - **Plain-language lessons and explanations** for every topic _(in
   progress: 1 of 100 topics written; see [content/](content/))_.
-- **Three ways to study** _(coming in Phase 4)_: a guided path, question-first
-  drilling, or test-first with a personal study plan.
+- **Three ways to study:** a guided course, question-first drilling (with a
+  "missed questions" drill), or test-first with a personal study plan.
 - **Works offline** and installs on phones and computers.
 - **No accounts, no ads, no tracking.** Your progress stays on your device.
 
