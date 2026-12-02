@@ -9,7 +9,7 @@ sources:
 
 ## Lesson
 
-The big idea in plain language (250–600 words). Define each term the first
+The big idea in plain language (about 120–400 words). Define each term the first
 time you use it.
 
 | Term | Meaning |

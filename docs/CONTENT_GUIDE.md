@@ -34,7 +34,8 @@ sources:                                   # at least one; https only
 
 ## Lesson
 
-The idea behind the topic, in plain language. Aim for 250–600 words.
+The idea behind the topic, in plain language. Aim for about 120–400 words:
+short enough to read on a phone.
 
 ## Questions
 
@@ -74,6 +75,13 @@ these:
    Prefer primary sources: the Radiocommunication Act and Regulations
    (laws-lois.justice.gc.ca), RBR-4, RIC-3, ISED pages, Health Canada's Safety
    Code 6. Never write a number, limit or rule from memory. Check it.
+   For technical theory (electronics, antennas, propagation), where no Canadian
+   rule applies, cite an open, authoritative reference as well as the answer
+   key: an ITU-R Recommendation, NOAA or Canadian space-weather pages, NIST,
+   or an open textbook (OpenStax University Physics, Ellingson
+   *Electromagnetics*, Steer *Microwave and RF Design*, *Lessons in Electric
+   Circuits*). Copying is checked mechanically: no run of 10 or more words
+   from any question stem.
 4. **Plain language for absolute beginners.** Short sentences. Define every
    term the first time. One idea per paragraph. Canadian spelling.
 5. **Teach, then help the learner remember.** A good lesson has the big idea,

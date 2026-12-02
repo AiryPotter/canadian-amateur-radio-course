@@ -87,7 +87,7 @@ const en = {
   'lesson.start': 'Practise this topic ({{n}} questions) →',
   'lesson.back': '← Topics',
   'lesson.draftNote': 'Draft: written for this course and not yet independently fact-checked. If anything here disagrees with the official answer key, the answer key wins.',
-  'lesson.reviewedNote': 'Reviewed against the cited official sources.',
+  'lesson.reviewedNote': 'Independently fact-checked against the official answer key and the cited sources. If anything here disagrees with the official answer key, the answer key wins.',
   'lesson.sources': 'Sources',
   'lesson.licence': 'Lesson text © Open Source Canadian Amateur\'s Radio Operator Guild contributors, CC BY 4.0.',
   'q.choicesAria': 'Answer choices',

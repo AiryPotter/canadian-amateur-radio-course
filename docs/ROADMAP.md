@@ -92,7 +92,7 @@ Write all 100 topic lessons and all 984 explanations, module by module, at
 | B-007 Radio Wave Propagation | 8 | 87 | 18 |
 | B-008 Interference and Suppression | 5 | 55 | 19 |
 
-### Phase 6: Independent fact-check (Pushes 20–21)
+### Phase 6: Independent fact-check (Pushes 20–21) ✅
 A reviewer that did not write the content checks every lesson and explanation
 against the official answer key and cited sources (RIC-3, RBR-4, the
 Radiocommunication Act and Regulations, Safety Code 6). Fixes land, and

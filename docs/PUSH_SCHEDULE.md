@@ -29,8 +29,8 @@ here in the same push.
 | 17 | 2027-01-18 | 5 Content | B-006-008 … B-006-013 (6 topics, 64 q) | 〃 | ✅ 2026-12-02 |
 | 18 | 2027-01-25 | 5 Content | B-007 all (8 topics, 87 q) | 〃 | ✅ 2026-12-02 |
 | 19 | 2027-01-25 | 5 Content | B-008 all (5 topics, 55 q) | all 100 topics and 984 explanations present | ✅ 2026-12-02 |
-| 20 | 2027-02-01 | 6 Fact-check | Independent review of B-001 … B-004 | findings fixed; reviewed items marked `reviewed` | ⏳ |
-| 21 | 2027-02-01 | 6 Fact-check | Independent review of B-005 … B-008 | 〃 | ⏳ |
+| 20 | 2027-02-01 | 6 Fact-check | Independent review of B-001 … B-004 | findings fixed; reviewed items marked `reviewed` | ✅ 2026-12-02 |
+| 21 | 2027-02-01 | 6 Fact-check | Independent review of B-005 … B-008 | 〃 | ✅ 2026-12-02 |
 | 22 | 2027-02-08 | 7 Guides | Booking your exam (incl. virtual), field radios (FRS/GMRS vs amateur), after you pass | guides in `docs/guides/` and in the app | ⏳ |
 | 23 | 2027-02-08 | 7 Polish | ISED reference sheets, optional 2-h timer, seeded group exams, trim unused banks from offline download | tests; precache contains Canadian Basic only | ⏳ |
 | 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; tag pushed | ⏳ |

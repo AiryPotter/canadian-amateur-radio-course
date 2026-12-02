@@ -17,12 +17,18 @@ describe('lesson-view', () => {
     const text = el.shadowRoot!.textContent!.replace(/\s+/g, ' ');
     expect(text).toContain("Who makes Canada's radio rules");
     expect(text).toContain('Regulations and Policies');
-    expect(text).toContain('not yet independently fact-checked');
+    expect(text).toContain('Independently fact-checked');
     expect(text).toContain('Radiocommunication Act');
     expect(text).toContain('CC BY 4.0');
     expect(text).toContain('Practise this topic (4 questions)');
     expect(el.shadowRoot!.querySelectorAll('.sources a').length).toBeGreaterThanOrEqual(3);
     expect(el.shadowRoot!.querySelector('.body table')).not.toBeNull();
+  });
+
+  it('shows the draft notice for a lesson still at draft status', async () => {
+    const draft = { ...lessonFor('B-001-001')!, status: 'draft' as const };
+    const el = await fixture(html`<lesson-view .topic="${'B-001-001'}" .lesson="${draft}" .questionCount="${4}"></lesson-view>`);
+    expect(el.shadowRoot!.textContent!.replace(/\s+/g, ' ')).toContain('not yet independently fact-checked');
   });
 
   it('asks to start practice and to go back', async () => {

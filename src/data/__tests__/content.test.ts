@@ -83,10 +83,19 @@ describe('the repository content', () => {
     expect(readFileSync(OUTPUT_PATH, 'utf8')).toBe(serialize(content));
   });
 
+  it('Phase 6 is complete: all 100 topics and 984 explanations are reviewed', () => {
+    const topics = Object.values(COURSE.topics);
+    expect(topics).toHaveLength(100);
+    expect(topics.every(t => t.status === 'reviewed')).toBe(true);
+    const ex = Object.values(COURSE.explanations);
+    expect(ex).toHaveLength(984);
+    expect(ex.every(e => e.status === 'reviewed')).toBe(true);
+  });
+
   it('the reference lesson B-001-001 explains all 4 of its questions', () => {
     const lesson = lessonFor('B-001-001');
     expect(lesson?.title).toBe("Who makes Canada's radio rules");
-    expect(lesson?.status).toBe('draft');
+    expect(lesson?.status).toBe('reviewed');
     expect(lesson?.sources.length).toBeGreaterThanOrEqual(3);
     const ids = bank.filter(q => q.section === 'B-001-001').map(q => q.id);
     expect(ids).toHaveLength(4);
@@ -100,7 +109,7 @@ describe('the repository content', () => {
     expect(n).toBe(Object.keys(COURSE.explanations).length);
     const q = copy.find(x => x.id === 'B-001-001-003')!;
     expect(q.explanationHtml).toContain('Innovation, Science and Economic Development Canada');
-    expect(q.explanationStatus).toBe('draft');
+    expect(q.explanationStatus).toBe('reviewed');
     expect(copy.map(x => [x.question, ...x.choices, x.correctIndex].join('|'))).toEqual(before);
   });
 });
