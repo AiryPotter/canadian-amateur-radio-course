@@ -999,6 +999,84 @@
         }
       ],
       "file": "content/basic/B-003/B-003-021.md"
+    },
+    "B-004-001": {
+      "title": "Amplifiers, gain and feedback",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>An amplifier</strong> makes a signal <strong>bigger</strong>. It can be designed to increase\n<strong>voltage, current or power</strong>. The increase is called <strong>gain</strong>, often stated\nin decibels: a device marked &quot;Gain = 10 dB&quot; is an amplifier. (A loss is\n<strong>attenuation</strong>.)</p>\n<p><strong>Match the amplifier to the signal.</strong></p>\n<ul>\n<li>Weak signals <strong>from an antenna</strong> need an <strong>RF amplifier</strong>.</li>\n<li>Weak signals <strong>from a microphone</strong> need an <strong>audio amplifier</strong>.</li>\n<li>A transceiver&#39;s <strong>speech amplifier</strong> handles about <strong>300 Hz to 3000 Hz</strong>,\nenough for clear speech.</li>\n</ul>\n<p><strong>Linearity.</strong> A <strong>linear</strong> amplifier&#39;s output is a faithful, bigger copy of\nits input. If it becomes <strong>non-linear</strong>, the output is <strong>distorted</strong>.</p>\n<p><strong>Efficiency</strong> = <strong>RF output power ÷ DC input power</strong>.</p>\n<p><strong>Feedback.</strong> Feeding some output back to the input <strong>in phase</strong> (positive\nfeedback) adds to the signal. Too much and the amplifier <strong>oscillates</strong>, which\nis how oscillators are built on purpose.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-001.md"
+    },
+    "B-004-002": {
+      "title": "Diodes",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A diode is a one-way valve for current.</strong> It has two electrodes: the\n<strong>anode</strong> and the <strong>cathode</strong>. It <strong>conducts only when forward-biased</strong>.\nElectrons flow <strong>from cathode to anode</strong>.</p>\n<p><strong>What diodes do.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Use</th>\n<th>How</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Rectification</strong></td>\n<td>converting <strong>AC to DC</strong>. AC into the anode gives <strong>pulsating DC</strong> at the cathode.</td>\n</tr>\n<tr>\n<td><strong>Detection</strong></td>\n<td>recovering the information (audio) from a received signal</td>\n</tr>\n<tr>\n<td><strong>Reverse-polarity protection</strong></td>\n<td>a diode <strong>in series</strong> with a radio&#39;s positive supply lead blocks current if the leads are connected backwards, because it <strong>conducts in one direction only</strong></td>\n</tr>\n<tr>\n<td><strong>Voltage regulation</strong></td>\n<td>a <strong>Zener diode</strong> holds a <strong>constant voltage</strong></td>\n</tr>\n<tr>\n<td><strong>Light</strong></td>\n<td>an <strong>LED</strong> (light-emitting diode) glows; its colour depends on its chemical makeup</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;Arrow points the way conventional current flows: anode to\ncathode. Electrons go the other way.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-002.md"
+    },
+    "B-004-003": {
+      "title": "Bipolar transistors",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The transistor</strong> is the basic semiconductor building block for\n<strong>amplification</strong>. A <strong>bipolar</strong> transistor can amplify small signals at low\nvoltages.</p>\n<p><strong>Two types:</strong> <strong>NPN</strong> and <strong>PNP</strong>. Their <strong>polarities are reversed</strong>, so you\ncan&#39;t simply swap one for the other. A part labelled &quot;general purpose audio\nNPN&quot; is a bipolar transistor.</p>\n<p><strong>Three electrodes:</strong> <strong>collector, emitter and base</strong>. The <strong>base</strong> controls\nthe current flowing between collector and emitter: a small base current\ncontrols a much larger collector current.</p>\n<p><strong>Two ways to use it.</strong></p>\n<ul>\n<li><strong>As an amplifier:</strong> a small input gives a larger copy at the output\n(<strong>amplification</strong>).</li>\n<li><strong>As a switch:</strong> driven fully on (<strong>saturation</strong>) and fully off\n(<strong>cut-off</strong>), with the <strong>base</strong> deciding which.</li>\n</ul>\n<p><strong>What kills transistors:</strong> <strong>excessive heat</strong>. That&#39;s why power transistors\nsit on heat sinks.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Base is boss; collector collects, emitter emits.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-003.md"
+    },
+    "B-004-004": {
+      "title": "Field-effect transistors (FETs)",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A FET</strong> has three electrodes: <strong>gate, source and drain</strong>.</p>\n<ul>\n<li><strong>Source and drain</strong> are at the two ends of the <strong>channel</strong>, the path the\ncurrent flows along.</li>\n<li>Charge carriers <strong>enter at the source</strong> and <strong>leave at the drain</strong>.</li>\n<li>The <strong>gate</strong> is the control electrode. Its voltage <strong>controls the channel&#39;s\nresistance</strong>, and so the current.</li>\n</ul>\n<p><strong>Types:</strong> named for the channel material, <strong>N-channel</strong> and <strong>P-channel</strong>.</p>\n<p><strong>High input impedance.</strong> The <strong>gate draws practically no current</strong>, so a FET\nhardly loads the circuit driving it.</p>\n<p><strong>Bias.</strong> A FET&#39;s gate normally works with <strong>reverse bias</strong>. <strong>Reducing the\nreverse bias lets more current flow.</strong></p>\n<p><strong>Matching bipolar and FET electrodes:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Bipolar</th>\n<th>FET</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Base</td>\n<td>Gate (control)</td>\n</tr>\n<tr>\n<td>Emitter</td>\n<td><strong>Source</strong></td>\n</tr>\n<tr>\n<td>Collector</td>\n<td><strong>Drain</strong></td>\n</tr>\n</tbody></table>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-004.md"
+    },
+    "B-004-005": {
+      "title": "Vacuum tubes",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A triode</strong> is a vacuum tube with three electrodes inside a glass or metal\nenvelope that holds <strong>a vacuum</strong>:</p>\n<table>\n<thead>\n<tr>\n<th>Electrode</th>\n<th>Job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Cathode</strong></td>\n<td>heated, it <strong>emits electrons</strong></td>\n</tr>\n<tr>\n<td><strong>Grid</strong></td>\n<td>the <strong>control</strong> element, between cathode and plate</td>\n</tr>\n<tr>\n<td><strong>Plate</strong></td>\n<td>collects the electrons. It runs at the <strong>highest positive voltage</strong>.</td>\n</tr>\n</tbody></table>\n<p>The output current flows between <strong>cathode and plate</strong>. (A diode tube has no\ngrid; tetrodes and pentodes have more grids.)</p>\n<p><strong>Tubes and transistors</strong> can both <strong>amplify</strong>. A tube behaves most like a\n<strong>FET</strong>: both are controlled by a voltage (grid or gate) rather than a current.</p>\n<p><strong>Why tubes still exist:</strong> they <strong>can handle high power</strong>, so you&#39;ll still\nfind them in some high-power amplifiers.</p>\n<p><strong>Matching tube and FET electrodes:</strong> cathode ≈ source, grid ≈ gate, plate ≈\ndrain.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-005.md"
+    },
+    "B-004-006": {
+      "title": "Resistor colour codes and ratings",
+      "module": "B-004",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Reading four bands:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Band</th>\n<th>Meaning</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>1st</strong></td>\n<td>first digit</td>\n</tr>\n<tr>\n<td><strong>2nd</strong></td>\n<td>second digit</td>\n</tr>\n<tr>\n<td><strong>3rd</strong></td>\n<td>multiplier (how many zeros)</td>\n</tr>\n<tr>\n<td><strong>4th</strong></td>\n<td><strong>tolerance</strong> in percent</td>\n</tr>\n</tbody></table>\n<p>The first three bands together give the <strong>value in ohms</strong>.</p>\n<p><strong>Examples.</strong></p>\n<ul>\n<li><strong>Red-violet-yellow:</strong> 2, 7, then four zeros = <strong>270 000 Ω = 270 kΩ</strong>.</li>\n<li>33 Ω and 39 Ω differ only in the <strong>second</strong> band (second digit).</li>\n<li>120 Ω and 1200 Ω differ only in the <strong>third</strong> band (number of zeros).</li>\n</ul>\n<p><strong>Tolerance</strong> is how far the real value may be from the marked value. 100 Ω ±\n10% means <strong>90 to 110 Ω</strong>. Smaller tolerance means higher precision: <strong>0.1%\nis very precise; 20% is not</strong>.</p>\n<p><strong>Temperature.</strong> How resistance changes with heat depends on the resistor&#39;s\n<strong>temperature coefficient</strong>, stated as a fraction per degree Celsius. It can\ngo up or down.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-004/B-004-006.md"
     }
   },
   "explanations": {
@@ -2988,6 +3066,258 @@
     },
     "B-003-021-011": {
       "html": "<p>Put the ends and centre <strong>as high as possible</strong> so nobody can come into\ncontact with the antenna.</p>",
+      "status": "draft"
+    },
+    "B-004-001-001": {
+      "html": "<p>A circuit that increases a signal&#39;s amplitude is an <strong>amplifier</strong>. An\noscillator generates a signal instead.</p>",
+      "status": "draft"
+    },
+    "B-004-001-002": {
+      "html": "<p>A non-linear amplifier doesn&#39;t make a faithful copy, so its output <strong>becomes\ndistorted</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-003": {
+      "html": "<p>Weak radio-frequency signals from an antenna need an <strong>RF amplifier</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-004": {
+      "html": "<p>Weak signals from a microphone are audio, so use an <strong>audio amplifier</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-005": {
+      "html": "<p>A speech amplifier typically passes about <strong>300 Hz to 3000 Hz</strong>, the range\nneeded for clear speech.</p>",
+      "status": "draft"
+    },
+    "B-004-001-006": {
+      "html": "<p>Besides power and current, amplifiers can be designed to increase <strong>voltage</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-007": {
+      "html": "<p>The increase in signal level an amplifier provides is called <strong>gain</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-008": {
+      "html": "<p>A device with gain <strong>amplifies</strong>: its output is bigger than its input.</p>",
+      "status": "draft"
+    },
+    "B-004-001-009": {
+      "html": "<p>A positive gain such as 10 dB means it <strong>amplifies</strong>, so it&#39;s an amplifier. An\nattenuator has loss.</p>",
+      "status": "draft"
+    },
+    "B-004-001-010": {
+      "html": "<p>Output power divided by DC input power is the amplifier&#39;s <strong>efficiency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-001-011": {
+      "html": "<p>Too much positive feedback makes the amplifier <strong>break into oscillation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-002-001": {
+      "html": "<p>A series diode gives <strong>reverse-polarity protection</strong>: it won&#39;t conduct if the\nsupply is connected backwards.</p>",
+      "status": "draft"
+    },
+    "B-004-002-002": {
+      "html": "<p>Recovering the information from a received signal is called <strong>detection</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-002-003": {
+      "html": "<p>A Zener diode&#39;s main job is to <strong>regulate, holding a constant voltage</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-002-004": {
+      "html": "<p>Changing AC into DC is called <strong>rectification</strong>. It&#39;s the job of the\nrectifier in a power supply.</p>",
+      "status": "draft"
+    },
+    "B-004-002-005": {
+      "html": "<p>A diode&#39;s two electrodes are the <strong>anode and cathode</strong>. Gate, source and drain\nbelong to FETs.</p>",
+      "status": "draft"
+    },
+    "B-004-002-006": {
+      "html": "<p>A diode passes only half of each AC cycle, so the cathode shows <strong>pulsating\ndirect current</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-002-007": {
+      "html": "<p>In a diode, electrons flow <strong>from cathode to anode</strong>, the opposite of the\nconventional-current arrow.</p>",
+      "status": "draft"
+    },
+    "B-004-002-008": {
+      "html": "<p>A <strong>light-emitting diode (LED)</strong> glows in a colour set by its chemical\ncomposition.</p>",
+      "status": "draft"
+    },
+    "B-004-002-009": {
+      "html": "<p>A diode <strong>conducts in one direction only</strong>, so it can block reversed supply\npolarity.</p>",
+      "status": "draft"
+    },
+    "B-004-002-010": {
+      "html": "<p>A diode conducts only when it&#39;s <strong>forward-biased</strong>: anode more positive than\ncathode.</p>",
+      "status": "draft"
+    },
+    "B-004-003-001": {
+      "html": "<p>A <strong>bipolar transistor</strong> can amplify a small signal using low voltages.</p>",
+      "status": "draft"
+    },
+    "B-004-003-002": {
+      "html": "<p>The most basic semiconductor amplifying component is the <strong>transistor</strong>. A\nplain diode can&#39;t amplify.</p>",
+      "status": "draft"
+    },
+    "B-004-003-003": {
+      "html": "<p>A bipolar transistor&#39;s electrodes are the <strong>collector, emitter and base</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-003-004": {
+      "html": "<p>A small input giving a larger copy at the output is <strong>amplification</strong>, the\ntransistor&#39;s main job.</p>",
+      "status": "draft"
+    },
+    "B-004-003-005": {
+      "html": "<p>NPN and PNP transistors have <strong>reversed polarities</strong>, so one won&#39;t work in the\nother&#39;s circuit without changes.</p>",
+      "status": "draft"
+    },
+    "B-004-003-006": {
+      "html": "<p>&quot;NPN&quot; describes a <strong>bipolar transistor</strong>. FETs are described as N-channel or\nP-channel.</p>",
+      "status": "draft"
+    },
+    "B-004-003-007": {
+      "html": "<p>The two basic types of bipolar transistor are <strong>NPN and PNP</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-003-008": {
+      "html": "<p><strong>Excessive heat</strong> is the most likely cause of transistor failure.</p>",
+      "status": "draft"
+    },
+    "B-004-003-009": {
+      "html": "<p>The <strong>base</strong> controls the output current. A small base current controls a\nlarger collector current.</p>",
+      "status": "draft"
+    },
+    "B-004-003-010": {
+      "html": "<p>Used as a switch, the transistor is turned on or off by the <strong>base</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-003-011": {
+      "html": "<p>Switched between fully on (saturation) and fully off (cut-off), a transistor\nacts like <strong>a switch</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-004-001": {
+      "html": "<p>Classified by channel material, the two basic FET types are <strong>N-channel and\nP-channel</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-004-002": {
+      "html": "<p>A <strong>field-effect transistor</strong> has a gate, a drain and a source.</p>",
+      "status": "draft"
+    },
+    "B-004-004-003": {
+      "html": "<p>The <strong>gate</strong> controls the resistance of the channel, and so the current\nthrough it.</p>",
+      "status": "draft"
+    },
+    "B-004-004-004": {
+      "html": "<p>Charge carriers <strong>enter the channel at the source</strong>, which is why it has\nthat name.</p>",
+      "status": "draft"
+    },
+    "B-004-004-005": {
+      "html": "<p>Charge carriers <strong>leave the channel at the drain</strong>. They &quot;drain&quot; out of the\ndevice there.</p>",
+      "status": "draft"
+    },
+    "B-004-004-006": {
+      "html": "<p>A FET is high-impedance because <strong>its gate draws practically no current</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-004-007": {
+      "html": "<p>The <strong>gate</strong> is the FET&#39;s control electrode, like the base of a bipolar\ntransistor.</p>",
+      "status": "draft"
+    },
+    "B-004-004-008": {
+      "html": "<p><strong>Reducing the reverse bias</strong> on the gate widens the channel, so more current\nflows.</p>",
+      "status": "draft"
+    },
+    "B-004-004-009": {
+      "html": "<p>A FET&#39;s source corresponds to the bipolar transistor&#39;s <strong>emitter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-004-010": {
+      "html": "<p>A FET&#39;s drain corresponds to the bipolar transistor&#39;s <strong>collector</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-004-011": {
+      "html": "<p>The <strong>source and drain</strong> connect to the two ends of the channel.</p>",
+      "status": "draft"
+    },
+    "B-004-005-001": {
+      "html": "<p>A triode tube <strong>may handle higher power</strong> than a transistor, which is why tubes\nsurvive in some high-power amplifiers.</p>",
+      "status": "draft"
+    },
+    "B-004-005-002": {
+      "html": "<p>The output current flows between the <strong>cathode and the plate</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-005-003": {
+      "html": "<p>Triodes and transistors <strong>can both amplify signals</strong>: a small control\nsignal steers a larger output current.</p>",
+      "status": "draft"
+    },
+    "B-004-005-004": {
+      "html": "<p>The <strong>plate</strong> runs at the highest positive voltage, attracting electrons from\nthe cathode.</p>",
+      "status": "draft"
+    },
+    "B-004-005-005": {
+      "html": "<p>A <strong>field-effect transistor</strong> behaves most like a triode: both are controlled\nby a voltage.</p>",
+      "status": "draft"
+    },
+    "B-004-005-006": {
+      "html": "<p>The <strong>grid</strong> is the triode&#39;s control element. Its voltage controls the\nelectron flow.</p>",
+      "status": "draft"
+    },
+    "B-004-005-007": {
+      "html": "<p>The heated <strong>cathode</strong> emits the electrons, which then flow toward the\npositive plate.</p>",
+      "status": "draft"
+    },
+    "B-004-005-008": {
+      "html": "<p>A triode&#39;s envelope contains <strong>a vacuum</strong>, so electrons can travel freely.</p>",
+      "status": "draft"
+    },
+    "B-004-005-009": {
+      "html": "<p>A tube with a cathode, one grid and a plate is a <strong>triode</strong> (three\nelectrodes).</p>",
+      "status": "draft"
+    },
+    "B-004-006-001": {
+      "html": "<p>On a four-band resistor, the <strong>fourth</strong> band gives the tolerance.</p>",
+      "status": "draft"
+    },
+    "B-004-006-002": {
+      "html": "<p>The first three bands give <strong>the resistance in ohms</strong>: two digits and a\nmultiplier.</p>",
+      "status": "draft"
+    },
+    "B-004-006-003": {
+      "html": "<p>The fourth band gives <strong>the tolerance in percent</strong>: how far the actual\nvalue may differ from the marked one.</p>",
+      "status": "draft"
+    },
+    "B-004-006-004": {
+      "html": "<p>10% of 100 Ω is 10 Ω, so the real value can be anywhere from <strong>90 to 110 Ω</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-006-005": {
+      "html": "<p>33 and 39 share the first digit and differ in the second, so the <strong>second</strong>\nband differs.</p>",
+      "status": "draft"
+    },
+    "B-004-006-006": {
+      "html": "<p><strong>0.1%</strong> is the tightest tolerance, so it gives the highest precision.</p>",
+      "status": "draft"
+    },
+    "B-004-006-007": {
+      "html": "<p><strong>20%</strong> is the widest tolerance, so it gives the lowest precision.</p>",
+      "status": "draft"
+    },
+    "B-004-006-008": {
+      "html": "<p>It <strong>depends on its temperature coefficient</strong>. Resistance can rise or fall\nwith temperature.</p>",
+      "status": "draft"
+    },
+    "B-004-006-009": {
+      "html": "<p>A rating given as a fraction per degree Celsius is the <strong>temperature\ncoefficient</strong>.</p>",
+      "status": "draft"
+    },
+    "B-004-006-010": {
+      "html": "<p>120 Ω and 1200 Ω have the same digits (1, 2) but different multipliers, so the\n<strong>third</strong> band differs.</p>",
+      "status": "draft"
+    },
+    "B-004-006-011": {
+      "html": "<p>Red (2), violet (7), then yellow (×10 000): 27 × 10 000 = <strong>270 kilohms</strong>.</p>",
       "status": "draft"
     }
   }
