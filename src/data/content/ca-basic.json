@@ -718,6 +718,110 @@
         }
       ],
       "file": "content/basic/B-002/B-002-009.md"
+    },
+    "B-003-001": {
+      "title": "The HF station line-up",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The chain from radio to antenna.</strong> In the exam&#39;s typical HF station, the\nsignal passes through these boxes in order:</p>\n<p><strong>Transceiver → (amplifier, if any) → low-pass filter → SWR meter → antenna\ntuner → antenna switch → antenna (or dummy load)</strong></p>\n<p>What each box does:</p>\n<table>\n<thead>\n<tr>\n<th>Box</th>\n<th>Job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Low-pass filter</strong></td>\n<td>lets the operating frequency through and cuts <strong>harmonics</strong> (multiples of it). Put it <strong>right after the last thing that makes RF power</strong>: the transceiver, or the external amplifier if you have one.</td>\n</tr>\n<tr>\n<td><strong>SWR meter</strong></td>\n<td>shows whether the antenna system&#39;s <strong>impedance is matched</strong> to the transmitter. It comes <strong>right after the low-pass filter</strong>.</td>\n</tr>\n<tr>\n<td><strong>Antenna tuner</strong></td>\n<td>matches the antenna system to the transmitter, so an antenna can be used <strong>on a band it wasn&#39;t built for</strong>. With solid-state finals it may need <strong>re-adjusting when you change frequency</strong>.</td>\n</tr>\n<tr>\n<td><strong>Antenna switch</strong></td>\n<td>picks <strong>which antenna, or the dummy load</strong>, is connected.</td>\n</tr>\n<tr>\n<td><strong>Dummy load</strong></td>\n<td><strong>absorbs RF as heat</strong> so you can test without radiating.</td>\n</tr>\n</tbody></table>\n<p>Modern HF transmitters already have a <strong>built-in low-pass filter</strong> to keep\nharmonics down.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Make it, filter it, measure it, match it, switch it.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-001.md"
+    },
+    "B-003-002": {
+      "title": "The FM transmitter",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Block by block</strong> (the exam&#39;s FM transmitter diagram):</p>\n<ol>\n<li><strong>Microphone</strong> turns air-pressure changes (sound) into a small\n<strong>electrical audio signal</strong>.</li>\n<li><strong>Speech amplifier</strong> boosts that audio.</li>\n<li><strong>Modulator</strong> uses the audio to <strong>change the oscillator&#39;s frequency</strong>. This\nis what makes it FM: the information is in the frequency, not the\namplitude. In AM, CW and SSB transmitters, the oscillator&#39;s frequency isn&#39;t\nchanged by the modulation.</li>\n<li><strong>Oscillator</strong> generates the RF signal at a lower frequency.</li>\n<li><strong>Frequency multiplier</strong> produces a <strong>useful harmonic</strong> of the oscillator,\nso it brings the signal up to the <strong>final output carrier frequency</strong>.</li>\n<li><strong>Power amplifier</strong> raises the signal to full power. It <strong>draws the most\npower</strong> from the supply.</li>\n</ol>\n<p><strong>Memory hook:</strong> <em>&quot;Mic → speech amp → modulator wiggles the oscillator →\nmultiplier climbs to frequency → PA pushes it out.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-002.md"
+    },
+    "B-003-003": {
+      "title": "The FM superheterodyne receiver",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The superheterodyne idea.</strong> Instead of building a receiver that tunes every\nfrequency at once, a superhet <strong>converts whatever you tune to a single,\nfixed intermediate frequency (IF)</strong>. The filters and amplifiers that follow\nonly ever work at that IF.</p>\n<p><strong>Block by block</strong> (FM receiver):</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>RF amplifier (&quot;front end&quot;)</strong></td>\n<td>first amplifier after the antenna. On VHF it must be <strong>low-noise</strong>, because noise added here gets amplified by everything after it.</td>\n</tr>\n<tr>\n<td><strong>Local oscillator</strong></td>\n<td>its setting <strong>decides which frequency you receive</strong>.</td>\n</tr>\n<tr>\n<td><strong>Mixer</strong></td>\n<td>combines the signal with the local oscillator to make the <strong>fixed IF</strong>, so detection always happens at one frequency.</td>\n</tr>\n<tr>\n<td><strong>IF filter</strong></td>\n<td><strong>rejects signals on adjacent channels</strong> (selectivity).</td>\n</tr>\n<tr>\n<td><strong>IF amplifier</strong></td>\n<td>supplies the final signal level that <strong>drives the detector</strong>.</td>\n</tr>\n<tr>\n<td><strong>Limiter</strong></td>\n<td><strong>removes amplitude variations</strong> (noise) from the FM signal.</td>\n</tr>\n<tr>\n<td><strong>Discriminator</strong></td>\n<td><strong>recovers the original audio</strong> from the FM signal.</td>\n</tr>\n<tr>\n<td><strong>AF amplifier</strong></td>\n<td>boosts the audio for the speaker. It&#39;s where the <strong>volume control</strong> and the <strong>squelch</strong> act.</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;LO picks it, mixer moves it, IF filter isolates it,\nlimiter flattens it, discriminator decodes it, AF amp plays it.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-003.md"
+    },
+    "B-003-004": {
+      "title": "The basic CW transmitter",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Three stages.</strong></p>\n<ol>\n<li><strong>Oscillator:</strong> generates the RF signal <strong>at the transmitted frequency</strong>,\nat low power.</li>\n<li><strong>Driver/buffer:</strong> separates the oscillator from the stages after it, so\n<strong>changes in the load don&#39;t pull the oscillator&#39;s frequency</strong>.</li>\n<li><strong>Power amplifier:</strong> <strong>raises the power</strong> to the transmitter&#39;s output level.</li>\n</ol>\n<p><strong>The key</strong> turns the <strong>carrier on and off</strong>. That on-off switching of the\ncarrier&#39;s amplitude makes the dots and dashes. In the exam&#39;s three-stage\ndesign, the key <strong>controls the carrier&#39;s amplitude</strong>; it doesn&#39;t switch the\noscillator itself on and off.</p>\n<p><strong>Power.</strong> Each stage is powered by <strong>direct current (DC)</strong> from the power\nsupply.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Oscillator makes it, buffer protects it, PA pushes it, key\nchops it.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-004.md"
+    },
+    "B-003-005": {
+      "title": "The SSB/CW receiver",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p>An SSB/CW receiver is also a <strong>superheterodyne</strong>, but its detector is\ndifferent from an FM set&#39;s.</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Antenna</strong></td>\n<td>turns <strong>electromagnetic waves into electrical currents</strong></td>\n</tr>\n<tr>\n<td><strong>RF amplifier</strong></td>\n<td>boosts weak signals, <strong>increasing sensitivity</strong></td>\n</tr>\n<tr>\n<td><strong>Local oscillator</strong></td>\n<td>its signal is <strong>mixed with the incoming signal to make the IF</strong></td>\n</tr>\n<tr>\n<td><strong>Mixer</strong></td>\n<td><strong>converts the received signal to the intermediate frequency</strong></td>\n</tr>\n<tr>\n<td><strong>IF filter</strong></td>\n<td>provides <strong>most of the receiver&#39;s selectivity</strong></td>\n</tr>\n<tr>\n<td><strong>IF amplifier</strong></td>\n<td>provides <strong>most of the receiver&#39;s gain</strong></td>\n</tr>\n<tr>\n<td><strong>Beat frequency oscillator (BFO)</strong></td>\n<td>its signal is <strong>mixed with the IF to recover the modulation</strong></td>\n</tr>\n<tr>\n<td><strong>Product detector</strong></td>\n<td>combines the IF with the BFO to <strong>recover the audio or CW tone</strong></td>\n</tr>\n<tr>\n<td><strong>AF amplifier</strong></td>\n<td><strong>boosts the recovered audio</strong>; may include an <strong>audio band-pass filter</strong></td>\n</tr>\n</tbody></table>\n<p><strong>Two oscillators, two jobs:</strong> the <strong>local oscillator</strong> works at the <strong>front</strong>\n(signal → IF), and the <strong>BFO</strong> works at the <strong>back</strong> (IF → audio).</p>\n<p><strong>Memory hook:</strong> <em>&quot;Filter = selectivity, IF amp = gain, BFO + product\ndetector = audio.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-005.md"
+    },
+    "B-003-006": {
+      "title": "The SSB transmitter",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Block by block</strong> (the exam&#39;s SSB transmitter diagram):</p>\n<ol>\n<li><strong>Microphone + speech amplifier:</strong> microphones put out very little power,\nso the speech amplifier <strong>boosts the audio</strong> you want to send.</li>\n<li><strong>Fixed RF oscillator:</strong> produces an <strong>RF carrier</strong> at a fixed frequency.</li>\n<li><strong>Balanced modulator:</strong> combines audio and carrier, <strong>moving your voice\nfrom the audio range into the radio range</strong> and making two sidebands, with\nthe carrier suppressed.</li>\n<li><strong>Sideband filter:</strong> <strong>removes the unwanted sideband</strong>. It&#39;s tuned <strong>near\nthe fixed RF oscillator&#39;s frequency</strong>, because that&#39;s where the sidebands\nare at this point.</li>\n<li><strong>Variable frequency oscillator (VFO) + mixer:</strong> the mixer <strong>moves the SSB\nsignal to the operating frequency</strong>, and the VFO is what you adjust to\n<strong>set the final transmit frequency</strong>.</li>\n<li><strong>Final amplifier:</strong> brings the signal to full power. It usually includes\n<strong>protection against high SWR</strong>.</li>\n</ol>\n<p><strong>Memory hook:</strong> <em>&quot;Balanced modulator takes it to RF; mixer takes it to your\nfrequency.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-006.md"
+    },
+    "B-003-007": {
+      "title": "Sound card interfaces for digital modes",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The setup.</strong> For digital modes such as FT8 or PSK31, a computer makes and\nreads audio tones, and the transceiver carries those tones over the air. The\n<strong>sound card interface</strong> sits between them and handles <strong>audio-frequency\ncoupling</strong> (not RF).</p>\n<p><strong>What it does.</strong></p>\n<ul>\n<li><strong>Receive:</strong> converts the <strong>analog audio from the transceiver into a\ndigital signal</strong> the computer can decode.</li>\n<li><strong>Transmit:</strong> converts the <strong>computer&#39;s digital signal into audio</strong> the\ntransceiver can send.</li>\n<li><strong>Switching:</strong> most interfaces also <strong>switch the transceiver between receive\nand transmit</strong> (PTT).</li>\n<li><strong>Isolation:</strong> <strong>isolation transformers</strong> keep the computer and radio\nelectrically separate, so <strong>hum and interference</strong> from ground loops don&#39;t\nget into your transmitted signal.</li>\n</ul>\n<p><strong>Built-in codecs.</strong> Many modern transceivers have a built-in <strong>audio codec</strong>\n(a sound card in the radio), so you don&#39;t need a separate interface. A USB\nconnector, CAT control or DSP alone doesn&#39;t do that job.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Audio in, audio out, PTT, and no hum.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-007.md"
+    },
+    "B-003-008": {
+      "title": "The linear power supply",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>From wall AC to steady DC, in four stages:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Transformer</strong></td>\n<td>steps the <strong>AC mains voltage up or down</strong> and <strong>isolates</strong> you from the mains</td>\n</tr>\n<tr>\n<td><strong>Rectifier</strong></td>\n<td>converts <strong>AC into (pulsating) DC</strong></td>\n</tr>\n<tr>\n<td><strong>Filter</strong></td>\n<td><strong>smooths</strong> the pulsating DC</td>\n</tr>\n<tr>\n<td><strong>Regulator</strong></td>\n<td>holds the output <strong>voltage constant as the load changes</strong>. It wastes some power as heat, so it usually needs a <strong>heat sink</strong>.</td>\n</tr>\n</tbody></table>\n<p><strong>Overvoltage protection</strong> watches the voltage <strong>at the regulator&#39;s output</strong>,\nthe voltage your radio actually gets. If the regulator fails and the voltage\nrises, it shuts things down before your radio is damaged.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Transform, rectify, filter, regulate: TRFR.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key and block diagrams for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-008.md"
     }
   },
   "explanations": {
@@ -1911,6 +2015,258 @@
     },
     "B-002-009-011": {
       "html": "<p>CHU, WWV and WWVH have provided <strong>accurate time and frequency signals</strong>. Note\nthat CHU&#39;s shortwave broadcasts ended June 22, 2026 (NRC).</p>",
+      "status": "draft"
+    },
+    "B-003-001-001": {
+      "html": "<p>Without an amplifier, the transceiver is the last stage that makes RF power,\nso the low-pass filter goes <strong>as close as possible to the transceiver\noutput</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-001-002": {
+      "html": "<p>With an external amplifier, the amplifier is the last stage that makes RF\npower, so put the low-pass filter <strong>as close as possible to the amplifier\noutput</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-001-003": {
+      "html": "<p>The built-in low-pass filter is there to <strong>reduce harmonic emissions</strong>:\nunwanted signals at multiples of the operating frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-001-004": {
+      "html": "<p>An <strong>SWR meter</strong> shows how well the antenna system&#39;s impedance matches the\ntransmitter. An S-meter measures received signal strength.</p>",
+      "status": "draft"
+    },
+    "B-003-001-005": {
+      "html": "<p>The antenna switch <strong>selects which antenna, or the dummy load</strong>, is\nconnected. It doesn&#39;t tune or point the antenna.</p>",
+      "status": "draft"
+    },
+    "B-003-001-006": {
+      "html": "<p>An <strong>antenna tuner</strong> matches the antenna system to the transmitter, so an\nantenna can often be used on a band it wasn&#39;t designed for.</p>",
+      "status": "draft"
+    },
+    "B-003-001-007": {
+      "html": "<p>A <strong>dummy load</strong> turns RF energy into heat instead of radiating it, so you can\ntest without being heard.</p>",
+      "status": "draft"
+    },
+    "B-003-001-008": {
+      "html": "<p>In the exam&#39;s station line-up, the SWR meter is inserted <strong>right after the\nlow-pass filter</strong>, ahead of the antenna tuner.</p>",
+      "status": "draft"
+    },
+    "B-003-001-009": {
+      "html": "<p>Solid-state finals need a good match, so the <strong>antenna tuner</strong> may need\nre-adjusting when you change frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-002-001": {
+      "html": "<p>The microphone produces an <strong>electrical (audio) signal that drives the speech\namplifier</strong>. It doesn&#39;t make RF.</p>",
+      "status": "draft"
+    },
+    "B-003-002-002": {
+      "html": "<p>A microphone <strong>turns changes in air pressure (sound) into an electrical\nsignal</strong>. An FM mic isn&#39;t special in tone or loudness.</p>",
+      "status": "draft"
+    },
+    "B-003-002-003": {
+      "html": "<p>In FM, the modulator <strong>changes the oscillator&#39;s frequency</strong> in step with the\naudio. Amplitude stays constant.</p>",
+      "status": "draft"
+    },
+    "B-003-002-004": {
+      "html": "<p>What&#39;s different in an FM transmitter is that <strong>the modulator changes the\noscillator&#39;s frequency</strong>. AM, CW and SSB oscillators aren&#39;t modulated that\nway.</p>",
+      "status": "draft"
+    },
+    "B-003-002-005": {
+      "html": "<p>The frequency multiplier <strong>produces the final output carrier frequency</strong> from\nthe lower-frequency oscillator.</p>",
+      "status": "draft"
+    },
+    "B-003-002-006": {
+      "html": "<p>The <strong>frequency multiplier</strong> deliberately produces a harmonic of the\noscillator and uses it as the output frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-002-007": {
+      "html": "<p>The <strong>power amplifier</strong> draws the most power, since it builds the signal up to\nfull transmitter output.</p>",
+      "status": "draft"
+    },
+    "B-003-003-001": {
+      "html": "<p>The <strong>RF amplifier</strong> is the front end: the first stage after the antenna.</p>",
+      "status": "draft"
+    },
+    "B-003-003-002": {
+      "html": "<p>On VHF the <strong>RF amplifier</strong> must be low-noise, because any noise it adds gets\namplified by every stage after it.</p>",
+      "status": "draft"
+    },
+    "B-003-003-003": {
+      "html": "<p>The <strong>mixer</strong> converts every received frequency to one fixed IF, so the\ndetector always works at a single frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-003-004": {
+      "html": "<p>The <strong>local oscillator</strong> sets the received frequency. Changing it changes\nwhich signal the mixer turns into the IF.</p>",
+      "status": "draft"
+    },
+    "B-003-003-005": {
+      "html": "<p>The <strong>IF filter</strong> rejects signals on adjacent channels. It works at the fixed\nIF, so it can be very sharp.</p>",
+      "status": "draft"
+    },
+    "B-003-003-006": {
+      "html": "<p>The <strong>IF amplifier</strong> supplies the final signal level that drives the\ndetector.</p>",
+      "status": "draft"
+    },
+    "B-003-003-007": {
+      "html": "<p>The limiter <strong>removes amplitude variations</strong>, which are mostly noise, since an\nFM signal carries its information in frequency, not amplitude.</p>",
+      "status": "draft"
+    },
+    "B-003-003-008": {
+      "html": "<p>The discriminator <strong>recovers the original modulation (audio)</strong> from the FM\nsignal.</p>",
+      "status": "draft"
+    },
+    "B-003-003-009": {
+      "html": "<p>The volume control adjusts the <strong>AF (audio) amplifier</strong>, which drives the\nspeaker.</p>",
+      "status": "draft"
+    },
+    "B-003-003-010": {
+      "html": "<p>In the exam&#39;s FM receiver, the squelch circuit is part of the <strong>AF\namplifier</strong>. It mutes the audio when no signal is present.</p>",
+      "status": "draft"
+    },
+    "B-003-004-001": {
+      "html": "<p>In a basic CW transmitter, the oscillator&#39;s output is <strong>already at the\ntransmitted frequency</strong>. Later stages raise its power.</p>",
+      "status": "draft"
+    },
+    "B-003-004-002": {
+      "html": "<p>Each stage runs on <strong>direct current (DC)</strong> from the power supply.</p>",
+      "status": "draft"
+    },
+    "B-003-004-003": {
+      "html": "<p>The buffer <strong>stops load changes from shifting the oscillator&#39;s frequency</strong>,\nwhich keeps the signal stable.</p>",
+      "status": "draft"
+    },
+    "B-003-004-004": {
+      "html": "<p>In the three-stage design, the key <strong>controls the carrier&#39;s amplitude</strong>,\nturning the output on and off. It doesn&#39;t switch the oscillator itself.</p>",
+      "status": "draft"
+    },
+    "B-003-004-005": {
+      "html": "<p>The power amplifier <strong>increases the transmitter&#39;s output power</strong>. It doesn&#39;t\nchange the frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-004-006": {
+      "html": "<p>The key <strong>switches the carrier on and off</strong>, which makes the dots and dashes of\nMorse code.</p>",
+      "status": "draft"
+    },
+    "B-003-005-001": {
+      "html": "<p>The antenna <strong>converts electromagnetic waves into electrical currents</strong> that\nthe receiver can amplify.</p>",
+      "status": "draft"
+    },
+    "B-003-005-002": {
+      "html": "<p>The RF amplifier boosts weak signals at the input, which <strong>increases the\nreceiver&#39;s sensitivity</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-005-003": {
+      "html": "<p>The mixer <strong>converts the received signal to the intermediate frequency</strong> by\ncombining it with the local oscillator.</p>",
+      "status": "draft"
+    },
+    "B-003-005-004": {
+      "html": "<p>The local oscillator&#39;s signal is <strong>mixed with the incoming signal to produce\nthe IF</strong>. It sets which frequency you receive.</p>",
+      "status": "draft"
+    },
+    "B-003-005-005": {
+      "html": "<p>The IF filter provides <strong>most of the receiver&#39;s selectivity</strong>: its ability to\npick one signal and reject its neighbours.</p>",
+      "status": "draft"
+    },
+    "B-003-005-006": {
+      "html": "<p>The IF amplifier provides <strong>most of the receiver&#39;s gain</strong>, working at the fixed\nintermediate frequency.</p>",
+      "status": "draft"
+    },
+    "B-003-005-007": {
+      "html": "<p>The product detector <strong>recovers the transmitted modulation</strong>, giving the audio\nfor SSB or the tone for CW.</p>",
+      "status": "draft"
+    },
+    "B-003-005-008": {
+      "html": "<p>The BFO signal is <strong>mixed with the IF in the product detector to recover the\nmodulation</strong>. It replaces the carrier that SSB doesn&#39;t transmit.</p>",
+      "status": "draft"
+    },
+    "B-003-005-009": {
+      "html": "<p>The AF amplifier <strong>increases the level of the recovered audio</strong> so it can\ndrive a speaker or headphones.</p>",
+      "status": "draft"
+    },
+    "B-003-005-010": {
+      "html": "<p>An audio band-pass filter belongs in the <strong>AF amplifier</strong>, since it works on\naudio after detection.</p>",
+      "status": "draft"
+    },
+    "B-003-006-001": {
+      "html": "<p>The fixed RF oscillator <strong>produces an RF carrier</strong> at one frequency, which the\nbalanced modulator combines with the audio.</p>",
+      "status": "draft"
+    },
+    "B-003-006-002": {
+      "html": "<p><strong>Microphones usually put out very little power</strong>, so the speech amplifier\nboosts their signal to a usable level.</p>",
+      "status": "draft"
+    },
+    "B-003-006-003": {
+      "html": "<p>The filter after the balanced modulator <strong>removes the unwanted sideband</strong>,\nleaving single sideband.</p>",
+      "status": "draft"
+    },
+    "B-003-006-004": {
+      "html": "<p>The sideband filter is tuned <strong>near the fixed RF oscillator&#39;s frequency</strong>,\nwhere the two sidebands sit before mixing.</p>",
+      "status": "draft"
+    },
+    "B-003-006-005": {
+      "html": "<p>The speech amplifier <strong>amplifies the audio you want to send</strong> before it reaches\nthe balanced modulator.</p>",
+      "status": "draft"
+    },
+    "B-003-006-006": {
+      "html": "<p>The <strong>mixer</strong> moves the SSB signal to the operating frequency by combining it\nwith the VFO.</p>",
+      "status": "draft"
+    },
+    "B-003-006-007": {
+      "html": "<p>The <strong>variable frequency oscillator</strong> sets the final transmit frequency. It&#39;s\nwhat you tune.</p>",
+      "status": "draft"
+    },
+    "B-003-006-008": {
+      "html": "<p>The <strong>final amplifier</strong> usually includes high-SWR protection, since a bad match\ncan damage it.</p>",
+      "status": "draft"
+    },
+    "B-003-006-009": {
+      "html": "<p>The <strong>balanced modulator</strong> moves the voice from the audio range into the radio\nrange by combining it with the RF carrier.</p>",
+      "status": "draft"
+    },
+    "B-003-007-001": {
+      "html": "<p>On receive, the interface <strong>converts the transceiver&#39;s analog audio into a\ndigital signal</strong> for the computer.</p>",
+      "status": "draft"
+    },
+    "B-003-007-002": {
+      "html": "<p>On transmit, it <strong>converts the computer&#39;s digital signal into audio</strong> that the\ntransceiver can send.</p>",
+      "status": "draft"
+    },
+    "B-003-007-003": {
+      "html": "<p>Most sound card interfaces also <strong>switch the transceiver between receive and\ntransmit</strong> (PTT control).</p>",
+      "status": "draft"
+    },
+    "B-003-007-004": {
+      "html": "<p>The interface provides <strong>audio-frequency coupling between the computer and the\ntransceiver</strong>. It doesn&#39;t carry RF.</p>",
+      "status": "draft"
+    },
+    "B-003-007-005": {
+      "html": "<p>Isolation transformers keep the two units electrically separate, so <strong>hum and\ninterference don&#39;t get into the transmitted signal</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-007-006": {
+      "html": "<p>Those transceivers have a built-in <strong>audio codec</strong>, which does the sound card&#39;s\njob. USB or CAT alone doesn&#39;t.</p>",
+      "status": "draft"
+    },
+    "B-003-008-001": {
+      "html": "<p>Overvoltage protection monitors the voltage <strong>at the regulator&#39;s output</strong>, the\nvoltage the equipment actually receives.</p>",
+      "status": "draft"
+    },
+    "B-003-008-002": {
+      "html": "<p>The transformer <strong>steps the AC mains voltage up or down as needed and isolates\nthe supply</strong> from the mains.</p>",
+      "status": "draft"
+    },
+    "B-003-008-003": {
+      "html": "<p>The rectifier <strong>converts alternating current into direct current</strong>, at this\npoint still pulsating.</p>",
+      "status": "draft"
+    },
+    "B-003-008-004": {
+      "html": "<p>The filter <strong>smooths the pulsating DC</strong> from the rectifier into steadier DC.</p>",
+      "status": "draft"
+    },
+    "B-003-008-005": {
+      "html": "<p>The regulator <strong>keeps the output voltage constant as the demand on the supply\nchanges</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-008-006": {
+      "html": "<p>The <strong>voltage regulator</strong> usually needs a heat sink, because it gets rid of\nexcess power as heat.</p>",
       "status": "draft"
     }
   }
