@@ -27,17 +27,22 @@ import './question-card.js';
 import './chapter-list.js';
 import './site-footer.js';
 import './lesson-view.js';
+import './start-here.js';
+import './course-map.js';
+import { COURSE } from '../data/course-content.js';
+import { COURSE_COMPLETED_KEY, STUDY_PLAN_KEY, markCompleted, nextTopic, type PathId, type StudyPlan } from '../lib/learning-paths.js';
 import './review-session.js';
 import './exam-session.js';
 import './install-dialog.js';
 import './update-toast.js';
 import type { SubjectBlock, SubsectionStat } from './chapter-list.js';
 
-type Tab = 'practice' | 'review' | 'exam';
+type Tab = 'start' | 'course' | 'practice' | 'review' | 'exam';
+type Origin = 'practice' | 'course';
 type View =
   | { kind: 'practice-pick' }
-  | { kind: 'lesson'; section: string }
-  | { kind: 'practice'; questions: ExamQuestion[]; index: number; section: string };
+  | { kind: 'lesson'; section: string; origin?: Origin }
+  | { kind: 'practice'; questions: ExamQuestion[]; index: number; section: string; origin?: Origin };
 
 /** EN study view per bank (CA banks carry the FR data separately; EN is keyed). */
 const bankData: Partial<Record<BankDefinition['id'], ExamQuestion[]>> = {
@@ -64,6 +69,18 @@ export class ExamShell extends LitElement {
   @property({ attribute: false }) banks: BankDefinition[] = BANKS;
   @state() bank: BankDefinition = BANKS[0]!;
   @state() tab: Tab = 'practice';
+  /**
+   * Guild edition UI: adds the "Start here" and "Course" tabs (the three
+   * learning paths) and opens on "Start here". src/main.ts turns it on;
+   * off by default so the upstream behaviour and tests are unchanged.
+   */
+  @property({ type: Boolean }) edition = false;
+  /** Guided-path topics the learner completed (syllabus order). */
+  @state() courseCompleted: string[] = [];
+  /** Latest test-first study plan. */
+  @state() plan: StudyPlan | null = null;
+  private tabTouched = false;
+  private pathsLoadedFrom: ProgressStore | null = null;
   @state() view: View = { kind: 'practice-pick' };
   /** Per-section progress for the chapter list (loaded from the store, async). */
   @state() sectionStats: SubsectionStat[] = [];
@@ -133,6 +150,9 @@ export class ExamShell extends LitElement {
     if (changed.has('banks') && this.banks.length && !this.banks.includes(this.bank)) {
       this.bank = this.banks[0]!;
     }
+    if (changed.has('edition') && this.edition && !this.tabTouched) {
+      this.tab = 'start';
+    }
   }
 
   updated(changed: Map<string, unknown>): void {
@@ -140,6 +160,7 @@ export class ExamShell extends LitElement {
     // a store swapped in after mount (tests, or the shell wiring) re-runs
     // the restore exactly once per store instance
     if (this.progress !== this.restoredFrom) void this.restoreBank();
+    if (this.edition && this.progress !== this.pathsLoadedFrom) void this.loadPaths();
     // Real per-section progress: the chapter list must never show fake zeros
     // once the user has studied. Load on every change that can move a record
     // (bank switch, view back to the pick screen) — recordAnswer fires after
@@ -420,20 +441,26 @@ export class ExamShell extends LitElement {
         >${this.uiLang === 'fr' ? 'EN' : 'FR'}</button>`}
       </div>
       <div class="tabs" role="tablist" aria-label="${t('a11y.modes')}">
-        ${(['practice', 'review', 'exam'] as const).map(tab => html`
+        ${(this.edition ? (['start', 'course', 'practice', 'review', 'exam'] as const) : (['practice', 'review', 'exam'] as const)).map(tab => html`
           <button
             class="tab"
             role="tab"
+            data-tab="${tab}"
             aria-selected="${this.tab === tab}"
-            @click="${() => {
-              this.tab = tab;
-              this.view = { kind: 'practice-pick' };
-            }}"
+            @click="${() => this.goTab(tab)}"
           >${t(`tab.${tab}`)}</button>
         `)}
       </div>
       <div class="content">
-        ${this.tab === 'practice' ? this.renderPractice() : this.tab === 'review' ? html`
+        ${this.tab === 'start' ? html`
+          <start-here
+            .completed="${this.courseCompleted.length}"
+            .totalTopics="${this.bank.sections.length}"
+            .lessons="${Object.keys(COURSE.topics).length}"
+            .plan="${this.plan}"
+            @choose-path="${(e: CustomEvent) => this.choosePath(e.detail.path as PathId)}"
+          ></start-here>
+        ` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
           <review-session
             .store="${this.progress}"
             .bank="${this.bank.id}"
@@ -452,8 +479,16 @@ export class ExamShell extends LitElement {
     `;
   }
 
-  private renderPractice(): unknown {
+  private renderStudy(origin: Origin): unknown {
     const v = this.view;
+    if (v.kind === 'practice-pick' && origin === 'course') {
+      return html`<course-map
+        .sections="${this.bank.sections}"
+        .completed="${this.courseCompleted}"
+        .plan="${this.plan}"
+        @open-topic="${(e: CustomEvent) => this.openTopic(e.detail.section as string, 'course')}"
+      ></course-map>`;
+    }
     if (v.kind === 'practice-pick') {
       // block/section stats load asynchronously from the store — while empty
       // (no data yet) the chapter list renders nothing: never fake zeros.
@@ -472,12 +507,7 @@ export class ExamShell extends LitElement {
         ` : ''}
         <chapter-list
         .blocks="${this.blocks}"
-        @section-start="${(e: CustomEvent) => {
-          const section = e.detail.section as string;
-          this.view = lessonFor(section)
-            ? { kind: 'lesson', section }
-            : { kind: 'practice', questions: this.sectionQuestions(section), index: 0, section };
-        }}"
+        @section-start="${(e: CustomEvent) => this.openTopic(e.detail.section as string, 'practice')}"
       ></chapter-list>`;
     }
     if (v.kind === 'lesson') {
@@ -487,10 +517,18 @@ export class ExamShell extends LitElement {
           .lesson="${lessonFor(v.section)}"
           .questionCount="${this.sectionQuestions(v.section).length}"
           @back="${() => { this.view = { kind: 'practice-pick' }; }}"
-          @start-practice="${() => { this.view = { kind: 'practice', questions: this.sectionQuestions(v.section), index: 0, section: v.section }; }}"
+          @start-practice="${() => { this.view = { kind: 'practice', questions: this.sectionQuestions(v.section), index: 0, section: v.section, origin }; }}"
         ></lesson-view>`;
     }
     if (v.index >= v.questions.length) {
+      if (origin === 'course') {
+        const next = nextTopic(this.bank.sections, new Set(this.courseCompleted));
+        return html`<div class="done-note course-done">
+          <p>${t('course.topicDone', { s: v.section })}</p>
+          ${next ? html`<button class="back next-topic" @click="${() => this.openTopic(next, 'course')}">${t('course.nextTopic', { s: next })}</button>` : html`<p>${t('course.allDone')}</p>`}
+          <button class="back" @click="${() => { this.view = { kind: 'practice-pick' }; }}">${t('course.map')}</button>
+        </div>`;
+      }
       return html`<div class="done-note">${t('section.complete', { s: v.section })}</div>`;
     }
     const q = v.questions[v.index]!;
@@ -503,9 +541,55 @@ export class ExamShell extends LitElement {
       <question-card
         .question="${q}"
         @answered="${(e: CustomEvent) => void this.handleAnswered(q, e.detail.correct)}"
-        @next="${() => { this.view = { ...v, index: v.index + 1, questions: v.questions, section: v.section }; }}"
+        @next="${() => this.advance(v, origin)}"
       ></question-card>
     `;
+  }
+
+  /* --------------------------- learning paths --------------------------- */
+
+  private goTab(tab: Tab): void {
+    this.tabTouched = true;
+    this.tab = tab;
+    this.view = { kind: 'practice-pick' };
+  }
+
+  private choosePath(path: PathId): void {
+    this.goTab(path === 'guided' ? 'course' : path === 'question' ? 'practice' : 'exam');
+  }
+
+  /** Open a topic: its lesson first when one exists, else its questions. */
+  private openTopic(section: string, origin: Origin): void {
+    this.tabTouched = true;
+    if (origin === 'course') this.tab = 'course';
+    this.view = lessonFor(section)
+      ? { kind: 'lesson', section, origin }
+      : { kind: 'practice', questions: this.sectionQuestions(section), index: 0, section, origin };
+  }
+
+  private advance(v: Extract<View, { kind: 'practice' }>, origin: Origin): void {
+    const index = v.index + 1;
+    if (origin === 'course' && index >= v.questions.length) void this.completeTopic(v.section);
+    this.view = { ...v, index };
+  }
+
+  private async completeTopic(section: string): Promise<void> {
+    this.courseCompleted = markCompleted(this.bank.sections, this.courseCompleted, section);
+    try { await this.progress.setSetting(COURSE_COMPLETED_KEY, this.courseCompleted); } catch { /* full store: session still works */ }
+  }
+
+  private async loadPaths(): Promise<void> {
+    const store = this.progress;
+    this.pathsLoadedFrom = store;
+    try {
+      const [completed, plan] = await Promise.all([
+        store.getSetting<string[]>(COURSE_COMPLETED_KEY, []),
+        store.getSetting<StudyPlan | null>(STUDY_PLAN_KEY, null),
+      ]);
+      if (store !== this.progress) return;
+      this.courseCompleted = Array.isArray(completed) ? completed.filter(s => this.bank.sections.includes(s)) : [];
+      this.plan = plan && Array.isArray(plan.topics) ? plan : null;
+    } catch { /* settings inaccessible: start fresh */ }
   }
 
   /* ------------------------------ practice ------------------------------ */

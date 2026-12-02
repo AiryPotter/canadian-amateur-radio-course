@@ -21,5 +21,5 @@ const app = document.querySelector<HTMLElement>('#app');
 
 if (app) {
   // Only the edition's banks are offered (Canadian Basic).
-  render(html`<exam-shell .banks="${APP_BANKS}"></exam-shell>`, app);
+  render(html`<exam-shell .banks="${APP_BANKS}" .edition="${true}"></exam-shell>`, app);
 }
