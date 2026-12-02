@@ -110,6 +110,18 @@ describe('exam-session verdict counts unanswered as incorrect', () => {
     expect(text.toLowerCase()).toContain('5 unanswered');
   });
 
+  it('CA Basic results are grouped by the 8 official RIC-3 modules (Guild edition)', async () => {
+    const { el, text } = await verdictFor('ca-basic', { answeredCorrect: 100, answeredWrong: 0, total: 100 });
+    const rows = [...el.shadowRoot.querySelectorAll('table.breakdown.modules tr')].slice(1) as HTMLTableRowElement[];
+    expect(rows).toHaveLength(8);
+    const cells = rows.map(r => [...r.querySelectorAll('td')].map(td => td.textContent!.replace(/\s+/g, ' ').trim()));
+    expect(cells.map(c => c[2])).toEqual(['25', '9', '21', '6', '13', '13', '8', '5']);
+    expect(cells[0]![0]).toContain('B-001');
+    expect(cells[0]![0]).toContain('Regulations and Policies');
+    expect(text).toContain('PASS');
+    expect(text.toLowerCase()).toContain('honours');
+  });
+
   it('submitting with unanswered questions asks first (confirm), and a decline keeps the session', async () => {
     const confirm = vi.fn(() => false);
     (window as any).confirm = confirm;

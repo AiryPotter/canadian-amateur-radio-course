@@ -62,7 +62,10 @@ not traced to an official source as unverified.
 - `src/data/exam-banks.ts` is the upstream bank registry and question schema.
   `src/data/app-config.ts` holds the edition config and identity.
 - Pipeline: `data/raw/` (verbatim ISED file) → `scripts/parse-ca.ts` →
-  `src/data/banks/ca-basic.json` (committed).
+  `src/data/banks/ca-basic.json` (committed). `data/manifest.json` records
+  checksums and counts. `src/data/official-structure.ts` holds the official
+  exam structure (RIC-3 §5.1). `.github/workflows/ised-watch.yml` checks
+  ISED weekly for bank changes.
 - `docs/upstream/` holds Tartanleaf's original specs and plans (history; not
   our plan).
 - Deploy: GitHub Pages at `/canadian-amateur-radio-course/` (`BASE_PATH`
@@ -75,10 +78,12 @@ npm run dev            # dev server
 npm run typecheck      # tsc --noEmit
 npm test               # vitest (the PWA tests read dist/, so build first)
 npm run build          # production PWA into dist/
-npm run validate       # typecheck + build + test: must be green before every push
+npm run verify:data    # raw ISED file vs data/manifest.json + official structure
+npm run validate       # typecheck + verify:data + build + test: green before every push
 npm run pools          # re-parse raw banks (only after a deliberate data update)
+npm run verify:data -- --write   # re-stamp the manifest after a reviewed data update
 ```
-Phases 2 and 3 add `npm run verify:data` and `npm run content`.
+Phase 3 adds `npm run content`.
 
 ## Working protocol (one session = one push)
 1. Read this file, then the next ⏳ row in
@@ -87,7 +92,7 @@ Phases 2 and 3 add `npm run verify:data` and `npm run content`.
    assumptions.
 3. Make the smallest coherent change. Keep business logic out of components
    where practical. Add or update tests with every behaviour change.
-4. Run `npm run validate` (and `npm run verify:data` once it exists).
+4. Run `npm run validate` (it includes `npm run verify:data`).
    **Do not claim success if a check was skipped or failed.**
 5. Update the push's row in `docs/PUSH_SCHEDULE.md` (✅ + date) and the
    roadmap, if the phase completed.

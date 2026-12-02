@@ -1,0 +1,37 @@
+name: Watch ISED question bank
+
+# Weekly: download ISED's official Basic bank and compare it with the
+# verbatim copy recorded in data/manifest.json. A failed run means ISED has
+# published a changed bank: review it, run scripts/fetch-pools.sh with
+# FETCH_POOLS=1, `npm run pools`, then `npm run verify:data -- --write`.
+
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download the official bank and compare checksums
+        run: |
+          set -euo pipefail
+          url="$(jq -r '.banks["ca-basic"].sourceUrl' data/manifest.json)"
+          expected="$(jq -r '.banks["ca-basic"].sha256' data/manifest.json)"
+          tmp="$(mktemp -d)"
+          curl -fsSL --retry 3 "$url" -o "$tmp/bank.zip"
+          unzip -q "$tmp/bank.zip" -d "$tmp/bank"
+          actual="$(sha256sum "$tmp/bank/amat_basic_quest_delim.txt" | cut -d' ' -f1)"
+          echo "expected $expected"
+          echo "actual   $actual"
+          if [ "$actual" != "$expected" ]; then
+            echo "::error::ISED's Basic question bank has changed since data/manifest.json was stamped. Review and update the data (see this workflow's header)."
+            exit 1
+          fi
+          echo "ISED Basic bank unchanged."

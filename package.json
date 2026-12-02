@@ -20,7 +20,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "pools": "vite-node --script scripts/parse-ca.ts && vite-node --script scripts/parse-us.ts && vite-node --script scripts/validate-pools.ts",
-    "validate": "npm run typecheck && npm run build && npm run test"
+    "validate": "npm run typecheck && npm run verify:data && npm run build && npm run test",
+    "verify:data": "vite-node --script scripts/verify-data.ts"
   },
   "dependencies": {
     "idb": "^8.0.3",

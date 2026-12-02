@@ -67,6 +67,11 @@ export interface BankDefinition {
   examLength: number; // questions per mock exam (all banks draw section-distributed samples)
   passPercent: number; // pass mark in whole percent (e.g. 74 = 74%)
   honoursPercent?: number; // optional second bar (CA Basic: 80% earns the Honours certificate)
+  /**
+   * Draw rule: exactly one question from each section (ISED Basic: RIC-3 §5.1,
+   * 100 questions from 100 topics). When unset, sections get proportional quotas.
+   */
+  oneQuestionPerSection?: boolean;
   sections: string[]; // ordered section list
   bookCta: BookCta;
   bookCtaFr?: BookCta;
@@ -221,6 +226,7 @@ export const BANKS: BankDefinition[] = [
     examLength: 100,
     passPercent: 70,
     honoursPercent: 80,
+    oneQuestionPerSection: true,
     sections: sectionsOf(CA_BASIC),
     bookCta: { label: 'Read RadioBook 3', href: 'https://radiobook.ca/b3' },
     bookCtaFr: { label: 'Lire RadioBook 3', href: 'https://radiobook.ca/b3' },

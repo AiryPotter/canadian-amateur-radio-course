@@ -4,14 +4,14 @@ One push = one work session = one coherent change on `main`.
 
 **Cadence:** about 2 sessions a week. Target weeks are planning aids, not
 deadlines.
-**Rule for every push:** run `npm run validate` and `npm run verify:data`
-(from Push 2 on), both green, before pushing. Then update the status column
+**Rule for every push:** run `npm run validate` (it includes
+`npm run verify:data` since Push 2) and get it green before pushing. Then update the status column
 here in the same push.
 
 | # | Target week | Phase | Scope | Done when | Status |
 |---|---|---|---|---|---|
 | 1 | 2026-11-30 | 1 Foundation | Fork import, Canadian-only English edition, branding, licences, CLAUDE.md, docs, CI and Pages workflows | validate green; app shows Canadian Basic only | ✅ 2026-12-02 |
-| 2 | 2026-11-30 | 2 Exam fidelity | One question per topic rule, module breakdown, data manifest and verification, fresh ISED download compared | structure and manifest tests green in CI | ⏳ |
+| 2 | 2026-11-30 | 2 Exam fidelity | One question per topic rule, module breakdown, data manifest and verification, fresh ISED download compared | structure and manifest tests green in CI | ✅ 2026-12-02 |
 | 3 | 2026-11-30 | 3 Content system | `content/` format, build and validation, lesson view and explanations in the app, guide, B-001-001 reference lesson | B-001-001 visible in the app; content checks in CI | ⏳ |
 | 4 | 2026-12-07 | 4 Paths | "Start here" with three paths; guided path (module map → lesson → topic quiz → complete) | guided path works end to end with tests | ⏳ |
 | 5 | 2026-12-07 | 4 Paths | Test-first: placement exam → weak-topic study plan; "missed questions" drill | plan generated from a stored attempt; tests | ⏳ |
@@ -40,5 +40,5 @@ here in the same push.
 
 1. Read `CLAUDE.md`, then the row for the next ⏳ push.
 2. Do **only** that push's scope.
-3. `npm run validate` and `npm run verify:data`, both green.
+3. `npm run validate` green (it runs typecheck, data verification, build and tests).
 4. Mark the row ✅ with the date and commit, then push to `main`.

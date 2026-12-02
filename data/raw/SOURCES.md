@@ -9,6 +9,8 @@
 ## Canada (Crown copyright — ship VERBATIM with attribution, no alteration)
 - basic/amat_basic_quest_delim.txt: https://apc-cap.ic.gc.ca/datafiles/amat_basic_quest.zip
   (ISED Basic bank, re-based 2025-07-15, 984 questions, EN+FR in one file)
+  Re-downloaded 2026-12-02: byte-identical (SHA-256 34c7cd79…284f). Checksums and
+  counts are recorded in data/manifest.json and checked by `npm run verify:data`.
 - advanced/amat_adv_quest_delim.txt: https://apc-cap.ic.gc.ca/datafiles/amat_adv_quest.zip
   (ISED Advanced bank — expect a re-write in 2026; pipeline re-run, not a code change)
 - Explanations are a SEPARATE annotation layer keyed by question id — never edits to bank text.

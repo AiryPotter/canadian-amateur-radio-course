@@ -89,9 +89,13 @@ Licence.
 
 - Upstream's mock-exam sampler allocates questions in proportion to topic
   size. For the current bank this happens to give exactly one question per
-  topic (0 topics skipped or doubled in 200 seeded exams). Phase 2 makes
-  "one per topic" an explicit rule with tests, so a future bank revision with
-  uneven topic sizes cannot break it.
+  topic (0 topics skipped or doubled in 200 seeded exams). Since Push 2,
+  "one per topic" is an explicit rule (`oneQuestionPerSection` in
+  `src/data/exam-banks.ts`), with tests that include an uneven-size bank.
+- 2026-12-02: ISED's current download is byte-identical to the shipped copy
+  (SHA-256 `34c7cd79…284f`, recorded in `data/manifest.json`). ISED
+  regenerates the zip daily, so its date changes while the content stays the
+  same. `.github/workflows/ised-watch.yml` re-checks weekly.
 
 ## Sources
 

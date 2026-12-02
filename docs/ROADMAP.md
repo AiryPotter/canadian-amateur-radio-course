@@ -40,15 +40,16 @@ dated, push-by-push plan is in [PUSH_SCHEDULE.md](PUSH_SCHEDULE.md).
 **Done when:** typecheck, tests and build pass, and the app shows only
 Canadian Basic with the new identity.
 
-### Phase 2: Exam fidelity and data provenance (Push 2)
+### Phase 2: Exam fidelity and data provenance (Push 2) ✅
 - "One question from each of the 100 topics" becomes an explicit exam rule,
   locked by tests (module split 25/9/21/6/13/13/8/5).
 - Mock-exam results grouped by the 8 official modules, with their RIC-3 titles.
 - Data manifest (`data/manifest.json`): SHA-256 of ISED's file, source URL,
   fetch date, bank date, counts per module and topic.
 - `npm run verify:data` plus tests that fail if the data drifts from the
-  manifest or the official structure. CI runs it.
-- Re-download ISED's file and compare it with the shipped copy.
+  manifest or the official structure. CI runs it (inside `npm run validate`).
+- Re-download ISED's file and compare it with the shipped copy: identical.
+- A weekly workflow re-checks ISED's download and fails if the bank changes.
 
 **Done when:** the structure tests pass, the manifest matches the fresh
 download, and CI runs data verification.

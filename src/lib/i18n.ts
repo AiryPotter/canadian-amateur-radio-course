@@ -79,6 +79,7 @@ const en = {
   'exam.unansweredLine': '{{n}} unanswered — counted as incorrect',
   'exam.honoursBadge': 'Honours — {{p}}% ≥ {{h}}%',
   'exam.sectionH': 'Section',
+  'exam.moduleH': 'Module',
   'exam.correctH': 'Correct',
   'exam.ofH': 'Of',
   'exam.done': 'Done',

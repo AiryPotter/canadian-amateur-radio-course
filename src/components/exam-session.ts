@@ -14,6 +14,7 @@ import type { ProgressStore, ExamSession as StoredSession, ExamAttempt } from '.
 import { contentIdentityFromQuestion } from '../lib/ident.js';
 import { getLang, onLangChange, t, type Lang } from '../lib/i18n.js';
 import { inFormControl, onWindowKey } from '../lib/keys.js';
+import { moduleBreakdown } from '../data/official-structure.js';
 import './question-card.js';
 
 /** Bank questions by id (the shipped v1 banks; parked banks resolve empty). */
@@ -151,6 +152,8 @@ export class ExamSession extends LitElement {
       text-align: left;
       font-family: var(--font-mono, monospace);
     }
+    table.breakdown.modules td:first-child { font-family: var(--font-body, system-ui, sans-serif); }
+    table.breakdown .code { font-family: var(--font-mono, monospace); opacity: 0.75; margin-right: 6px; }
 
     .history {
       margin-top: 16px;
@@ -195,9 +198,18 @@ export class ExamSession extends LitElement {
 
   /* ------------------------- static pure logic ------------------------- */
 
-  /** Sample `bank.examLength` questions distributed across `sections`. */
-  static sampleQuestions(bank: BankDefinition, seed: number): ExamQuestion[] {
-    const questions = bankQuestions[bank.id] ?? [];
+  /**
+   * Sample `bank.examLength` questions distributed across `sections`.
+   * Banks with `oneQuestionPerSection` (ISED Basic) get exactly one question
+   * from every section, as on the real exam; others get proportional quotas.
+   * `pool` defaults to the bank's shipped questions (tests may inject one).
+   */
+  static sampleQuestions(
+    bank: BankDefinition,
+    seed: number,
+    pool: ExamQuestion[] = bankQuestions[bank.id] ?? [],
+  ): ExamQuestion[] {
+    const questions = pool;
     const bySection = new Map<string, ExamQuestion[]>();
     for (const q of questions) {
       const list = bySection.get(q.section) ?? [];
@@ -208,6 +220,20 @@ export class ExamSession extends LitElement {
     if (sections.length === 0) return [];
 
     const rand = rng(seed);
+    if (bank.oneQuestionPerSection) {
+      // the official rule: one question from each section, in syllabus order
+      // (same RNG consumption as the quota path, so seeded papers are stable)
+      return sections.map(s => {
+        const pool = [...(bySection.get(s) ?? [])];
+        for (let j = pool.length - 1; j > 0; j--) {
+          const k = Math.floor(rand() * (j + 1));
+          const tmp = pool[j]!;
+          pool[j] = pool[k]!;
+          pool[k] = tmp;
+        }
+        return pool[0]!;
+      });
+    }
     // proportional quota per section, largest-remainder rounding to hit the total exactly
     const quotas = sections.map(s => {
       const pool = (bySection.get(s) ?? []).length;
@@ -534,12 +560,21 @@ export class ExamSession extends LitElement {
         <div>${t('exam.theBar', { c: right, n: total, p: bank.passPercent, h: bank.honoursPercent ? t('exam.honoursSuffix', { p: bank.honoursPercent }) : '' })}</div>
         ${unanswered > 0 ? html`<div class="unanswered">${t('exam.unansweredLine', { n: unanswered })}</div>` : nothing}
         ${v.honours ? html`<div class="honours">${t('exam.honoursBadge', { p: Math.round(v.percent), h: bank.honoursPercent ?? 0 })}</div>` : nothing}
-        <table class="breakdown">
-          <tr><th>${t('exam.sectionH')}</th><th>${t('exam.correctH')}</th><th>${t('exam.ofH')}</th></tr>
-          ${Object.entries(sectionRows).map(([section, r]) => html`
-            <tr><td>${section}</td><td>${r.right}</td><td>${r.total}</td></tr>
-          `)}
-        </table>
+        ${bank.oneQuestionPerSection ? html`
+          <table class="breakdown modules">
+            <tr><th>${t('exam.moduleH')}</th><th>${t('exam.correctH')}</th><th>${t('exam.ofH')}</th></tr>
+            ${moduleBreakdown(sectionRows).map(m => html`
+              <tr><td><span class="code">${m.code}</span> ${m.title}</td><td>${m.right}</td><td>${m.total}</td></tr>
+            `)}
+          </table>
+        ` : html`
+          <table class="breakdown">
+            <tr><th>${t('exam.sectionH')}</th><th>${t('exam.correctH')}</th><th>${t('exam.ofH')}</th></tr>
+            ${Object.entries(sectionRows).map(([section, r]) => html`
+              <tr><td>${section}</td><td>${r.right}</td><td>${r.total}</td></tr>
+            `)}
+          </table>
+        `}
         <p><button class="primary" @click="${() => void this.abandon()}">${t('exam.done')}</button></p>
       </div>
     `;

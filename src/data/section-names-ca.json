@@ -2,14 +2,14 @@
   "$comment": "Subject-block and subsection titles for the ISED Canadian question banks, derived by the RadioBook team from each block's question content, as UI metadata. This file does not alter the ISED bank text (which ships verbatim).",
   "ca-basic": {
     "blocks": {
-      "B-001": "Regulations and operating requirements",
-      "B-002": "Operating procedures and Q signals",
-      "B-003": "Station equipment: transmitters, receivers, power and RF safety",
-      "B-004": "Semiconductors and amplifiers",
-      "B-005": "Electrical principles: current, voltage, Ohm's law and resonance",
-      "B-006": "Feed lines, antennas and SWR",
-      "B-007": "Propagation and the ionosphere",
-      "B-008": "Interference and its reduction"
+      "B-001": "Regulations and Policies",
+      "B-002": "Operating and Procedures",
+      "B-003": "Station Assembly, Practice and Safety",
+      "B-004": "Circuit Components",
+      "B-005": "Basic Electronics and Theory",
+      "B-006": "Feedlines and Antenna Systems",
+      "B-007": "Radio Wave Propagation",
+      "B-008": "Interference and Suppression"
     },
     "subsections": {
       "B-001-001": "Regulatory authority documents",

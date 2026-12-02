@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "note": "Provenance of the verbatim ISED data. Written by `npm run verify:data -- --write`; do not edit by hand.",
+  "banks": {
+    "ca-basic": {
+      "title": "Basic Qualification Question Bank for Amateur Radio Operator Certificate Examinations",
+      "author": "Innovation, Science and Economic Development Canada (ISED)",
+      "sourceUrl": "https://apc-cap.ic.gc.ca/datafiles/amat_basic_quest.zip",
+      "rawFile": "data/raw/ca/basic/amat_basic_quest_delim.txt",
+      "sha256": "34c7cd7967addfde648c566d0ecf25bf3d1e071c603b5101cfecc7bd0cbc284f",
+      "bytes": 517316,
+      "bankEffectiveDate": "2025-07-15",
+      "firstFetched": "2026-11-05",
+      "lastVerifiedAgainstSource": "2026-12-02",
+      "questions": 984,
+      "topics": 100,
+      "modules": {
+        "B-001": {
+          "topics": 25,
+          "questions": 199
+        },
+        "B-002": {
+          "topics": 9,
+          "questions": 99
+        },
+        "B-003": {
+          "topics": 21,
+          "questions": 199
+        },
+        "B-004": {
+          "topics": 6,
+          "questions": 63
+        },
+        "B-005": {
+          "topics": 13,
+          "questions": 142
+        },
+        "B-006": {
+          "topics": 13,
+          "questions": 140
+        },
+        "B-007": {
+          "topics": 8,
+          "questions": 87
+        },
+        "B-008": {
+          "topics": 5,
+          "questions": 55
+        }
+      },
+      "generatedFile": "src/data/banks/ca-basic.json",
+      "generatedSha256": "f241bc8f3ade400277e9b4c7ff87fb08239fe0fa9a38cdc7510b523fc38dbb68"
+    }
+  }
+}
