@@ -8,6 +8,20 @@ const base = process.env.BASE_PATH ?? '/canadian-amateur-radio-course/';
 
 export default defineConfig({
   base,
+  build: {
+    rollupOptions: {
+      output: {
+        // Keep every precached file under the 2 MiB workbox cap: the course
+        // content and the Canadian Basic bank each get their own chunk
+        // instead of riding the entry chunk.
+        manualChunks(id) {
+          if (id.includes('/src/data/content/')) return 'course-content';
+          if (id.endsWith('/src/data/banks/ca-basic.json')) return 'bank-ca-basic';
+          return undefined;
+        },
+      },
+    },
+  },
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',

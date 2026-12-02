@@ -1168,6 +1168,84 @@
         }
       ],
       "file": "content/basic/B-005/B-005-007.md"
+    },
+    "B-005-008": {
+      "title": "Decibels",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What a decibel is.</strong> The <strong>decibel (dB)</strong> expresses the <strong>ratio of two\nsignal levels</strong> on a logarithmic scale: dB = 10 × log₁₀(P2 ÷ P1).</p>\n<p><strong>Power ratios to remember:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Change</th>\n<th>dB</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>× 2</td>\n<td><strong>+3 dB</strong></td>\n</tr>\n<tr>\n<td>× 4</td>\n<td><strong>+6 dB</strong></td>\n</tr>\n<tr>\n<td>× 8</td>\n<td>+9 dB</td>\n</tr>\n<tr>\n<td>× 10</td>\n<td><strong>+10 dB</strong></td>\n</tr>\n<tr>\n<td>× 100</td>\n<td>+20 dB</td>\n</tr>\n<tr>\n<td>× 1000</td>\n<td>+30 dB</td>\n</tr>\n<tr>\n<td>÷ 2</td>\n<td>−3 dB</td>\n</tr>\n<tr>\n<td>÷ 4</td>\n<td>−6 dB</td>\n</tr>\n<tr>\n<td>÷ 10</td>\n<td>−10 dB</td>\n</tr>\n</tbody></table>\n<p><strong>dB values add.</strong> For example, 9 dB = 3 + 3 + 3 dB = × 2 × 2 × 2 = <strong>× 8</strong>.</p>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>2 W hand-held + 9 dB amplifier: 2 × 8 = <strong>16 W</strong>.</li>\n<li>100 W through a feed line with 6 dB loss: 100 ÷ 4 = <strong>25 W</strong> at the antenna.</li>\n<li>5 W → 50 W is × 10 = <strong>10 dB</strong> of gain.</li>\n<li>Cut power by 10 (200 W → 20 W) and the S-meter drops <strong>10 dB</strong>: &quot;S9 + 10\ndB&quot; becomes <strong>S9</strong>.</li>\n<li>To drop a &quot;S9 + 30 dB&quot; report to S9, cut power by 1000: 100 W → <strong>0.1 W</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-008.md"
+    },
+    "B-005-009": {
+      "title": "Inductors and capacitors in combination",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Inductors behave like resistors:</strong></p>\n<ul>\n<li><strong>Series:</strong> values add. Two 12 mH in series = <strong>24 mH</strong>.</li>\n<li><strong>Parallel:</strong> two equal inductors give <strong>half</strong> the value. Two 20 mH in\nparallel = <strong>10 mH</strong>.</li>\n</ul>\n<p><strong>Capacitors do the opposite:</strong></p>\n<ul>\n<li><strong>Parallel:</strong> values add. Two 24 µF in parallel = <strong>48 µF</strong>.</li>\n<li><strong>Series:</strong> two equal capacitors give <strong>half</strong> the value. Two 20 µF in\nseries = <strong>10 µF</strong>.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;L is like R. C is contrary.&quot;</em></p>\n<p><strong>What sets the value.</strong></p>\n<ul>\n<li>An <strong>air-core coil</strong>: its <strong>diameter, length and number of turns</strong>.</li>\n<li>An <strong>air-spaced capacitor</strong>: the <strong>plate area</strong> and the <strong>spacing between\nthe plates</strong>. Bigger plates or closer spacing give more capacitance.</li>\n</ul>\n<p><strong>Electrolytic capacitors are polarized:</strong> <strong>never apply reverse voltage</strong>. They\ncan fail, sometimes violently.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-009.md"
+    },
+    "B-005-010": {
+      "title": "Reactance and impedance",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Reactance</strong> is the opposition that inductors and capacitors present to AC.\nIt depends on <strong>frequency</strong>, not on how big the voltage or current is.</p>\n<table>\n<thead>\n<tr>\n<th>Component</th>\n<th>As frequency <strong>rises</strong></th>\n<th>As frequency <strong>falls</strong></th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Inductor</strong></td>\n<td>reactance <strong>rises</strong></td>\n<td>reactance falls</td>\n</tr>\n<tr>\n<td><strong>Capacitor</strong></td>\n<td>reactance <strong>falls</strong></td>\n<td>reactance <strong>rises</strong></td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;Coils choke high frequencies; capacitors pass them.&quot;</em></p>\n<p><strong>Impedance</strong> is the <strong>combined opposition from resistance and reactance</strong>. It\nequals <strong>AC voltage ÷ AC current</strong>.</p>\n<p><strong>Using this against interference.</strong></p>\n<ul>\n<li>A <strong>ferrite-core coil (RF choke)</strong> has <strong>high reactance at radio\nfrequencies</strong>, so it blocks RF, but <strong>low reactance at low frequencies</strong>, so\nthe wanted signal or DC passes.</li>\n<li>An <strong>RF bypass capacitor</strong> has <strong>low reactance at radio frequencies</strong>, so it\nshunts RF to ground, but <strong>high reactance at audio frequencies</strong>, so the\naudio is left alone.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-010.md"
+    },
+    "B-005-011": {
+      "title": "Magnetism and transformers",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Magnetism.</strong></p>\n<ul>\n<li>The magnetic field around a wire is <strong>directly proportional to the current</strong>\nin it.</li>\n<li>A coil&#39;s induced voltage is greatest when the <strong>current is changing\nfastest</strong>. Steady DC induces nothing.</li>\n<li>Two wires couple most strongly when they&#39;re <strong>close together and\nparallel</strong>.</li>\n<li>Permanent magnets are made of materials like <strong>steel</strong>.</li>\n</ul>\n<p><strong>Transformers</strong> pass energy from the <strong>primary</strong> to the <strong>secondary</strong> winding\nthrough a shared magnetic field.</p>\n<ul>\n<li><strong>Voltage follows the turns ratio:</strong> Vs = Vp × (Ns ÷ Np). 250 → 500 turns\ndoubles 120 V to <strong>240 V</strong>.</li>\n<li><strong>Power in = power out</strong> (ignoring losses), so <strong>current goes the opposite\nway</strong>: step the voltage up and the current steps down.</li>\n<li>A transformer <strong>changes impedance</strong> because each winding carries a different\nvoltage and current.</li>\n<li>Losses show up as heat: <strong>warm iron laminations</strong>.</li>\n</ul>\n<p><strong>Worked examples.</strong></p>\n<ul>\n<li>250 W at 120 V: I = 250 ÷ 120 ≈ <strong>2.1 A</strong>.</li>\n<li>120 V × 0.5 A = 60 W; at 12 V, 60 ÷ 12 = <strong>5 A</strong>.</li>\n<li>10 W at 5 V: I = 10 ÷ 5 = <strong>2 A</strong>.</li>\n<li>A 1:5 step-up delivering 50 mA: the primary carries 5 × 50 = <strong>250 mA</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-011.md"
+    },
+    "B-005-012": {
+      "title": "Resonance and tuned circuits",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>A tuned circuit</strong> is an <strong>inductor plus a capacitor</strong>. Their reactances\nchange in opposite directions with frequency. At one frequency, the\n<strong>resonant frequency</strong>, they&#39;re <strong>equal and opposite</strong>, and they cancel.</p>\n<p><strong>At resonance:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Circuit</th>\n<th>Impedance</th>\n<th>Current</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Series LC</strong></td>\n<td><strong>low</strong></td>\n<td><strong>maximum</strong></td>\n</tr>\n<tr>\n<td><strong>Parallel LC</strong></td>\n<td><strong>high</strong></td>\n<td>minimum from the source</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;Series lets it through; parallel pushes back.&quot;</em></p>\n<p><strong>Bandwidth:</strong> resonance has a noticeable effect over a range of frequencies,\nnot just one. That range is the circuit&#39;s <strong>bandwidth</strong>.</p>\n<p><strong>What changes the resonant frequency?</strong> Anything that changes L or C: more\nturns on the coil, bigger capacitor plates, or a dielectric (such as Mylar)\nbetween the plates. <strong>Adding a resistor doesn&#39;t</strong>. It only broadens the\nresponse.</p>\n<p><strong>In receivers</strong>, resonant circuits <strong>select the wanted frequencies</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-012.md"
+    },
+    "B-005-013": {
+      "title": "Meters and measurement",
+      "module": "B-005",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Voltmeter:</strong> measures <strong>voltage</strong> (potential difference). Connect it <strong>in\nparallel</strong> with the part you&#39;re measuring. To the circuit it looks like a\n<strong>high resistance</strong>, so it hardly disturbs anything.</p>\n<p><strong>Ammeter:</strong> measures <strong>current</strong>. Connect it <strong>in series</strong>, so the current\nflows through it. To the circuit it looks like a <strong>low resistance</strong>. Use an\nammeter to measure the final amplifier&#39;s current.</p>\n<p><strong>Multimeter:</strong> one instrument that measures <strong>voltage, current and\nresistance</strong>.</p>\n<p><strong>RF wattmeter:</strong> measures a transmitter&#39;s <strong>output power directly</strong>.</p>\n<p><strong>Accuracy</strong> is how close a reading is to the <strong>true value</strong>. (Resolution and\nprecision mean different things.)</p>\n<p><strong>Memory hook:</strong> <em>&quot;Volts across, amps in line.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-005/B-005-013.md"
     }
   },
   "explanations": {
@@ -3717,6 +3795,266 @@
     },
     "B-005-007-011": {
       "html": "<p>4 kHz is twice 2 kHz, so it&#39;s a <strong>harmonic</strong>: the second harmonic of the\nfundamental.</p>",
+      "status": "draft"
+    },
+    "B-005-008-001": {
+      "html": "<p>Doubling the power is an increase of <strong>3 dB</strong>, since 10 × log₁₀(2) ≈ 3.</p>",
+      "status": "draft"
+    },
+    "B-005-008-002": {
+      "html": "<p>A 3 dB decrease means <strong>halving the power</strong>: divide the original power by 2.</p>",
+      "status": "draft"
+    },
+    "B-005-008-003": {
+      "html": "<p>6 dB is 3 dB + 3 dB, which is ×2 twice, so <strong>multiply the power by 4</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-008-004": {
+      "html": "<p>200 W to 20 W is a factor of 10, which is −10 dB. &quot;S9 + 10 dB&quot; therefore drops\nto <strong>S9</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-008-005": {
+      "html": "<p>150 W to 15 W is a factor of 10, which is −10 dB. &quot;S9 + 20 dB&quot; drops to <strong>S9 +\n10 dB</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-008-006": {
+      "html": "<p>The decibel <strong>expresses the ratio of two signal levels</strong>, such as power out\ncompared with power in.</p>",
+      "status": "draft"
+    },
+    "B-005-008-007": {
+      "html": "<p>1 W to 2 W doubles the power, which is <strong>3 dB</strong>. Every doubling adds another\n3 dB.</p>",
+      "status": "draft"
+    },
+    "B-005-008-008": {
+      "html": "<p>5 W to 50 W is a factor of 10, which is a gain of <strong>10 dB</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-008-009": {
+      "html": "<p>9 dB = 3 + 3 + 3 dB = ×2 ×2 ×2 = ×8, so 2 W × 8 = <strong>16 watts</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-008-010": {
+      "html": "<p>A 6 dB loss divides the power by 4, so 100 W ÷ 4 = <strong>25 watts</strong> reaches the\nantenna.</p>",
+      "status": "draft"
+    },
+    "B-005-008-011": {
+      "html": "<p>30 dB is a factor of 1000. To lose 30 dB, use 100 W ÷ 1000 = <strong>0.1 W</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-001": {
+      "html": "<p>Inductors in series add like resistors, so two equal ones give <strong>twice the\nvalue</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-002": {
+      "html": "<p>Two equal inductors in parallel give <strong>half the value</strong> of one, just as two\nequal resistors in parallel do.</p>",
+      "status": "draft"
+    },
+    "B-005-009-003": {
+      "html": "<p>Capacitors in series work the opposite way to resistors: two equal ones give\n<strong>half the value</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-004": {
+      "html": "<p>Capacitors in parallel add, so two equal ones give <strong>twice the value</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-005": {
+      "html": "<p>An air-core coil&#39;s inductance depends on its <strong>diameter, length and number of\nturns</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-006": {
+      "html": "<p>Capacitance depends on <strong>plate area and plate spacing</strong>. Bigger plates or\ncloser spacing give more capacitance.</p>",
+      "status": "draft"
+    },
+    "B-005-009-007": {
+      "html": "<p>Electrolytic capacitors are polarized, so <strong>never apply a reverse voltage</strong>.\nThey can fail or even burst.</p>",
+      "status": "draft"
+    },
+    "B-005-009-008": {
+      "html": "<p>Inductors in series add: 12 mH + 12 mH = <strong>24 millihenries</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-009": {
+      "html": "<p>Two equal inductors in parallel give half the value: 20 mH ÷ 2 = <strong>10\nmillihenries</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-010": {
+      "html": "<p>Two equal capacitors in series give half the value: 20 µF ÷ 2 = <strong>10\nmicrofarads</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-009-011": {
+      "html": "<p>Capacitors in parallel add: 24 µF + 24 µF = <strong>48 microfarads</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-010-001": {
+      "html": "<p>An inductor&#39;s <strong>reactance increases as the frequency increases</strong>. The\namplitude doesn&#39;t change it.</p>",
+      "status": "draft"
+    },
+    "B-005-010-002": {
+      "html": "<p>A capacitor&#39;s <strong>reactance decreases as the frequency increases</strong>, the reverse\nof an inductor.</p>",
+      "status": "draft"
+    },
+    "B-005-010-003": {
+      "html": "<p>A capacitor&#39;s reactance increases as the <strong>frequency decreases</strong>. At DC it\nblocks completely.</p>",
+      "status": "draft"
+    },
+    "B-005-010-004": {
+      "html": "<p>Resistance and reactance combined make <strong>impedance</strong>, the total opposition to\nAC.</p>",
+      "status": "draft"
+    },
+    "B-005-010-005": {
+      "html": "<p>AC voltage divided by AC current is the circuit&#39;s <strong>impedance</strong>, Ohm&#39;s law for\nAC.</p>",
+      "status": "draft"
+    },
+    "B-005-010-006": {
+      "html": "<p>An inductor&#39;s reactance increases with <strong>an increase in frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-010-007": {
+      "html": "<p>A ferrite-core coil has <strong>high reactance at radio frequencies</strong>, so it blocks\nthe unwanted RF.</p>",
+      "status": "draft"
+    },
+    "B-005-010-008": {
+      "html": "<p>A bypass capacitor has <strong>low reactance at radio frequencies</strong>, so RF takes the\neasy path to ground.</p>",
+      "status": "draft"
+    },
+    "B-005-010-009": {
+      "html": "<p>The same capacitor has <strong>high reactance at audio frequencies</strong>, so the audio\nisn&#39;t diverted.</p>",
+      "status": "draft"
+    },
+    "B-005-010-010": {
+      "html": "<p>An RF choke has <strong>low reactance at low frequencies</strong>, so DC or audio passes\nthrough it easily.</p>",
+      "status": "draft"
+    },
+    "B-005-010-011": {
+      "html": "<p>An inductor&#39;s reactance increases with <strong>rising AC frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-001": {
+      "html": "<p>Ignoring losses, the primary supplies the same 250 W. I = P ÷ E = 250 W ÷\n120 V ≈ <strong>2.1 amperes</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-002": {
+      "html": "<p>A transformer changes impedance <strong>by carrying different voltages and currents\nin each winding</strong>. Impedance is voltage ÷ current.</p>",
+      "status": "draft"
+    },
+    "B-005-011-003": {
+      "html": "<p>Power in = 120 V × 0.5 A = 60 W. Power out is the same, so I = 60 W ÷ 12 V = <strong>5\namperes</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-004": {
+      "html": "<p>The secondary has twice the turns, so it has twice the voltage: 120 V × 2 =\n<strong>240 V</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-005": {
+      "html": "<p>The field around a conductor is <strong>directly proportional to the current</strong>: more\ncurrent, stronger field.</p>",
+      "status": "draft"
+    },
+    "B-005-011-006": {
+      "html": "<p>Induced voltage is greatest when the <strong>current is changing fastest</strong>. A steady\ncurrent induces nothing.</p>",
+      "status": "draft"
+    },
+    "B-005-011-007": {
+      "html": "<p>Power out equals power in, 10 W. I = 10 W ÷ 5 V = <strong>2 amperes</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-008": {
+      "html": "<p>Stepping voltage up by 5 steps current down by 5, so the primary carries 5 ×\n50 mA = <strong>250 mA</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-009": {
+      "html": "<p>Coupling between two wires is greatest when they&#39;re <strong>close together and\nparallel</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-011-010": {
+      "html": "<p><strong>Steel</strong> holds magnetism well, so it&#39;s used for permanent magnets. Copper,\naluminum and brass don&#39;t.</p>",
+      "status": "draft"
+    },
+    "B-005-011-011": {
+      "html": "<p><strong>Warm iron laminations</strong> show that some energy is lost as heat instead of\nreaching the secondary.</p>",
+      "status": "draft"
+    },
+    "B-005-012-001": {
+      "html": "<p>Resonance happens when <strong>inductive and capacitive reactance are equal</strong>, so\nthey cancel.</p>",
+      "status": "draft"
+    },
+    "B-005-012-002": {
+      "html": "<p>A parallel tuned circuit has <strong>high impedance</strong> at resonance.</p>",
+      "status": "draft"
+    },
+    "B-005-012-003": {
+      "html": "<p>The range over which resonance has a significant effect is the circuit&#39;s\n<strong>bandwidth</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-012-004": {
+      "html": "<p>A tuned circuit needs an <strong>inductor and a capacitor</strong>. Their reactances balance\nat resonance.</p>",
+      "status": "draft"
+    },
+    "B-005-012-005": {
+      "html": "<p>The frequency where a parallel LC circuit has its highest impedance is the\n<strong>resonant frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-012-006": {
+      "html": "<p>At resonance, a parallel-resonant circuit has <strong>high impedance</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-012-007": {
+      "html": "<p>At resonance, a series-resonant circuit has <strong>low impedance</strong>: only resistance\nremains.</p>",
+      "status": "draft"
+    },
+    "B-005-012-008": {
+      "html": "<p><strong>Adding a resistor</strong> doesn&#39;t change L or C, so the resonant frequency stays\nthe same. The other changes alter L or C.</p>",
+      "status": "draft"
+    },
+    "B-005-012-009": {
+      "html": "<p>In a receiver, resonant circuits <strong>select the wanted signal frequencies</strong> and\nreject others.</p>",
+      "status": "draft"
+    },
+    "B-005-012-010": {
+      "html": "<p>Resonance means the inductive and capacitive reactances are <strong>equal and\nopposite in sign</strong>, so they cancel.</p>",
+      "status": "draft"
+    },
+    "B-005-012-011": {
+      "html": "<p>At resonance a series RLC circuit&#39;s impedance is lowest, so the current\n<strong>reaches its maximum</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-013-001": {
+      "html": "<p>A voltmeter is connected <strong>in parallel</strong> with the part being measured, across\nits two ends.</p>",
+      "status": "draft"
+    },
+    "B-005-013-002": {
+      "html": "<p>An ammeter is connected <strong>in series</strong> so the current flows through it.</p>",
+      "status": "draft"
+    },
+    "B-005-013-003": {
+      "html": "<p>A multimeter measures <strong>voltage, current and resistance</strong>: volts, amps and\nohms.</p>",
+      "status": "draft"
+    },
+    "B-005-013-004": {
+      "html": "<p>Current is measured with an <strong>ammeter</strong>, connected in series with the\namplifier&#39;s supply.</p>",
+      "status": "draft"
+    },
+    "B-005-013-005": {
+      "html": "<p>A voltmeter looks like a <strong>high resistance</strong>, so it draws very little current\nand barely affects the circuit.</p>",
+      "status": "draft"
+    },
+    "B-005-013-006": {
+      "html": "<p>An ammeter looks like a <strong>low resistance</strong>, so it barely changes the current\nit&#39;s measuring.</p>",
+      "status": "draft"
+    },
+    "B-005-013-007": {
+      "html": "<p>An <strong>RF wattmeter</strong> measures transmitter output power directly, in watts, at\nthe transmitter&#39;s output.</p>",
+      "status": "draft"
+    },
+    "B-005-013-008": {
+      "html": "<p>Potential difference is voltage, which is measured with <strong>a voltmeter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-005-013-009": {
+      "html": "<p>Electrical current is measured with an <strong>ammeter</strong>, connected in series.</p>",
+      "status": "draft"
+    },
+    "B-005-013-010": {
+      "html": "<p><strong>Accuracy</strong> is how close the displayed value is to the true value.</p>",
       "status": "draft"
     }
   }

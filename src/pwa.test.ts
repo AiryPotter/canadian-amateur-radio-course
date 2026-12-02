@@ -77,6 +77,15 @@ describe('pwa precache manifest (after build)', () => {
     expect(sw).not.toMatch(/ca-advanced/);
   });
 
+  it('course content and the Canadian Basic bank ship in their own precached chunks', () => {
+    const sw = swText();
+    for (const name of ['course-content', 'bank-ca-basic']) {
+      const chunk = sw.match(new RegExp(`assets/${name}-[\\w-]+\\.js`));
+      expect(chunk, `${name} chunk precached`).not.toBeNull();
+      expect(existsSync(resolve(dist, chunk![0]))).toBe(true);
+    }
+  });
+
   it('every precached asset stays under the 2 MiB per-asset cap', () => {
     const sw = swText();
     const urls = [...sw.matchAll(/url:"([^"]+)"/g)].map(m => m[1]!);
