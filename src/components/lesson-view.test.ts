@@ -8,8 +8,8 @@ import { lessonFor } from '../data/course-content.js';
 import { APP_BANKS } from '../data/app-config.js';
 import { BANKS, CA_BASIC, type ExamQuestion } from '../data/exam-banks.js';
 
-/** A topic that has no lesson yet (content grows push by push). */
-const noLessonTopic = () => BANKS.find(b => b.id === 'ca-basic')!.sections.find(s => lessonFor(s) === null)!;
+/** A bank the Guild writes no lessons for (upstream's US Technician bank). */
+const lessonFreeBank = () => BANKS.find(b => b.id === 'us-tech')!;
 
 describe('lesson-view', () => {
   it('shows the title, draft notice, lesson body, sources and licence', async () => {
@@ -80,9 +80,10 @@ describe('exam-shell lesson flow (edition banks)', () => {
     const tile = cl.blocks[0].subsections.find((s: any) => s.id === 'B-001-001');
     expect(tile.hasLesson).toBe(true);
     expect(tile.title).toBe("Who makes Canada's radio rules");
-    const bare = noLessonTopic();
-    const bareTile = cl.blocks.flatMap((b: any) => b.subsections).find((s: any) => s.id === bare);
-    expect(bareTile.hasLesson).toBe(false);
+    // Phase 5 is complete: every Canadian Basic topic has a lesson.
+    const tiles = cl.blocks.flatMap((b: any) => b.subsections);
+    expect(tiles.length).toBe(100);
+    expect(tiles.every((s: any) => s.hasLesson)).toBe(true);
 
     cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: 'B-001-001' } }));
     await el.updateComplete;
@@ -96,9 +97,12 @@ describe('exam-shell lesson flow (edition banks)', () => {
   });
 
   it('a topic without a lesson goes straight to practice', async () => {
-    const el = await fixture<ExamShell>(html`<exam-shell .banks="${APP_BANKS}"></exam-shell>`);
+    const bank = lessonFreeBank();
+    const topic = bank.sections.find(s => lessonFor(s) === null)!;
+    expect(topic, 'the US bank has no Guild lessons').toBeDefined();
+    const el = await fixture<ExamShell>(html`<exam-shell .banks="${[bank]}"></exam-shell>`);
     const cl = await chapterList(el);
-    cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: noLessonTopic() } }));
+    cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: topic } }));
     await el.updateComplete;
     expect(el.shadowRoot!.querySelector('lesson-view')).toBeNull();
     expect(el.shadowRoot!.querySelector('question-card')).not.toBeNull();

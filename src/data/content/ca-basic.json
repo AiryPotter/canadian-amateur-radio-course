@@ -1519,6 +1519,71 @@
         }
       ],
       "file": "content/basic/B-007/B-007-008.md"
+    },
+    "B-008-001": {
+      "title": "Receiver overload, desensitization and intermodulation",
+      "module": "B-008",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Receiver overload.</strong> A <strong>very strong signal</strong> from a nearby transmitter\nswamps a receiver&#39;s front end.</p>\n<ul>\n<li><strong>Clue:</strong> the interference appears <strong>whatever band or frequency you\ntransmit on</strong>. A harmonic problem would only affect certain channels.</li>\n<li><strong>First fix for a TV:</strong> a <strong>high-pass filter at the TV</strong>. It blocks your HF\nsignal and passes the TV channels.</li>\n</ul>\n<p><strong>Desensitization.</strong> A strong nearby signal <strong>makes a receiver less\nsensitive</strong>. Examples: a 20 m CW station on the same field as a 20 m SSB\nstation, or two mobiles side by side on a repeater.</p>\n<p><strong>Intermodulation.</strong> <strong>Two or more strong signals mix</strong> and create new\nfrequencies. Where it happens:</p>\n<ul>\n<li><strong>Inside your receiver</strong>, for example after connecting a hand-held to a\nbig outside antenna. You hear a jumble of signals with different\nmodulation.</li>\n<li><strong>Outside the receiver</strong>, for example two commercial transmitters mixing in\nsome non-linear junction.</li>\n<li><strong>Fix:</strong> a <strong>suitable filter at the receiver</strong> to keep the strong signals\nout.</li>\n</ul>\n<p><strong>Worked example:</strong> a TV gets interference on channel 5 only when you&#39;re on 14\nMHz, and there&#39;s an FM broadcaster at 92.5 MHz nearby. 92.5 − 14 ≈ 78 MHz,\ninside channel 5, so the two signals are mixing in the TV. A <strong>high-pass\nfilter at the TV</strong> keeps your 14 MHz signal out.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-008/B-008-001.md"
+    },
+    "B-008-002": {
+      "title": "Audio rectification and RF pickup",
+      "module": "B-008",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Audio rectification.</strong> RF gets into <strong>audio equipment</strong> (stereos,\ntelephones, PA systems, intercoms), often through speaker or power leads that\nact as antennas. Some part of the circuit <strong>rectifies</strong> it and turns it into\nsound. You hear your signal in a device with <strong>no RF circuits at all</strong>,\n<strong>whatever its volume or tuning</strong> is set to.</p>\n<p>What it sounds like:</p>\n<ul>\n<li><strong>SSB:</strong> <strong>distorted, muffled speech</strong></li>\n<li><strong>CW:</strong> <strong>on-and-off humming or clicking</strong></li>\n</ul>\n<p><strong>Fixes.</strong></p>\n<ul>\n<li>Put <strong>coils on ferrite cores</strong> (wind leads around a ferrite) on speaker,\nphone and power leads. They block RF and pass audio.</li>\n<li>Keep <strong>speaker leads short</strong>.</li>\n<li>For telephones, fit a <strong>plug-in telephone RFI filter at the phone</strong>.</li>\n<li>If RF is riding on the <strong>outside of your coax</strong>, for example with an\nunbalanced off-centre-fed antenna, add a <strong>common-mode choke</strong> in the feed\nline.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-008/B-008-002.md"
+    },
+    "B-008-003": {
+      "title": "Spurious emissions, key clicks and parasitics",
+      "module": "B-008",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Intermodulation</strong> is the unwanted creation of <strong>new frequencies when signals\npass through a non-linear device</strong>.</p>\n<p><strong>Spurious emissions</strong> are signals your transmitter sends <strong>outside the\nfrequency you&#39;re on</strong>. They can interfere with others near your frequency. A\ntransmitter run <strong>without its cover or shielding</strong> may radiate them.</p>\n<p><strong>Key clicks</strong> (CW):</p>\n<ul>\n<li><strong>Local</strong> clicks come from <strong>making and breaking the circuit at the key</strong>.</li>\n<li><strong>Clicks heard at a distance</strong> come from <strong>keying edges that are too sharp</strong>\n(rise and decay too fast). Poor <strong>waveform shaping</strong> spreads the signal\nwide.</li>\n<li><strong>Fix:</strong> check the <strong>keying filter</strong> and the stages after it.</li>\n</ul>\n<p><strong>Parasitic oscillations</strong> are <strong>unwanted oscillations</strong> in an amplifier or\noscillator, caused by <strong>unwanted positive feedback</strong>. They can appear <strong>above\nor below</strong> the operating frequency.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-008/B-008-003.md"
+    },
+    "B-008-004": {
+      "title": "Harmonics, splatter and out-of-band emissions",
+      "module": "B-008",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Harmonics</strong> are unwanted signals at <strong>whole-number multiples</strong> of your\noperating frequency. They&#39;re a problem because <strong>they can interfere with\nother stations</strong>.</p>\n<p><strong>Working out harmonics:</strong></p>\n<ul>\n<li>7.125 MHz × 3 = <strong>21.375 MHz</strong>: a 3rd harmonic heard on 15 m.</li>\n<li>28 MHz × 2 = <strong>56 MHz</strong>: a 2nd harmonic of a 10 m signal.</li>\n<li>15 m (about 21 MHz) × 3 ≈ 63 MHz, inside <strong>TV channel 3</strong> (60–66 MHz).\nInterference on <strong>only one or two channels</strong>, and only on one band, points\nto <strong>harmonics</strong>, not overload.</li>\n</ul>\n<p><strong>Causes of harmonics:</strong> <strong>overdriven stages</strong>, such as <strong>too much drive</strong> into\nthe power amplifier.</p>\n<p><strong>Splatter and out-of-band emissions.</strong></p>\n<ul>\n<li><strong>Splatter</strong> comes from <strong>overmodulation</strong>.</li>\n<li><strong>Out-of-band emissions</strong> are unwanted energy <strong>just outside the necessary\nbandwidth</strong>.</li>\n<li><strong>Flat-topping</strong> (an SSB amplifier running non-linear) usually means\n<strong>too much microphone gain</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-008/B-008-004.md"
+    },
+    "B-008-005": {
+      "title": "Filters against interference",
+      "module": "B-008",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Four filter shapes:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Filter</th>\n<th>Passes</th>\n<th>Blocks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Low-pass</strong></td>\n<td>below the cut-off</td>\n<td><strong>above</strong> the cut-off</td>\n</tr>\n<tr>\n<td><strong>High-pass</strong></td>\n<td>above the cut-off</td>\n<td><strong>below</strong> the cut-off</td>\n</tr>\n<tr>\n<td><strong>Band-pass</strong></td>\n<td>one range</td>\n<td>everything above and below it</td>\n</tr>\n<tr>\n<td><strong>Band-reject / notch</strong></td>\n<td>everything else</td>\n<td>one range (band-reject) or <strong>one frequency</strong> (notch)</td>\n</tr>\n</tbody></table>\n<p><strong>Which one for which problem?</strong></p>\n<ul>\n<li>An SDR hears stations from <strong>much higher</strong> frequencies: <strong>low-pass</strong>.</li>\n<li>An <strong>AC line filter</strong> for RF noise: <strong>low-pass</strong> (passes 60 Hz, blocks RF).</li>\n<li>One strong signal <strong>very close</strong> to your frequency: <strong>notch</strong>.</li>\n<li>A <strong>broadcast band</strong> (31 m) bothering 40 m and 30 m: <strong>band-reject</strong>.</li>\n<li>Field Day stations on separate bands, or 2 m overloaded by nearby land\nmobile: <strong>band-pass</strong> on each receiver.</li>\n</ul>\n<p><strong>Match the impedance.</strong> A filter should match the line it&#39;s inserted in, so\nthere&#39;s <strong>no unwanted reflection</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-008/B-008-005.md"
     }
   },
   "explanations": {
@@ -5236,6 +5301,226 @@
     },
     "B-007-008-011": {
       "html": "<p>Meteor scatter is most effective from <strong>30 MHz to 100 MHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-001-001": {
+      "html": "<p>Receiver overload is caused by <strong>a very strong signal</strong> from a nearby\ntransmitter.</p>",
+      "status": "draft"
+    },
+    "B-008-001-002": {
+      "html": "<p>If <strong>transmitting on various frequencies gives the same interference</strong>, it\npoints to front-end overload rather than a harmonic.</p>",
+      "status": "draft"
+    },
+    "B-008-001-003": {
+      "html": "<p>Interference on every band you use points to <strong>receiver overload</strong>, not\nharmonics, which would affect only certain channels.</p>",
+      "status": "draft"
+    },
+    "B-008-001-004": {
+      "html": "<p>Start with a <strong>high-pass filter</strong> at the TV. It blocks HF and passes the\nhigher TV frequencies.</p>",
+      "status": "draft"
+    },
+    "B-008-001-005": {
+      "html": "<p>The strong nearby 20 m CW signal causes <strong>receiver desensitization</strong> in the\nSSB station&#39;s receiver.</p>",
+      "status": "draft"
+    },
+    "B-008-001-006": {
+      "html": "<p>Two signals combining to create a new, unwanted frequency is\n<strong>intermodulation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-001-007": {
+      "html": "<p>The big antenna feeds strong signals into the hand-held, where they mix:\n<strong>receiver intermodulation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-001-008": {
+      "html": "<p>Strong signals mixing inside your receiver cause <strong>intermodulation\ninterference</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-001-009": {
+      "html": "<p>Close together, each mobile&#39;s <strong>transmitter desensitizes the other&#39;s\nreceiver</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-001-010": {
+      "html": "<p>Your 14 MHz signal mixes with the 92.5 MHz FM station inside the TV, so put a\n<strong>high-pass filter at the TV</strong> to keep HF out.</p>",
+      "status": "draft"
+    },
+    "B-008-001-011": {
+      "html": "<p>Install a <strong>suitable filter at the receiver</strong> to keep the two strong signals\nfrom reaching it and mixing.</p>",
+      "status": "draft"
+    },
+    "B-008-002-001": {
+      "html": "<p><strong>Coils on ferrite cores</strong> (chokes) keep HF out of home entertainment\nequipment.</p>",
+      "status": "draft"
+    },
+    "B-008-002-002": {
+      "html": "<p>Install a <strong>plug-in telephone RFI filter close to the phone</strong>. The phone is\npicking up RF it should reject.</p>",
+      "status": "draft"
+    },
+    "B-008-002-003": {
+      "html": "<p>SSB rectified in a PA system sounds like <strong>distorted speech</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-002-004": {
+      "html": "<p>Rectified CW sounds like <strong>on-and-off humming or clicking</strong> as you key.</p>",
+      "status": "draft"
+    },
+    "B-008-002-005": {
+      "html": "<p>Hearing you in a device with no RF parts means <strong>audio rectification</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-002-006": {
+      "html": "<p>Heard everywhere on the dial means it isn&#39;t getting in through the tuner, so\nit&#39;s <strong>audio rectification</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-002-007": {
+      "html": "<p>Muffled SSB that doesn&#39;t change with volume is <strong>audio rectification of strong\nsignals</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-002-008": {
+      "html": "<p>A <strong>coil on a ferrite core</strong> keeps RF picked up by audio wires out of the\nequipment.</p>",
+      "status": "draft"
+    },
+    "B-008-002-009": {
+      "html": "<p><strong>Shorten the leads</strong>: shorter wires make worse antennas and pick up less RF.</p>",
+      "status": "draft"
+    },
+    "B-008-002-010": {
+      "html": "<p>Wrap each speaker lead <strong>around a ferrite core</strong> to choke off RF.</p>",
+      "status": "draft"
+    },
+    "B-008-002-011": {
+      "html": "<p>A <strong>common-mode choke</strong> in the feed line stops RF from flowing on the outside of\nthe coax.</p>",
+      "status": "draft"
+    },
+    "B-008-003-001": {
+      "html": "<p>New, unwanted frequencies created in a non-linear device are\n<strong>intermodulation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-003-002": {
+      "html": "<p>Your hand-held is probably <strong>transmitting spurious emissions</strong> that land near\nyour frequency.</p>",
+      "status": "draft"
+    },
+    "B-008-003-003": {
+      "html": "<p>Signals sent outside your operating band are <strong>spurious emissions</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-003-004": {
+      "html": "<p>Without its cover or shielding, a transmitter <strong>may radiate spurious\nemissions</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-003-005": {
+      "html": "<p>Local key clicks come from <strong>making and breaking the circuit at the key</strong>,\nwhich sparks.</p>",
+      "status": "draft"
+    },
+    "B-008-003-006": {
+      "html": "<p>Clicks heard far away come from <strong>rise and decay times that are too sharp</strong> on\nthe keyed carrier.</p>",
+      "status": "draft"
+    },
+    "B-008-003-007": {
+      "html": "<p>Wideband key clicks come from <strong>poor waveform shaping</strong>: edges that are too\nabrupt.</p>",
+      "status": "draft"
+    },
+    "B-008-003-008": {
+      "html": "<p><strong>Check the keying filter and the stages after it</strong>, which shape the CW\nwaveform.</p>",
+      "status": "draft"
+    },
+    "B-008-003-009": {
+      "html": "<p>An unwanted oscillation in an amplifier or oscillator is a <strong>parasitic\noscillation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-003-010": {
+      "html": "<p>Parasitic oscillations come from <strong>unwanted positive feedback</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-003-011": {
+      "html": "<p>Parasitics can occur <strong>above or below the transmitter frequency</strong>, not only at\nharmonics.</p>",
+      "status": "draft"
+    },
+    "B-008-004-001": {
+      "html": "<p>Interference on only one or two channels, and only on one band, points to\n<strong>harmonic emissions</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-002": {
+      "html": "<p>Harmonics are <strong>unwanted signals at multiples of the operating frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-003": {
+      "html": "<p>Harmonics are unwanted because <strong>they can interfere with other stations</strong> on\nthose frequencies.</p>",
+      "status": "draft"
+    },
+    "B-008-004-004": {
+      "html": "<p>Unwanted energy just outside the necessary bandwidth is called <strong>out-of-band\nemissions</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-005": {
+      "html": "<p>21.375 MHz is exactly 3 × 7.125 MHz, so <strong>your transmitter is radiating\nharmonics</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-006": {
+      "html": "<p>Splatter is caused by <strong>overmodulating</strong> the transmitter, which widens the\nsignal onto nearby frequencies.</p>",
+      "status": "draft"
+    },
+    "B-008-004-007": {
+      "html": "<p>A 15 m signal&#39;s third harmonic (about 63 MHz) falls in channel 3: <strong>harmonic\nemission</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-008": {
+      "html": "<p>Flat-topping usually comes from <strong>too much microphone gain</strong> overdriving the\namplifier.</p>",
+      "status": "draft"
+    },
+    "B-008-004-009": {
+      "html": "<p><strong>Overdriven stages</strong> run non-linear and generate harmonics.</p>",
+      "status": "draft"
+    },
+    "B-008-004-010": {
+      "html": "<p>56 MHz is 2 × 28 MHz: the <strong>second harmonic of a 10-metre transmission</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-004-011": {
+      "html": "<p>Harmonics appear when <strong>too much drive is applied</strong> to the power amplifier.</p>",
+      "status": "draft"
+    },
+    "B-008-005-001": {
+      "html": "<p>An ideal notch filter <strong>blocks one frequency and passes all others</strong>.</p>",
+      "status": "draft"
+    },
+    "B-008-005-002": {
+      "html": "<p>A filter that blocks frequencies <strong>below</strong> its 60 MHz cut-off is a\n<strong>high-pass</strong> filter.</p>",
+      "status": "draft"
+    },
+    "B-008-005-003": {
+      "html": "<p>A filter that blocks energy above and below a certain range is a <strong>band-pass</strong>\nfilter.</p>",
+      "status": "draft"
+    },
+    "B-008-005-004": {
+      "html": "<p>A filter matched to the line avoids <strong>unwanted reflections</strong> and the SWR they\ncause.</p>",
+      "status": "draft"
+    },
+    "B-008-005-005": {
+      "html": "<p>The SDR is hearing higher-frequency stations, so a <strong>low-pass</strong> filter keeps\nthem out.</p>",
+      "status": "draft"
+    },
+    "B-008-005-006": {
+      "html": "<p>An AC line filter should be <strong>low-pass</strong>: it passes 60 Hz power and blocks\nhigher-frequency RF noise.</p>",
+      "status": "draft"
+    },
+    "B-008-005-007": {
+      "html": "<p>A <strong>notch</strong> filter can remove one strong signal very close to your frequency.</p>",
+      "status": "draft"
+    },
+    "B-008-005-008": {
+      "html": "<p>Each Field Day receiver needs a <strong>band-pass</strong> filter for its own band, to\nreject the other stations.</p>",
+      "status": "draft"
+    },
+    "B-008-005-009": {
+      "html": "<p>A <strong>band-reject</strong> filter blocks the 31 m broadcast band and lets 40 m and 30 m\nthrough.</p>",
+      "status": "draft"
+    },
+    "B-008-005-010": {
+      "html": "<p>A <strong>band-pass</strong> filter for 2 m rejects the land mobile signals on the adjacent\nbands.</p>",
+      "status": "draft"
+    },
+    "B-008-005-011": {
+      "html": "<p>A filter that blocks frequencies <strong>above</strong> its 40 MHz cut-off is a <strong>low-pass</strong>\nfilter.</p>",
       "status": "draft"
     }
   }

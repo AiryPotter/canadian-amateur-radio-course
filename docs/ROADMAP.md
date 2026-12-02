@@ -77,7 +77,7 @@ and its explanations appear in the app.
 - **Push 5: Test-first path and question-first polish.** Placement exam →
   results → a study plan of weak topics; a "my missed questions" drill.
 
-### Phase 5: Lessons and explanations (Pushes 6–19)
+### Phase 5: Lessons and explanations (Pushes 6–19) ✅
 Write all 100 topic lessons and all 984 explanations, module by module, at
 `draft` status. Each push covers about 60–100 questions.
 
