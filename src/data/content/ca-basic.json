@@ -221,6 +221,182 @@
         }
       ],
       "file": "content/basic/B-001/B-001-009.md"
+    },
+    "B-001-010": {
+      "title": "Interference: primary, secondary and sharing",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Harmful interference</strong> is the legal name for a transmission that\n<strong>seriously degrades, obstructs or repeatedly interrupts</strong> radio\ncommunication, or that endangers a safety-related radio system\n(Radiocommunication Act, section 2).</p>\n<p><strong>Never interfere on purpose.</strong> Deliberate interference is never acceptable:\nnot when the band is crowded, not when someone else &quot;took your frequency&quot;,\nnot even when the other station is breaking the rules.</p>\n<p><strong>Primary and secondary users.</strong> Many bands are shared with other services.\nIf amateurs are <strong>secondary</strong>, they may use the band only if they <strong>do not\ncause interference to the primary users</strong>, and they must accept interference\nfrom them. In RBR-4&#39;s Schedule I, bands marked &quot;*&quot; carry exactly this\ncondition. Amateur transmissions there &quot;shall not cause interference nor be\nprotected from interference&quot; from other licensed services. Two such bands on\nthe exam:</p>\n<table>\n<thead>\n<tr>\n<th>Band</th>\n<th>Status for amateurs</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>430–450 MHz</strong> (70 cm)</td>\n<td>Secondary (*): don&#39;t interfere with other services</td>\n</tr>\n<tr>\n<td><strong>902–928 MHz</strong> (33 cm)</td>\n<td>Secondary (*): no protection. This band is also <strong>crowded with licence-exempt devices</strong></td>\n</tr>\n<tr>\n<td>144–148 MHz, 50–54 MHz, 222–225 MHz</td>\n<td>Not marked &quot;*&quot;</td>\n</tr>\n</tbody></table>\n<p><strong>Between amateurs, nobody owns a frequency.</strong> Section 40 of the Regulations\nsays no one has a monopoly on a frequency. Two amateurs have an <strong>equal\nright</strong> to it, whatever their power, qualification or ITU region. Courtesy\ndecides who goes first.</p>\n<p><strong>Tests</strong> are allowed when they <strong>won&#39;t interfere</strong> with amateur stations or\nother services. The time of day, a warning or a sub-band doesn&#39;t make an\ninterfering test acceptable.</p>\n<p><strong>The Minister&#39;s power.</strong> If the Minister determines that a station is causing\nharmful interference, the Minister may <strong>order it to stop or change its\noperation</strong> until it can run without interfering (Act, s. 5(1)(l)).</p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Act, s. 2, definition of \"harmful interference\"; s. 5(1)(l), orders to cease or modify operation",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "RBR-4, s. 8 and Schedule I (bands marked * where amateurs must not cause interference and are not protected)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 40, no monopoly on a frequency",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-010)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-010.md"
+    },
+    "B-001-011": {
+      "title": "Emergencies, distress and public service",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Amateur radio is famous for helping when other communications fail. The rules\nmake room for that, but within clear limits.</p>\n<p><strong>Normally: amateurs talk to amateurs.</strong> Section 47(a) of the Regulations\nlimits amateur stations to communicating with <strong>other amateur stations</strong>.\nSection 48 keeps that rule during <strong>real or simulated emergencies</strong>. You may\npass messages about the emergency <strong>on behalf of</strong> a person, government or\nrelief organization, but your contacts are still amateur stations.</p>\n<p><strong>Stay in the amateur bands.</strong> Even in disaster relief, amateur equipment\n<strong>never</strong> transmits outside the amateur bands, whoever the message is for.</p>\n<p><strong>When disaster strikes.</strong> Amateur stations may handle essential\ncommunications and support relief work <strong>when normal communication systems\nare overloaded, damaged or disrupted</strong>. You don&#39;t have to wait for an\nofficial net, but it must be a real need, not convenience.</p>\n<p><strong>If you are not involved, stay quiet.</strong> Avoid needless transmissions on or\nnear a relief net&#39;s frequency.</p>\n<p><strong>Public service is part of the hobby.</strong> Amateurs may handle messages from\nrecognized public service agencies in <strong>peacetime, civil emergencies and\nexercises</strong>. No special authorization is needed.</p>\n<p><strong>Distress is the one big exception.</strong> Life comes first:</p>\n<ul>\n<li>A station <strong>in distress</strong> may use <strong>any means</strong> of radiocommunication, with\n<strong>no power limit</strong>.</li>\n<li>If you hear an <strong>unanswered distress call</strong> on a band where you don&#39;t\nnormally have privileges, <strong>you may respond and help</strong>.</li>\n<li>A station directly involved in a distress situation may transmit even if it\ninterferes with others.</li>\n<li>The only &quot;broadcasting&quot; allowed is communication <strong>needed for the safety\nof life and property</strong>.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Amateurs talk to amateurs, inside the amateur bands,\nunless a life is at stake.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Regulations, s. 47(a) (communicate only with amateur stations) and s. 48 (real or simulated emergencies)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "RBR-4, s. 3 (amateur stations operate within the amateur bands) and s. 6 (third-party communications in emergencies)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-011)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-011.md"
+    },
+    "B-001-012": {
+      "title": "No payment, and keeping other people's messages private",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Never paid, in any form.</strong> Section 49 of the Regulations says amateur\noperators must work <strong>without demanding or accepting remuneration in any\nform</strong> for what they transmit or receive. That includes messages you pass for\nother people (third-party messages). No cash, no agreed fee, no &quot;gift&quot;, no\nfree repairs, no donated equipment.</p>\n<p><strong>Other people&#39;s radio messages are private.</strong> Section 9(2) of the\nRadiocommunication Act prohibits intercepting a radiocommunication and then\n<strong>using or divulging</strong> it (sharing its content), unless the sender or the\nintended receiver allows it. Broadcasting is excluded, since it&#39;s meant for\nthe public.</p>\n<p><strong>Amateur transmissions are different.</strong> The amateur service is open\ncommunication between amateurs. The exam&#39;s answer is that a radiocommunication\n<strong>sent by an amateur station</strong> may be divulged or used.</p>\n<p><strong>When divulging other services is allowed (Regulations, s. 54).</strong> The\nexceptions include:</p>\n<ul>\n<li>protecting property or preventing serious harm to someone (including\ngetting emergency help);</li>\n<li>giving evidence in a criminal or civil proceeding;</li>\n<li>helping police or officials investigate a breach of the law;</li>\n<li>acting for Canada for international affairs, national defence or security.</li>\n</ul>\n<p><strong>Telling the media is not on the list.</strong> Divulging an intercepted\nnon-broadcast message to answer a journalist&#39;s questions is an <strong>offence</strong>.</p>\n<p><strong>Memory hook:</strong> <em>&quot;No pay, no tell.&quot;</em> Unless it&#39;s to protect someone, for\ncourt, for the police, or for national security.</p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Regulations, s. 49, no remuneration in any form",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Act, s. 9(2), intercepting and divulging radiocommunications",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 54, prescribed exceptions for divulging",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-012)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-012.md"
+    },
+    "B-001-013": {
+      "title": "Call signs and identifying your station",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Your call sign is your station&#39;s name.</strong> Identification means transmitting\nyour <strong>call sign</strong>, not your name, location or a nickname (&quot;handle&quot;).</p>\n<p><strong>Canadian call signs.</strong> RBR-4 Schedule V lists the Canadian amateur prefixes.\nThey start with <strong>VA, VE, VO or VY</strong>, plus a digit for the area:</p>\n<table>\n<thead>\n<tr>\n<th>Prefix</th>\n<th>Area</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>VE1 / VA1</td>\n<td>Nova Scotia</td>\n</tr>\n<tr>\n<td>VE2 / VA2</td>\n<td>Quebec</td>\n</tr>\n<tr>\n<td>VE3 / VA3</td>\n<td>Ontario</td>\n</tr>\n<tr>\n<td>VE4 / VA4</td>\n<td>Manitoba</td>\n</tr>\n<tr>\n<td>VE5 / VA5</td>\n<td>Saskatchewan</td>\n</tr>\n<tr>\n<td>VE6 / VA6</td>\n<td>Alberta</td>\n</tr>\n<tr>\n<td>VE7 / VA7</td>\n<td>British Columbia</td>\n</tr>\n<tr>\n<td>VE8</td>\n<td>Northwest Territories</td>\n</tr>\n<tr>\n<td>VE9</td>\n<td>New Brunswick</td>\n</tr>\n<tr>\n<td>VO1 / VO2</td>\n<td>Newfoundland / Labrador</td>\n</tr>\n<tr>\n<td>VY1 / VY2 / VY0</td>\n<td>Yukon / Prince Edward Island / Nunavut</td>\n</tr>\n<tr>\n<td>VE0</td>\n<td>International waters</td>\n</tr>\n</tbody></table>\n<p>A call sign such as <strong>VA3RAC</strong> is Canadian. Prefixes like K, N or W are\nAmerican, and others belong to other countries.</p>\n<p><strong>When to identify (RBR-4, s. 9).</strong> Transmit your call sign:</p>\n<ol>\n<li>at the <strong>beginning</strong> of each contact or test transmission;</li>\n<li>at the <strong>end</strong> of it; and</li>\n<li>at intervals of <strong>no more than 30 minutes</strong> in between.</li>\n</ol>\n<p><strong>Each station gives its own call sign.</strong> One station doesn&#39;t identify for\nboth.</p>\n<p><strong>Language.</strong> Identify in <strong>English or French</strong>, whatever language you use\nfor the conversation.</p>\n<p><strong>Tests count too.</strong> A test transmission follows the <strong>same</strong> identification\nrules as a contact. The one exception on the exam is <strong>signals that control a\nmodel craft</strong>, which are sent without identification.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Start, finish, and every half hour, in English or\nFrench.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 9, station identification (call sign, English or French, start and end, every 30 minutes)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "RBR-4, Schedule V, amateur call sign prefixes (VA, VE, VO, VY)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-013)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-013.md"
+    },
+    "B-001-014": {
+      "title": "Visitors, foreign amateurs and third-party messages",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Third parties.</strong> A <em>third party</em> is a person <strong>without</strong> amateur\ncertification who takes part in a contact through a certified operator&#39;s\nstation. If a non-certified friend speaks from your station and another\nnon-certified person speaks from the far station, <strong>both of them</strong> are third\nparties.</p>\n<p><strong>What third parties may say.</strong> Only communications of a <strong>personal,\nnon-commercial nature</strong>. No business, as in all amateur radio.</p>\n<p><strong>International third-party messages (RBR-4, s. 6).</strong></p>\n<ul>\n<li><strong>Canada doesn&#39;t prohibit</strong> international communications on behalf of third\nparties, so Canadian stations may handle them with <strong>any other amateur\nstation</strong>, as long as the other country allows it.</li>\n<li>In <strong>emergencies or disaster relief</strong>, international third-party traffic is\nexpressly permitted <strong>unless the foreign administration specifically\nprohibits it</strong>.</li>\n<li>Canadian amateurs can&#39;t contact amateurs in a country that has <strong>filed an\nobjection</strong> to such communications with the <strong>ITU</strong>.</li>\n</ul>\n<p><strong>Supervising a guest.</strong> When a non-certified friend talks from your station,\nyou stay the control operator. If a foreign station breaks in, simply <strong>keep\nmonitoring</strong> the conversation.</p>\n<p><strong>Visitors operating in Canada.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Visitor</th>\n<th>Rule</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>US citizen with a US amateur licence</td>\n<td>No permit needed (Canada–US convention). Identify with the <strong>FCC call sign</strong>, add <strong>&quot;mobile&quot; or &quot;portable&quot;</strong> on voice (or &quot;/&quot; in Morse) and the <strong>Canadian prefix</strong> for the location. Give the location by <strong>city and province</strong> at least once per contact.</td>\n</tr>\n<tr>\n<td>Other foreign amateurs</td>\n<td>Need an <strong>agreement</strong> between their country and Canada, plus the <strong>appropriate permit</strong> (Regulations, s. 42(i))</td>\n</tr>\n<tr>\n<td>CEPT licence holders</td>\n<td>Operate with privileges equal to Canadian <strong>Basic + Advanced</strong> (RIC-3; RBR-4, s. 3.2)</td>\n</tr>\n</tbody></table>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 3.2 (foreign amateur equivalencies), s. 6 (communications on behalf of third parties), s. 9 (identification by US licensees)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED, RIC-3, s. 8 (Canada–US convention; CEPT T/R 61-01; IARP)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 42(i)–(j) (foreign licences), s. 46 (supervised participation), s. 47 (content limits)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-014)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-014.md"
+    },
+    "B-001-015": {
+      "title": "Your privileges, HF access and the main bands",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>You always use your own privileges.</strong> Whatever the station and whoever owns\nit, the <strong>control operator&#39;s qualifications</strong> set the limits. If a\nhigher-qualified friend operates your station under your call sign, only\n<strong>your</strong> privileges apply. If you operate their station, only <strong>yours</strong>\napply. There&#39;s no mixing of frequency and mode privileges.</p>\n<p><strong>Getting onto HF (below 30 MHz).</strong> Basic alone gives the bands above 30 MHz.\nRIC-3 lists three ways to reach the HF bands:</p>\n<ol>\n<li>score <strong>80% or more</strong> on the Basic exam (Basic with Honours), or</li>\n<li>pass the <strong>Advanced</strong> exam, or</li>\n<li>pass the <strong>Morse code</strong> exam.</li>\n</ol>\n<p>There&#39;s no notice to ISED, no class and no provincial exam.</p>\n<p><strong>Radio-controlled models</strong> may use <strong>any amateur band above 30 MHz</strong> (RBR-4,\ns. 5).</p>\n<p><strong>The HF bands to know (RBR-4, Schedule I)</strong></p>\n<table>\n<thead>\n<tr>\n<th>Band (wavelength)</th>\n<th>Frequencies</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>160 m</td>\n<td>1.8–2.0 MHz</td>\n</tr>\n<tr>\n<td>80 m</td>\n<td>3.5–4.0 MHz</td>\n</tr>\n<tr>\n<td>40 m</td>\n<td>7.0–7.3 MHz</td>\n</tr>\n<tr>\n<td>20 m</td>\n<td>14.000–14.350 MHz</td>\n</tr>\n<tr>\n<td>15 m</td>\n<td>21.000–21.450 MHz</td>\n</tr>\n<tr>\n<td>10 m</td>\n<td>28.000–29.700 MHz</td>\n</tr>\n</tbody></table>\n<p><strong>Memory trick:</strong> wavelength in metres ≈ 300 ÷ frequency in MHz. For\nexample, 300 ÷ 7 ≈ 43, which is the &quot;40-metre&quot; band.</p>",
+      "sources": [
+        {
+          "label": "RBR-4, Schedule I (bands and qualifications) and s. 5 (radio control of models above 30 MHz)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED, RIC-3, s. 4.4–4.5 (HF access with Honours, Advanced or Morse code)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-015)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-015.md"
+    },
+    "B-001-016": {
+      "title": "Maximum bandwidth on each band",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Every signal takes up some space on the dial, called its <strong>bandwidth</strong>. RBR-4\n(section 4 and Schedule I) sets the <strong>maximum bandwidth</strong> allowed on each\nband. Bandwidth is measured at the points 26 dB below the signal&#39;s peak.</p>\n<table>\n<thead>\n<tr>\n<th>Band</th>\n<th>Maximum bandwidth</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>160, 80, 40, 20, 17, 15, 12 m (1.8–25 MHz)</td>\n<td><strong>6 kHz</strong></td>\n</tr>\n<tr>\n<td>30 m (10.100–10.150 MHz)</td>\n<td><strong>1 kHz</strong>, the one exception</td>\n</tr>\n<tr>\n<td>10 m (28.0–29.7 MHz)</td>\n<td><strong>20 kHz</strong></td>\n</tr>\n<tr>\n<td>6 m (50–54 MHz) and 2 m (144–148 MHz)</td>\n<td><strong>30 kHz</strong></td>\n</tr>\n<tr>\n<td>70 cm (430–450 MHz) and 33 cm (902–928 MHz)</td>\n<td><strong>12 MHz</strong></td>\n</tr>\n</tbody></table>\n<p><strong>What fits where?</strong> Rough widths of common modes:</p>\n<ul>\n<li><strong>CW</strong> (Morse) and narrow digital modes like <strong>FT8</strong>: well under 1 kHz, so\nthey fit everywhere, including 30 m.</li>\n<li><strong>SSB voice</strong>: about 3 kHz. Fine on bands allowing 6 kHz, but <strong>too wide\nfor the 30 m band</strong> (1 kHz limit). SSB is effectively prohibited there.</li>\n<li><strong>Slow-scan TV (SSTV)</strong>: about the width of a voice signal, so it fits on\n20 m.</li>\n<li><strong>FM voice</strong>: fits within 20 kHz on 10 m.</li>\n<li><strong>Fast-scan TV (ATV)</strong>: several MHz wide. It only fits where the limit is\nin MHz, such as <strong>70 cm (12 MHz)</strong>. It&#39;s not allowed on 2 m (30 kHz) or on\nHF.</li>\n</ul>\n<p><strong>Near a band edge,</strong> make sure your <strong>whole signal</strong> stays inside the band,\nnot just the frequency on your display. A wide signal tuned close to the\nedge can spill over it.</p>\n<p><strong>Memory hook:</strong> <em>&quot;6 on HF, 1 on 30, 20 on 10, 30 on 6 and 2.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 4 (bandwidth limits, measured 26 dB down) and Schedule I (maximum bandwidth per band; note C6 for 10.1 MHz)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-016)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-016.md"
+    },
+    "B-001-017": {
+      "title": "Power limits",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Use the least power that does the job.</strong> Whatever your limit, operate with\nthe <strong>minimum power necessary to communicate</strong>. It reduces interference and\nRF exposure.</p>\n<p><strong>The legal maximums (RBR-4, s. 10)</strong></p>\n<table>\n<thead>\n<tr>\n<th>Measured as</th>\n<th>Basic (incl. Honours and Morse)</th>\n<th>Advanced</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>DC input power to the final stage</td>\n<td><strong>250 W</strong></td>\n<td><strong>1000 W</strong></td>\n</tr>\n<tr>\n<td>RF output, SSB (peak envelope power, PEP)</td>\n<td><strong>560 W PEP</strong></td>\n<td><strong>2250 W PEP</strong></td>\n</tr>\n<tr>\n<td>RF output, any other mode (carrier power)</td>\n<td><strong>190 W</strong></td>\n<td><strong>750 W</strong></td>\n</tr>\n</tbody></table>\n<p>Honours and Morse code add <strong>bands</strong>, not power. A Basic + Morse or\nBasic-with-Honours operator on 80 m or 40 m SSB is still limited to <strong>560 W\nPEP</strong>. Only the <strong>Advanced</strong> qualification raises power.</p>\n<p>RF output power is measured <strong>at the output of the transmitter, or of the\nexternal amplifier</strong> if you use one, across a matched load. It&#39;s not measured\nat the power supply, the tuner or the antenna. An amplifier must not be\n<strong>capable</strong> of exceeding the limit by more than 3 dB.</p>\n<p><strong>Special bands with their own limits (RBR-4 Schedule I notes)</strong></p>\n<ul>\n<li><strong>60 m</strong> (around 5.3 MHz): maximum <strong>100 W ERP</strong>, expressed as PEP. ERP\nmeans effective radiated power. This applies <strong>even to Advanced</strong>\noperators.</li>\n<li><strong>630 m</strong> and <strong>2200 m</strong>: limits are set as <strong>EIRP</strong> (equivalent\nisotropically radiated power), which is power multiplied by antenna\n<strong>gain</strong>. So the antenna&#39;s gain must be taken into account.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;250 / 560 / 190 for Basic. 1000 / 2250 / 750 for Advanced.\n100 ERP on 60.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 10 (power limits for Basic and Advanced; amplifiers within 3 dB)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "RBR-4, Schedule I notes C21 (60 m, 100 W ERP PEP), 5.67A and 5.80A (2200 m and 630 m, limits in EIRP)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-017)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-017.md"
     }
   },
   "explanations": {
@@ -494,6 +670,318 @@
     },
     "B-001-009-009": {
       "html": "<p>A person without a certificate may operate only <strong>under the supervision of,\nand in the presence of</strong>, someone holding the appropriate qualifications.\nOther licences, being enrolled in a course, or a briefing by phone don&#39;t\ncount.</p>",
+      "status": "draft"
+    },
+    "B-001-010-001": {
+      "html": "<p>A transmission that disturbs other communications is called <strong>harmful\ninterference</strong>. The Radiocommunication Act defines it as an emission that\nseriously degrades, obstructs or repeatedly interrupts radio use.</p>",
+      "status": "draft"
+    },
+    "B-001-010-002": {
+      "html": "<p><strong>Deliberate interference is never acceptable.</strong> Not when a station starts on\n&quot;your&quot; frequency, not when it is operating illegally (report it instead), and\nnot on crowded bands.</p>",
+      "status": "draft"
+    },
+    "B-001-010-003": {
+      "html": "<p>Being <strong>secondary</strong> means amateurs may use the band <strong>only if they do not\ncause interference to the primary users</strong>. They also have no protection from\nthe primary users&#39; signals. It isn&#39;t limited to tests or emergencies, and the\nrights are not equal.</p>",
+      "status": "draft"
+    },
+    "B-001-010-004": {
+      "html": "<p>Between amateurs, no one has priority. <strong>Both operators have an equal right</strong>\nto the frequency, and the Regulations say no one gets a monopoly. Power,\nqualification and ITU region don&#39;t create priority.</p>",
+      "status": "draft"
+    },
+    "B-001-010-005": {
+      "html": "<p>That&#39;s the definition of <strong>harmful interference</strong> in the Radiocommunication\nAct: an effect that seriously degrades, obstructs or repeatedly interrupts a\nradiocommunication service.</p>",
+      "status": "draft"
+    },
+    "B-001-010-006": {
+      "html": "<p>Under section 5(1)(l) of the Act, the Minister may <strong>order the station to stop\nor change its operation</strong> until it can operate without causing harmful\ninterference. Revoking a certificate without notice isn&#39;t allowed, and the\nmatter isn&#39;t handed to the CRTC.</p>",
+      "status": "draft"
+    },
+    "B-001-010-007": {
+      "html": "<p>In RBR-4 Schedule I, the <strong>430–450 MHz</strong> band is marked &quot;*&quot;. Amateur\ntransmissions there must not cause interference to other services. The other\nbands listed are not marked that way.</p>",
+      "status": "draft"
+    },
+    "B-001-010-008": {
+      "html": "<p><strong>902–928 MHz</strong> is marked &quot;*&quot; in RBR-4 Schedule I. Amateurs there are <strong>not\nprotected</strong> from interference by other licensed services. The other bands\nlisted carry no such mark.</p>",
+      "status": "draft"
+    },
+    "B-001-010-009": {
+      "html": "<p>Test transmissions are fine <strong>when they won&#39;t interfere</strong> with amateur stations\nor other services. Choosing a time of day, warning others or using a sub-band\ndoesn&#39;t excuse interference.</p>",
+      "status": "draft"
+    },
+    "B-001-010-010": {
+      "html": "<p>The <strong>902–928 MHz</strong> band is shared with many <strong>licence-exempt devices</strong>, and\namateurs there have no protection from them.</p>",
+      "status": "draft"
+    },
+    "B-001-011-001": {
+      "html": "<p>Section 47(a) of the Regulations limits amateur stations to communicating\n<strong>only with other amateur stations</strong>. Emergencies and Morse code don&#39;t change\nthat.</p>",
+      "status": "draft"
+    },
+    "B-001-011-002": {
+      "html": "<p>Even after a disaster, using amateur equipment <strong>outside the amateur bands is\nnever permitted</strong>. Overloaded systems, government messages or agencies\nwithout amateur support are not exceptions.</p>",
+      "status": "draft"
+    },
+    "B-001-011-003": {
+      "html": "<p>Distress calls come first. If a distress signal goes unanswered on a band\nwhere you lack privileges, <strong>you may respond and offer help</strong>. You don&#39;t need\nISED&#39;s permission, and you aren&#39;t limited to Morse code.</p>",
+      "status": "draft"
+    },
+    "B-001-011-004": {
+      "html": "<p>The only &quot;broadcast&quot; allowed is communication <strong>needed for the safety of life\nand property</strong>. Music, commercial recordings and broadcast programming are\nprohibited.</p>",
+      "status": "draft"
+    },
+    "B-001-011-005": {
+      "html": "<p>An operator <strong>in distress</strong> may use <strong>any means</strong> of radiocommunication to get\nhelp. They are not limited to their bands, to Morse code or to specific\nemergency channels.</p>",
+      "status": "draft"
+    },
+    "B-001-011-006": {
+      "html": "<p>Amateur stations may help with essential and relief communications <strong>when\nnormal systems are overloaded, damaged or disrupted</strong>. They don&#39;t have to\nwait for an official net, but convenience alone isn&#39;t a reason.</p>",
+      "status": "draft"
+    },
+    "B-001-011-007": {
+      "html": "<p>A station <strong>in distress</strong> has <strong>no power limitation</strong>. Saving life matters more\nthan the usual limits.</p>",
+      "status": "draft"
+    },
+    "B-001-011-008": {
+      "html": "<p>If you&#39;re not part of a relief net, <strong>avoid needless transmissions on or near\nits frequency</strong>. That keeps the channel clear for the people doing the work.</p>",
+      "status": "draft"
+    },
+    "B-001-011-009": {
+      "html": "<p>Amateurs may handle messages from recognized public service agencies <strong>in\npeacetime, civil emergencies and exercises</strong>. No special authorization or\nqualification is needed.</p>",
+      "status": "draft"
+    },
+    "B-001-011-010": {
+      "html": "<p>Interfering with another station is only acceptable when <strong>your station is\ndirectly involved in a distress situation</strong>. Breaking the rules, competing for\nthe same contact or being interfered with yourself are not reasons.</p>",
+      "status": "draft"
+    },
+    "B-001-012-001": {
+      "html": "<p>Section 49 of the Regulations rules out remuneration <strong>in any form</strong>, so <strong>no\npayment of any kind</strong> is allowed for third-party messages. That includes\nagreed fees, repairs and donated equipment.</p>",
+      "status": "draft"
+    },
+    "B-001-012-002": {
+      "html": "<p>Amateur radio is open communication between amateurs, so a radiocommunication\n<strong>transmitted by an amateur station</strong> may be divulged or used. The language,\nmode or circumstances of other services&#39; transmissions don&#39;t open them up.</p>",
+      "status": "draft"
+    },
+    "B-001-012-003": {
+      "html": "<p>Demanding or accepting remuneration is <strong>never</strong> allowed. Section 49 expressly\nprohibits it, and a gift or gratuity is just remuneration by another name.</p>",
+      "status": "draft"
+    },
+    "B-001-012-004": {
+      "html": "<p>This question asks which purpose is an <strong>offence</strong>. Section 54 of the\nRegulations permits divulging to protect property or prevent harm, to give\nevidence in court, and on behalf of Canada for national defence or security.\n<strong>Answering a media organization&#39;s questions</strong> is not an exception, so it&#39;s an\noffence.</p>",
+      "status": "draft"
+    },
+    "B-001-013-001": {
+      "html": "<p><strong>VA3RAC</strong> starts with VA3, an Ontario prefix in RBR-4&#39;s Schedule V. The other\ncall signs use prefixes assigned to other countries.</p>",
+      "status": "draft"
+    },
+    "B-001-013-002": {
+      "html": "<p>RBR-4 requires identification at the <strong>beginning and end of each contact</strong>,\nand at least <strong>every 30 minutes</strong> during it. Missing either end doesn&#39;t meet\nthe rule.</p>",
+      "status": "draft"
+    },
+    "B-001-013-003": {
+      "html": "<p>You identify by transmitting your <strong>call sign</strong>. Your name, location or handle\ndoesn&#39;t identify the station.</p>",
+      "status": "draft"
+    },
+    "B-001-013-004": {
+      "html": "<p>When a contact begins, <strong>each station transmits its own call sign</strong>.\nIdentification is always required, and one station can&#39;t identify for both.</p>",
+      "status": "draft"
+    },
+    "B-001-013-005": {
+      "html": "<p>When a contact ends, the rule is the same: <strong>each station transmits its own\ncall sign</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-013-006": {
+      "html": "<p>The longest you may go without identifying is <strong>30 minutes</strong>. That&#39;s the\nmaximum interval in RBR-4 section 9.</p>",
+      "status": "draft"
+    },
+    "B-001-013-007": {
+      "html": "<p>The exam&#39;s one exception is <strong>signals that control a model craft</strong>. Tests,\ntwo-way and third-party communications must all be identified, even if no one\nis bothered.</p>",
+      "status": "draft"
+    },
+    "B-001-013-008": {
+      "html": "<p>RBR-4 says identification is transmitted <strong>in English or French</strong>, even when\nthe rest of the contact is in another language.</p>",
+      "status": "draft"
+    },
+    "B-001-013-009": {
+      "html": "<p>Transmit your call sign <strong>at the beginning and end of each contact, and at\nintervals of no more than 30 minutes</strong>. There are no special 3- or 10-minute\nrules, and you don&#39;t wait to be asked.</p>",
+      "status": "draft"
+    },
+    "B-001-013-010": {
+      "html": "<p>RBR-4 applies identification to <strong>test transmissions</strong> as well as contacts, so\n<strong>the rules are the same</strong>. Brief tests still need identification.</p>",
+      "status": "draft"
+    },
+    "B-001-013-011": {
+      "html": "<p>Canadian amateur call signs start with <strong>VA, VE, VO or VY</strong> (RBR-4, Schedule\nV). A, K, N and W are United States prefixes.</p>",
+      "status": "draft"
+    },
+    "B-001-014-001": {
+      "html": "<p>You&#39;re the control operator while your friend talks, so you <strong>keep monitoring</strong>\nthe communication. A foreign station joining doesn&#39;t require you to take\nover, sign off or tell your friend to ignore it.</p>",
+      "status": "draft"
+    },
+    "B-001-014-002": {
+      "html": "<p>Visitors other than US citizens may operate if <strong>their country has an agreement\nwith Canada and they have the appropriate permit</strong>. The Regulations (s. 42(i))\nrequire a reciprocal arrangement. Privileges aren&#39;t automatic, and RAC doesn&#39;t\ngrant them.</p>",
+      "status": "draft"
+    },
+    "B-001-014-003": {
+      "html": "<p>Canadian stations may handle international third-party traffic <strong>because\nCanada doesn&#39;t prohibit it</strong> (RBR-4, s. 6). No payment and no written ISED\nauthorization are involved.</p>",
+      "status": "draft"
+    },
+    "B-001-014-004": {
+      "html": "<p>Contact is ruled out when the other <strong>country has filed an objection with the\nITU</strong> to such communications. Language, IARU membership and an ISED ban are\nnot the test.</p>",
+      "status": "draft"
+    },
+    "B-001-014-005": {
+      "html": "<p>RIC-3 says a visitor holding a CEPT licence gets privileges equal to a Canadian\nwith <strong>Basic and Advanced</strong> qualifications. The exam&#39;s one-word answer is\n<strong>Advanced</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-014-006": {
+      "html": "<p>Third-party communications must be <strong>personal and non-commercial</strong>, like all\namateur traffic. They aren&#39;t limited to Canada, to approved countries or to\ndigital networks.</p>",
+      "status": "draft"
+    },
+    "B-001-014-007": {
+      "html": "<p>International third-party traffic in emergencies or disaster relief is\npermitted <strong>unless the foreign administration specifically prohibits it</strong>\n(RBR-4, s. 6). Internet service, a state of war or satellite access don&#39;t\nchange that.</p>",
+      "status": "draft"
+    },
+    "B-001-014-008": {
+      "html": "<p>Third parties are the people <strong>without</strong> certification taking part in the\ncontact. Here that&#39;s <strong>both non-certified friends</strong>, one at each end. The\nforeign amateur is a certified operator, not a third party.</p>",
+      "status": "draft"
+    },
+    "B-001-014-009": {
+      "html": "<p>Under the Canada–US convention (RIC-3, s. 8.1), a US operator in Canada gives\ntheir <strong>location by city and province</strong> at least once during each contact.</p>",
+      "status": "draft"
+    },
+    "B-001-014-010": {
+      "html": "<p>On voice, a US licensee in Canada identifies with their call sign, &quot;mobile&quot; or\n&quot;portable&quot;, and the <strong>Canadian call sign prefix for the station&#39;s location</strong>\n(RBR-4, s. 9).</p>",
+      "status": "draft"
+    },
+    "B-001-014-011": {
+      "html": "<p>Because Canada doesn&#39;t prohibit third-party traffic, Canadian stations may\nhandle it <strong>with any other amateur station</strong>, subject to the other country&#39;s\nrules. It isn&#39;t limited to emergencies or to agreement countries, and CFARS\nfrequencies aren&#39;t amateur frequencies.</p>",
+      "status": "draft"
+    },
+    "B-001-015-001": {
+      "html": "<p>When someone else controls your station under your call sign, <strong>only the\nprivileges of your qualifications</strong> apply. Their extra qualifications don&#39;t\ncarry over, in whole or in part.</p>",
+      "status": "draft"
+    },
+    "B-001-015-002": {
+      "html": "<p>As control operator at a better-qualified friend&#39;s station, you may use <strong>only\nthe privileges of your own qualifications</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-015-003": {
+      "html": "<p>HF access needs <strong>80% on the Basic exam, or the Advanced or Morse code\nqualification</strong> (RIC-3). Notifying ISED, a provincial exam or a class won&#39;t do\nit.</p>",
+      "status": "draft"
+    },
+    "B-001-015-004": {
+      "html": "<p>RBR-4 limits radio control of models to <strong>amateur bands above 30 MHz</strong>. There&#39;s\nno rule about pulse modulation or 15 kHz.</p>",
+      "status": "draft"
+    },
+    "B-001-015-005": {
+      "html": "<p>In Canada, the 80-metre band is <strong>3.5 to 4.0 MHz</strong> (RBR-4, Schedule I). Check: 300 ÷ 3.75 = 80 m.</p>",
+      "status": "draft"
+    },
+    "B-001-015-006": {
+      "html": "<p>The 160-metre band is <strong>1.8 to 2.0 MHz</strong> (RBR-4, Schedule I). Check: 300 ÷ 1.9 ≈ 160 m.</p>",
+      "status": "draft"
+    },
+    "B-001-015-007": {
+      "html": "<p>The 40-metre band is <strong>7.0 to 7.3 MHz</strong> (RBR-4, Schedule I). Check: 300 ÷ 7 ≈ 43 m.</p>",
+      "status": "draft"
+    },
+    "B-001-015-008": {
+      "html": "<p>The 20-metre band is <strong>14.000 to 14.350 MHz</strong> (RBR-4, Schedule I). Check: 300 ÷ 14 ≈ 21 m.</p>",
+      "status": "draft"
+    },
+    "B-001-015-009": {
+      "html": "<p>The 15-metre band is <strong>21.000 to 21.450 MHz</strong>. The other choices are the 10 m,\n20 m and 17 m bands.</p>",
+      "status": "draft"
+    },
+    "B-001-015-010": {
+      "html": "<p>The 10-metre band is <strong>28.000 to 29.700 MHz</strong>. The other choices are the 15 m,\n12 m and 6 m bands.</p>",
+      "status": "draft"
+    },
+    "B-001-015-011": {
+      "html": "<p>Model control is allowed on <strong>all amateur bands above 30 MHz</strong> (RBR-4, s. 5),\nnot just a few of them, and not on HF.</p>",
+      "status": "draft"
+    },
+    "B-001-016-001": {
+      "html": "<p>RBR-4 Schedule I allows <strong>30 kHz</strong> on both 6 m (50–54 MHz) and 2 m (144–148\nMHz).</p>",
+      "status": "draft"
+    },
+    "B-001-016-002": {
+      "html": "<p>The 10 m band (28–29.7 MHz) allows up to <strong>20 kHz</strong> of bandwidth.</p>",
+      "status": "draft"
+    },
+    "B-001-016-003": {
+      "html": "<p>Between 7 and 25 MHz the limit is <strong>6 kHz</strong>. The one exception is 30 m (10.1\nMHz), which allows only 1 kHz.</p>",
+      "status": "draft"
+    },
+    "B-001-016-004": {
+      "html": "<p>On 2 m (144–148 MHz), RBR-4 Schedule I sets the maximum bandwidth at <strong>30 kHz</strong>. That&#39;s wide enough for FM voice and narrow digital modes.</p>",
+      "status": "draft"
+    },
+    "B-001-016-005": {
+      "html": "<p>On 6 m (50–54 MHz), RBR-4 Schedule I sets the maximum bandwidth at <strong>30 kHz</strong>, the same as on 2 m.</p>",
+      "status": "draft"
+    },
+    "B-001-016-006": {
+      "html": "<p>The <strong>10.100–10.150 MHz</strong> band (30 m) is limited to <strong>1 kHz</strong>, below 6 kHz. The\nother bands listed allow 6 kHz.</p>",
+      "status": "draft"
+    },
+    "B-001-016-007": {
+      "html": "<p>SSB voice needs roughly 3 kHz, more than the <strong>1 kHz</strong> allowed on <strong>10.100–10.150\nMHz</strong>. So SSB isn&#39;t permitted there, while it fits on the other bands.</p>",
+      "status": "draft"
+    },
+    "B-001-016-008": {
+      "html": "<p>Near a band edge, make sure <strong>your entire occupied bandwidth stays inside the\namateur band</strong>. Band plans and lower power don&#39;t keep a wide signal from\nspilling out.</p>",
+      "status": "draft"
+    },
+    "B-001-016-009": {
+      "html": "<p>Fast-scan ATV is several MHz wide. The 2 m band allows only 30 kHz, so <strong>ATV on\n145 MHz</strong> is prohibited. On 440 MHz the 12 MHz limit makes room for it, and\nthe other combinations are narrow modes.</p>",
+      "status": "draft"
+    },
+    "B-001-016-010": {
+      "html": "<p>At 14.23 MHz the limit is 6 kHz, far too narrow for <strong>fast-scan ATV</strong>. SSTV and\nSSB fit, and FM fits within 10 m&#39;s 20 kHz.</p>",
+      "status": "draft"
+    },
+    "B-001-016-011": {
+      "html": "<p>At 10.12 MHz the 30 m band allows only 1 kHz, too narrow for <strong>SSB</strong>. CW and FT8\nare narrow enough, and FM on 29.6 MHz fits 10 m&#39;s 20 kHz.</p>",
+      "status": "draft"
+    },
+    "B-001-017-001": {
+      "html": "<p>Canadian amateurs should always use <strong>the minimum legal power necessary to\ncommunicate</strong>. The other numbers are either limits or wrong figures, not a\ntarget to run at.</p>",
+      "status": "draft"
+    },
+    "B-001-017-002": {
+      "html": "<p>RBR-4 section 10.3 caps Advanced operators at <strong>2250 W PEP</strong> for SSB.</p>",
+      "status": "draft"
+    },
+    "B-001-017-003": {
+      "html": "<p>RF output power is defined at the <strong>output of the transmitter, or of the\nexternal amplifier</strong>. Checking at the power supply, the tuner output or the\nfeed point measures something else.</p>",
+      "status": "draft"
+    },
+    "B-001-017-004": {
+      "html": "<p>Morse code adds HF bands, not power. With Basic and Morse code, SSB on 80 m is\nlimited to <strong>560 W PEP</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-017-005": {
+      "html": "<p>Honours adds HF bands, not power. SSB on 40 m with Basic with Honours is\nlimited to <strong>560 W PEP</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-017-006": {
+      "html": "<p>RBR-4 note C21 limits the 60 m channels to <strong>100 W ERP (PEP)</strong> for everyone,\nAdvanced operators included.</p>",
+      "status": "draft"
+    },
+    "B-001-017-007": {
+      "html": "<p>The Advanced qualification allows <strong>1000 W DC input</strong> to the final RF stage\n(RBR-4, s. 10.3).</p>",
+      "status": "draft"
+    },
+    "B-001-017-008": {
+      "html": "<p>On 630 m and 2200 m the limit is written as <strong>EIRP</strong>, which depends on the\nantenna&#39;s <strong>gain</strong>. Resonance, impedance and bandwidth don&#39;t change EIRP the\nsame way.</p>",
+      "status": "draft"
+    },
+    "B-001-017-009": {
+      "html": "<p>Basic is limited to <strong>250 W DC input</strong> to the final amplifier stage (RBR-4, s.\n10.2).</p>",
+      "status": "draft"
+    },
+    "B-001-017-010": {
+      "html": "<p>Without Advanced, carrier power for modes other than SSB is limited to <strong>190\nW</strong> (RBR-4, s. 10.2).</p>",
       "status": "draft"
     }
   }
