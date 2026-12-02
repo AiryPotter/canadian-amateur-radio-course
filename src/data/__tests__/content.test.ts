@@ -52,6 +52,16 @@ describe('content compiler rules', () => {
     expect(r.errors.join()).toContain('copies the official text of question B-001-001-001');
   });
 
+  it('rejects a run of 10 copied words inside our own sentence', () => {
+    const words = bank.find(q => q.id === 'B-001-001-001')!.question.replace(/[?:]/g, '').split(/\s+/);
+    expect(words.length).toBeGreaterThanOrEqual(10);
+    const ten = words.slice(0, 10).join(' ').toLowerCase();
+    expect(compileTopic(FILE, topicFile({ extra: `As we saw, ${ten} matters here.\n` }), bank).errors.join())
+      .toContain('copies the official text of question B-001-001-001');
+    const nine = words.slice(0, 9).join(' ').toLowerCase();
+    expect(compileTopic(FILE, topicFile({ extra: `As we saw, ${nine} matters.\n` }), bank).errors).toEqual([]);
+  });
+
   it('checks file name, folder, status and sources', () => {
     expect(compileTopic('content/basic/B-001/B-001-002.md', topicFile(), bank).errors.join()).toContain('does not match topic');
     expect(compileTopic('content/basic/B-002/B-001-001.md', topicFile(), bank).errors.join()).toContain('must live in content/basic/B-001/');

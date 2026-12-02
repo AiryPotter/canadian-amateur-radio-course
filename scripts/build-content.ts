@@ -65,6 +65,17 @@ const QUESTION_HEADING = /^### (B-\d{3}-\d{3}-\d{3})\s*$/gm;
 const RAW_HTML = /<\/?[a-zA-Z][^>]*>|<!--/;
 const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
+/** Copying threshold: this many consecutive words from a question stem. */
+export const COPY_RUN = 10;
+
+/** Every run of COPY_RUN consecutive words in a normalized text. */
+function wordRuns(text: string): string[] {
+  const words = text.split(' ').filter(Boolean);
+  const runs: string[] = [];
+  for (let i = 0; i + COPY_RUN <= words.length; i++) runs.push(words.slice(i, i + COPY_RUN).join(' '));
+  return runs;
+}
+
 export interface CompileResult {
   topicId: string | null;
   topic: TopicContent | null;
@@ -143,15 +154,13 @@ export function compileTopic(file: string, text: string, bank: BankQuestion[]): 
     else if (text.length < 60) fail(`explanation for ${id} is too short (under 60 characters)`);
   }
 
-  // originality: our words must not carry any official question stem
-  const ours = normalize(body);
+  // originality: no run of COPY_RUN or more consecutive words from any
+  // official question stem may appear in our words. Shorter overlaps are
+  // ordinary phrases ("The Amateur Radio Operator Certificate").
+  const ourRuns = new Set(wordRuns(normalize(body)));
   for (const q of bank) {
-    const stemText = normalize(q.question);
-    // only distinctive stems (10+ words): short stems like "The Amateur Radio
-    // Operator Certificate:" are ordinary phrases, not copying
-    if (stemText.split(' ').length >= 10 && ours.includes(stemText)) {
-      fail(`copies the official text of question ${q.id}; explain it in your own words instead`);
-    }
+    const hit = wordRuns(normalize(q.question)).find(run => ourRuns.has(run));
+    if (hit) fail(`copies the official text of question ${q.id} ("${hit}"); explain it in your own words instead`);
   }
 
   if (errors.length) return result;
