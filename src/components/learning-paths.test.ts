@@ -62,10 +62,10 @@ describe('edition: Start here and the guided course', () => {
     expect(q(el, '.course-done')!.textContent).toContain('B-001-001');
     expect(el.courseCompleted).toEqual(['B-001-001']);
     expect(await el.progress.getSetting(COURSE_COMPLETED_KEY, [])).toEqual(['B-001-001']);
-    (q(el, 'button.next-topic') as HTMLButtonElement).click(); // no lesson yet → questions
+    (q(el, 'button.next-topic') as HTMLButtonElement).click(); // lesson first if written, else questions
     await el.updateComplete;
-    expect(q(el, 'question-card')).not.toBeNull();
-    expect(q(el, '.session-bar')!.textContent).toContain('B-001-002');
+    expect(el.view.kind === 'lesson' || el.view.kind === 'practice').toBe(true);
+    expect((el.view as any).section).toBe('B-001-002');
   });
 
   it('completed topics survive a reload', async () => {

@@ -6,7 +6,10 @@ import './exam-shell.js';
 import type { ExamShell } from './exam-shell.js';
 import { lessonFor } from '../data/course-content.js';
 import { APP_BANKS } from '../data/app-config.js';
-import { CA_BASIC, type ExamQuestion } from '../data/exam-banks.js';
+import { BANKS, CA_BASIC, type ExamQuestion } from '../data/exam-banks.js';
+
+/** A topic that has no lesson yet (content grows push by push). */
+const noLessonTopic = () => BANKS.find(b => b.id === 'ca-basic')!.sections.find(s => lessonFor(s) === null)!;
 
 describe('lesson-view', () => {
   it('shows the title, draft notice, lesson body, sources and licence', async () => {
@@ -77,7 +80,9 @@ describe('exam-shell lesson flow (edition banks)', () => {
     const tile = cl.blocks[0].subsections.find((s: any) => s.id === 'B-001-001');
     expect(tile.hasLesson).toBe(true);
     expect(tile.title).toBe("Who makes Canada's radio rules");
-    expect(cl.blocks[0].subsections.find((s: any) => s.id === 'B-001-002').hasLesson).toBe(false);
+    const bare = noLessonTopic();
+    const bareTile = cl.blocks.flatMap((b: any) => b.subsections).find((s: any) => s.id === bare);
+    expect(bareTile.hasLesson).toBe(false);
 
     cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: 'B-001-001' } }));
     await el.updateComplete;
@@ -93,7 +98,7 @@ describe('exam-shell lesson flow (edition banks)', () => {
   it('a topic without a lesson goes straight to practice', async () => {
     const el = await fixture<ExamShell>(html`<exam-shell .banks="${APP_BANKS}"></exam-shell>`);
     const cl = await chapterList(el);
-    cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: 'B-001-002' } }));
+    cl.dispatchEvent(new CustomEvent('section-start', { detail: { section: noLessonTopic() } }));
     await el.updateComplete;
     expect(el.shadowRoot!.querySelector('lesson-view')).toBeNull();
     expect(el.shadowRoot!.querySelector('question-card')).not.toBeNull();
