@@ -8,6 +8,8 @@ export interface SubsectionStat {
   total: number;
   studied: number;
   correct: number;
+  /** A Guild lesson exists for this topic. */
+  hasLesson?: boolean;
 }
 
 export interface SubjectBlock {
@@ -142,6 +144,7 @@ export class ChapterList extends LitElement {
 
     .state.done { background: var(--tl-light-sage, #c8d0c0); }
     .state.new { background: transparent; color: var(--tl-text-muted, #6b7280); }
+    .state.lesson { background: var(--tl-feedback-ok, #eaf6ee); color: var(--tl-navy, #173847); margin-left: auto; }
   `;
 
   protected render() {
@@ -160,6 +163,7 @@ export class ChapterList extends LitElement {
               <button class="section-row" @click="${() => this.start(s.id)}">
                 <div class="row-top">
                   <span class="section-id">${s.id}</span>
+                  ${s.hasLesson ? html`<span class="state lesson">📖 ${t('list.lesson')}</span>` : nothing}
                   <span class="state ${stateCls}">${state}</span>
                 </div>
                 ${s.title ? html`<div class="s-title">${s.title}</div>` : nothing}

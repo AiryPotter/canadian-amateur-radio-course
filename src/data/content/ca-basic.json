@@ -1,0 +1,48 @@
+{
+  "licence": "CC BY 4.0 — Open Source Canadian Amateur's Radio Operator Guild contributors (see LICENSE-CONTENT.md)",
+  "topics": {
+    "B-001-001": {
+      "title": "Who makes Canada's radio rules",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Amateur radio in Canada runs on a short chain of documents. Each one gets its\npower from the one above it. Learn the chain once and these four exam\nquestions become easy.</p>\n<p><strong>1. The Radiocommunication Act: where the power starts.</strong>\nThe Act is a law passed by Parliament. It is the source of authority for\neverything below it. Section 6(1) gives the Governor in Council (the Governor\nGeneral, acting on the advice of the federal Cabinet) the power to make\nregulations about radio.</p>\n<p><strong>2. The Radiocommunication Regulations: the rules made under the Act.</strong>\nThe Regulations were made under section 6 of the Act. Two parts matter here:</p>\n<ul>\n<li>Section 2 <strong>defines the amateur radio service</strong>: a radio service used for\n<em>self-training, intercommunication or technical investigation</em> by people who\nare interested in radio technique <strong>solely with a personal aim and without\npecuniary interest</strong>, meaning no money is involved.</li>\n<li>Section 45 says amateurs must operate according to the Minister&#39;s\n<em>Standards for the Operation of Radio Stations in the Amateur Radio Service</em>.</li>\n</ul>\n<p><strong>3. RBR-4: the detailed rule book.</strong>\nThe <em>Standards for the Operation of Radio Stations in the Amateur Radio\nService</em> (known as <strong>RBR-4</strong>) are issued by the Minister. They set the\ntechnical details: bands, power limits and more. RBR-4 has legal force\nbecause the Regulations require you to follow it, and the Regulations get\ntheir power from the Act.</p>\n<p><strong>4. ISED: the department that runs it all.</strong>\nInnovation, Science and Economic Development Canada (ISED) administers the\nRadiocommunication Act. It issues amateur certificates and call signs and\noversees the exam system.</p>\n<table>\n<thead>\n<tr>\n<th>Document or body</th>\n<th>Its job</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Radiocommunication <strong>Act</strong></td>\n<td>The law. The source of the authority.</td>\n</tr>\n<tr>\n<td>Radiocommunication <strong>Regulations</strong></td>\n<td>Made under the Act. <strong>Define</strong> the amateur radio service.</td>\n</tr>\n<tr>\n<td><strong>RBR-4</strong> (the Standards)</td>\n<td>The Minister&#39;s detailed technical rules for amateur stations.</td>\n</tr>\n<tr>\n<td><strong>ISED</strong></td>\n<td>The department that <strong>administers</strong> the Act.</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook: &quot;Act, Regs, Rules, Runs.&quot;</strong> The <strong>Act</strong> gives the power, the\n<strong>Regs</strong> define the service, <strong>RBR-4</strong> sets the rules, and <strong>ISED</strong> runs it.</p>\n<blockquote>\n<p><strong>Exam tip:</strong> if a question asks where the <em>authority</em> or <em>power</em> comes\nfrom, the answer is the <strong>Act</strong>. If it asks what <em>defines</em> the amateur radio\nservice, the answer is the <strong>Regulations</strong>. If it asks <em>who administers</em> the\nAct, the answer is <strong>ISED</strong>.</p>\n</blockquote>",
+      "sources": [
+        {
+          "label": "Radiocommunication Act (R.S.C., 1985, c. R-2), s. 6(1), power to make regulations",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/page-2.html"
+        },
+        {
+          "label": "Radiocommunication Regulations (SOR/96-484), enacting clause and s. 2, definition of \"amateur radio service\"",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/page-1.html"
+        },
+        {
+          "label": "Radiocommunication Regulations (SOR/96-484), s. 45, operation under the Minister's amateur standards (RBR-4)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/page-3.html"
+        },
+        {
+          "label": "ISED, RIC-3 Information on the Amateur Radio Service (Issue 5, March 2022)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-001.md"
+    }
+  },
+  "explanations": {
+    "B-001-001-001": {
+      "html": "<p>The authority to make radio regulations comes from the <strong>Radiocommunication\nAct</strong>. Section 6(1) of the Act lets the Governor in Council make regulations\nabout radio. RBR-4 can&#39;t be the source of that power, because it is itself a\nstandard that sits below the Act and the Regulations. The other two choices\nare not where Canada&#39;s radio rule-making power comes from.</p>",
+      "status": "draft"
+    },
+    "B-001-001-002": {
+      "html": "<p>RBR-4 is issued by the Minister. It has force because the Radiocommunication\nRegulations, made under the Act, require amateurs to follow it (section 45).\nFollow the chain to the top and you reach the <strong>Radiocommunication Act</strong>,\nwhich is the answer here. The Regulations are one link in the chain, but they\nare not the source of the authority.</p>",
+      "status": "draft"
+    },
+    "B-001-001-003": {
+      "html": "<p><strong>Innovation, Science and Economic Development Canada (ISED)</strong> administers the\nRadiocommunication Act. It issues certificates and call signs, and runs the\namateur exam system. The other three are real federal organizations, but none\nof them administers this Act.</p>",
+      "status": "draft"
+    },
+    "B-001-001-004": {
+      "html": "<p>The definition lives in the <strong>Radiocommunication Regulations</strong>, in section 2:\nself-training, intercommunication or technical investigation, for personal\nreasons only and with no money involved. The Act provides the power and RBR-4\nsets the technical operating rules, but neither is where the definition is\nwritten.</p>",
+      "status": "draft"
+    }
+  }
+}

@@ -35,6 +35,8 @@ export interface ExamQuestion {
   figure?: string; // bundle-relative, e.g. "figures/us-tech/t-1.png"
   references: string[]; // official reference codes
   explanation?: string; // written by the RadioBook team (separate sidecar layer)
+  /** Guild course explanation, compiled Markdown (content/ → src/data/content/); a separate layer, never the bank text. */
+  explanationHtml?: string;
   explanationStatus: 'none' | 'draft' | 'reviewed';
 }
 

@@ -28,7 +28,7 @@ questions, at no cost and with no account.
 - **Topic practice** with instant feedback, and **spaced review** that brings
   back the questions you miss.
 - **Plain-language lessons and explanations** for every topic _(in
-  progress)_.
+  progress: 1 of 100 topics written; see [content/](content/))_.
 - **Three ways to study** _(coming in Phase 4)_: a guided path, question-first
   drilling, or test-first with a personal study plan.
 - **Works offline** and installs on phones and computers.

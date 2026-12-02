@@ -54,11 +54,14 @@ Canadian Basic with the new identity.
 **Done when:** the structure tests pass, the manifest matches the fresh
 download, and CI runs data verification.
 
-### Phase 3: Course content system (Push 3)
+### Phase 3: Course content system (Push 3) ✅
 - `content/` format: one Markdown file per exam topic (100 files), holding the
   lesson plus a short "why" for each of the topic's questions.
-- `npm run content` compiles and validates it: IDs must exist in the bank, no
-  copying of question text, no raw HTML, review status on everything.
+- `npm run content` compiles and validates it: IDs must exist in the bank,
+  every question of a topic explained, no copying of question text, no raw
+  HTML, review status on everything. `npm run content:check` runs in CI.
+  Build-time tools: `marked` (MIT) and `yaml` (ISC); nothing extra ships at
+  runtime.
 - In the app: lessons can be read from each topic, and explanations appear
   after you answer in Practice and Review.
 - Authoring guide (`docs/CONTENT_GUIDE.md`) and a template.

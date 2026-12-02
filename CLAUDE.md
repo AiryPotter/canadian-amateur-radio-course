@@ -66,6 +66,13 @@ not traced to an official source as unverified.
   checksums and counts. `src/data/official-structure.ts` holds the official
   exam structure (RIC-3 §5.1). `.github/workflows/ised-watch.yml` checks
   ISED weekly for bank changes.
+- Course content: `content/basic/<module>/<topic>.md` (one file per exam
+  topic: lesson + a "why" per question) → `scripts/build-content.ts` →
+  `src/data/content/ca-basic.json`. `src/data/course-content.ts` exposes
+  `lessonFor()` and `attachCourseContent()` (main.ts attaches explanations
+  beside the bank). Rules: [`docs/CONTENT_GUIDE.md`](docs/CONTENT_GUIDE.md).
+  When writing content: every claim needs a cited official source, never
+  copy question wording, and status stays `draft` until Phase 6 review.
 - `docs/upstream/` holds Tartanleaf's original specs and plans (history; not
   our plan).
 - Deploy: GitHub Pages at `/canadian-amateur-radio-course/` (`BASE_PATH`
@@ -79,11 +86,12 @@ npm run typecheck      # tsc --noEmit
 npm test               # vitest (the PWA tests read dist/, so build first)
 npm run build          # production PWA into dist/
 npm run verify:data    # raw ISED file vs data/manifest.json + official structure
-npm run validate       # typecheck + verify:data + build + test: green before every push
+npm run validate       # typecheck + verify:data + content:check + build + test: green before every push
 npm run pools          # re-parse raw banks (only after a deliberate data update)
 npm run verify:data -- --write   # re-stamp the manifest after a reviewed data update
+npm run content        # compile content/ → src/data/content/ca-basic.json (commit both)
+npm run content:check  # fail if content is invalid or the compiled JSON is stale
 ```
-Phase 3 adds `npm run content`.
 
 ## Working protocol (one session = one push)
 1. Read this file, then the next ⏳ row in

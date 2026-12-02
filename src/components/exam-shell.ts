@@ -2,6 +2,7 @@ import { LitElement, html, css } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
 import logoUrl from '../assets/guild-logo.svg';
 import { APP_IDENTITY } from '../data/app-config.js';
+import { lessonFor } from '../data/course-content.js';
 import {
   BANKS,
   bankBlock,
@@ -25,6 +26,7 @@ import { getLang, isLanguageLocked, onLangChange, setLang, t, type Lang } from '
 import './question-card.js';
 import './chapter-list.js';
 import './site-footer.js';
+import './lesson-view.js';
 import './review-session.js';
 import './exam-session.js';
 import './install-dialog.js';
@@ -34,6 +36,7 @@ import type { SubjectBlock, SubsectionStat } from './chapter-list.js';
 type Tab = 'practice' | 'review' | 'exam';
 type View =
   | { kind: 'practice-pick' }
+  | { kind: 'lesson'; section: string }
   | { kind: 'practice'; questions: ExamQuestion[]; index: number; section: string };
 
 /** EN study view per bank (CA banks carry the FR data separately; EN is keyed). */
@@ -196,7 +199,8 @@ export class ExamShell extends LitElement {
       this.blocks = bank.sections.reduce<SubjectBlock[]>((acc, id) => {
         const blockId = blockIdOf(id);
         const title = blockTitleOf(id) ?? sectionTitle(bank.id, blockId);
-        const stat = { ...totals.get(id)!, title: subTitleOf(id) };
+        const lesson = lessonFor(id);
+        const stat = { ...totals.get(id)!, title: lesson?.title ?? subTitleOf(id), hasLesson: lesson !== null };
         const last = acc[acc.length - 1];
         if (last && last.id === blockId) last.subsections.push(stat);
         else acc.push({ id: blockId, title, subsections: [stat] });
@@ -469,11 +473,22 @@ export class ExamShell extends LitElement {
         <chapter-list
         .blocks="${this.blocks}"
         @section-start="${(e: CustomEvent) => {
-          const section = e.detail.section;
-          const qs = (bankData[this.bank.id] ?? []).filter(q => q.section === section);
-          this.view = { kind: 'practice', questions: qs, index: 0, section };
+          const section = e.detail.section as string;
+          this.view = lessonFor(section)
+            ? { kind: 'lesson', section }
+            : { kind: 'practice', questions: this.sectionQuestions(section), index: 0, section };
         }}"
       ></chapter-list>`;
+    }
+    if (v.kind === 'lesson') {
+      return html`
+        <lesson-view
+          .topic="${v.section}"
+          .lesson="${lessonFor(v.section)}"
+          .questionCount="${this.sectionQuestions(v.section).length}"
+          @back="${() => { this.view = { kind: 'practice-pick' }; }}"
+          @start-practice="${() => { this.view = { kind: 'practice', questions: this.sectionQuestions(v.section), index: 0, section: v.section }; }}"
+        ></lesson-view>`;
     }
     if (v.index >= v.questions.length) {
       return html`<div class="done-note">${t('section.complete', { s: v.section })}</div>`;
@@ -482,6 +497,7 @@ export class ExamShell extends LitElement {
     return html`
       <div class="session-bar">
         <button class="back" @click="${() => { this.view = { kind: 'practice-pick' }; }}">${t('back.topics')}</button>
+        ${lessonFor(v.section) ? html`<button class="back lesson-btn" @click="${() => { this.view = { kind: 'lesson', section: v.section }; }}">${t('lesson.open')}</button>` : ''}
         <span>${v.section} · ${t('exam.questionN', { i: v.index + 1, n: v.questions.length })}</span>
       </div>
       <question-card
@@ -493,6 +509,10 @@ export class ExamShell extends LitElement {
   }
 
   /* ------------------------------ practice ------------------------------ */
+
+  private sectionQuestions(section: string): ExamQuestion[] {
+    return (bankData[this.bank.id] ?? []).filter(q => q.section === section);
+  }
 
   private async resolveQuestion(identity: string): Promise<ExamQuestion | null> {
     return bankData[this.bank.id]?.find(q => contentIdentityFromQuestion(q) === identity) ?? null;

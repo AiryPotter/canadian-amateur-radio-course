@@ -1,5 +1,6 @@
 import { LitElement, html, css, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
+import { unsafeHTML } from 'lit/directives/unsafe-html.js';
 import { localizeQuestion, type ExamQuestion } from '../data/exam-banks.js';
 import { getLang, onLangChange, t, type Lang } from '../lib/i18n.js';
 import { inFormControl, onWindowKey } from '../lib/keys.js';
@@ -150,6 +151,20 @@ export class QuestionCard extends LitElement {
       color: var(--tl-text-muted, #255665);
     }
 
+    /* Guild explanations: compiled Markdown from content/ (trusted, no raw HTML). */
+    .explanation.rich {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--tl-text, #173847);
+    }
+    .explanation.rich p { margin: 6px 0; }
+    .explanation.rich .why {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--tl-text-muted, #255665);
+    }
+
     .refs {
       margin-top: 8px;
       font-family: var(--font-mono, monospace);
@@ -265,7 +280,12 @@ export class QuestionCard extends LitElement {
       ${answered && !this.examMode ? html`
         <div class="feedback ${isRight ? 'correct' : 'incorrect'}" role="status">
           ${isRight ? t('q.correct') : t('q.incorrect')}
-          ${q.explanation ? html`
+          ${q.explanationHtml ? html`
+            <div class="explanation rich">
+              <div class="why">${t('q.why')}${q.explanationStatus === 'draft' ? html`<span class="draft-badge">${t('q.draft')}</span>` : nothing}</div>
+              ${unsafeHTML(q.explanationHtml)}
+            </div>
+          ` : q.explanation ? html`
             <div class="explanation">
               ${q.explanation}
               ${q.explanationStatus === 'draft' ? html`<span class="draft-badge">${t('q.draft')}</span>` : nothing}

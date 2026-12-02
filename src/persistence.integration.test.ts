@@ -79,6 +79,13 @@ async function startSection(el: ExamShell, id: string) {
   const row = [...list.shadowRoot!.querySelectorAll<HTMLButtonElement>('.section-row')]
     .find(b => b.querySelector('.section-id')!.textContent === id)!;
   expect(row).toBeDefined(); row.click(); await el.updateComplete;
+  // Guild edition: a topic with a lesson opens the lesson first; continue to its questions
+  const lesson = el.shadowRoot!.querySelector('lesson-view');
+  if (lesson) {
+    await lesson.updateComplete;
+    lesson.shadowRoot!.querySelector<HTMLButtonElement>('button.start')!.click();
+    await el.updateComplete;
+  }
 }
 
 afterEach(() => {

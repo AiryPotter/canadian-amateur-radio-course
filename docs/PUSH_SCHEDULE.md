@@ -12,7 +12,7 @@ here in the same push.
 |---|---|---|---|---|---|
 | 1 | 2026-11-30 | 1 Foundation | Fork import, Canadian-only English edition, branding, licences, CLAUDE.md, docs, CI and Pages workflows | validate green; app shows Canadian Basic only | ✅ 2026-12-02 |
 | 2 | 2026-11-30 | 2 Exam fidelity | One question per topic rule, module breakdown, data manifest and verification, fresh ISED download compared | structure and manifest tests green in CI | ✅ 2026-12-02 |
-| 3 | 2026-11-30 | 3 Content system | `content/` format, build and validation, lesson view and explanations in the app, guide, B-001-001 reference lesson | B-001-001 visible in the app; content checks in CI | ⏳ |
+| 3 | 2026-11-30 | 3 Content system | `content/` format, build and validation, lesson view and explanations in the app, guide, B-001-001 reference lesson | B-001-001 visible in the app; content checks in CI | ✅ 2026-12-02 |
 | 4 | 2026-12-07 | 4 Paths | "Start here" with three paths; guided path (module map → lesson → topic quiz → complete) | guided path works end to end with tests | ⏳ |
 | 5 | 2026-12-07 | 4 Paths | Test-first: placement exam → weak-topic study plan; "missed questions" drill | plan generated from a stored attempt; tests | ⏳ |
 | 6 | 2026-12-14 | 5 Content | B-001-002 … B-001-009 (8 topics, 64 q) | content validates; status `draft` | ⏳ |
