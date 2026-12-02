@@ -25,6 +25,202 @@
         }
       ],
       "file": "content/basic/B-001/B-001-001.md"
+    },
+    "B-001-002": {
+      "title": "Your certificate: keeping it, showing it, and what it costs",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Your <strong>Amateur Radio Operator Certificate</strong> is your licence to transmit. A few\nsimple rules go with it.</p>\n<p><strong>It lasts for life.</strong> There is no yearly renewal. ISED&#39;s FAQ confirms the\ncertificate stays valid for life, even if you move away and give up your call\nsign.</p>\n<p><strong>Keep your address up to date.</strong> RBR-4 (section 13) says you must tell ISED&#39;s\nAmateur Radio Service Centre about a change of <strong>mailing address within 30\ndays</strong>. That&#39;s ISED, the government department, not a club or an examiner.</p>\n<p><strong>Keep the certificate at your station.</strong> The certificate belongs at the\nstation, which is the address you gave ISED. Don&#39;t carry it in your wallet or\nlock it away somewhere else.</p>\n<p><strong>Show it when asked.</strong> If a radio inspector asks to see your certificate (or a\ncopy), the Radiocommunication Regulations give you <strong>48 hours</strong> to show it\n(section 38).</p>\n<p><strong>What it costs</strong></p>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Fee</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Your first certificate and call sign</td>\n<td><strong>Free</strong></td>\n</tr>\n<tr>\n<td>New call sign with a new prefix because you moved to another province or territory</td>\n<td><strong>Free</strong></td>\n</tr>\n<tr>\n<td>Changing your call sign by choice (including to a two-letter call sign)</td>\n<td><strong>$60</strong></td>\n</tr>\n</tbody></table>\n<p>ISED charges nothing for the first certificate. An accredited examiner may\ncharge a small fee to cover the cost of running the exam, but that money\ndoesn&#39;t go to ISED.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Life, 30, 48, free, free, 60.&quot;</em> The certificate is good for\nlife, report an address change within 30 days, show it within 48 hours, and\nonly a call sign change by choice costs money ($60).</p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 13, change of address within 30 days",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 38, showing your authorization within 48 hours",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED amateur radio FAQ (certificate valid for life; free new call sign when you move provinces)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "Radio Amateurs of Canada, certificate and call sign fees",
+          "url": "https://www.rac.ca/requirements/"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-002)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-002.md"
+    },
+    "B-001-003": {
+      "title": "Offences and penalties",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>The <strong>Radiocommunication Act</strong> is the document that sets out radio offences\nand their penalties. Here are the ones on the exam.</p>\n<p><strong>Two things you must never do (Act, s. 9(1))</strong></p>\n<ul>\n<li>Knowingly send a <strong>false or fraudulent</strong> distress signal, message or call.\nFor example, calling &quot;MAYDAY&quot; when there is no emergency.</li>\n<li><strong>Interfere with or obstruct</strong> any radiocommunication without lawful\nexcuse.</li>\n</ul>\n<p><strong>The penalty (Act, s. 10(1)).</strong> For an individual, either offence can bring a\n<strong>fine of up to $5,000, up to one year in prison, or both</strong>.</p>\n<p><strong>Stay inside the amateur bands.</strong> Amateur equipment may only transmit on\namateur frequencies. Transmitting outside them is illegal, and the control\noperator can be penalized.</p>\n<p><strong>Never send false information</strong> on the air: not to &quot;speed up&quot; help, not as\na joke, not to hide who you are.</p>\n<p><strong>Suspension (Act, s. 5(2)).</strong> The Minister may suspend or revoke a\ncertificate if the holder broke the Act, the Regulations or the\ncertificate&#39;s conditions, or obtained it by misrepresentation. In those cases\nthe holder first gets <strong>written notice and a chance to respond</strong>. If the\nholder simply failed to pay fees owed, the Minister may suspend after written\nnotice, without that chance to respond.</p>\n<p><strong>Inspectors (Act, s. 8).</strong> Radio inspectors may enter places to check\ncompliance, but a <strong>home</strong> is protected. They need the occupant&#39;s consent or\na <strong>warrant</strong> (apart from a narrow exception for real emergencies). When\nexecuting a warrant, an inspector may only use force if a <strong>peace officer</strong> is\npresent and the warrant specifically authorizes it.</p>\n<p><strong>Memory hook:</strong> <em>&quot;5 and 1.&quot;</em> Up to <strong>$5,000</strong> and up to <strong>1 year</strong> for false\ndistress calls and for interference.</p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Act, s. 9(1)(a)–(b), false distress signals and interference",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Act, s. 10(1), penalties for individuals",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Act, s. 5(2), suspension or revocation of an authorization",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Act, s. 8, powers of inspectors (dwelling-houses, warrants, use of force)",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "ISED amateur radio FAQ, transmitting only on amateur frequencies (RBR-4, s. 3)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-003.md"
+    },
+    "B-001-004": {
+      "title": "Who can get certified, and the qualifications",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Anyone can try.</strong> RIC-3 says there are <strong>no age or nationality\nrestrictions</strong> for the amateur exams. Children, seniors, citizens and\nnewcomers can all sit them. Candidates do need adequate photo ID at the\nexam. To be issued a Canadian call sign, you need a <strong>valid address in\nCanada</strong>.</p>\n<p><strong>Basic comes first.</strong> The <strong>Basic Qualification</strong> is the exam you must pass\nbefore any Amateur Radio Operator Certificate is issued. You need 70% or more.</p>\n<p><strong>Then add qualifications in any order.</strong> After Basic, you can add the\n<strong>Morse code</strong> qualification and the <strong>Advanced</strong> qualification in <strong>any\norder</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>Qualification</th>\n<th>How you get it</th>\n<th>What it adds</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Basic</td>\n<td>100-question exam, 70%</td>\n<td>Bands above 30 MHz</td>\n</tr>\n<tr>\n<td>Basic with Honours</td>\n<td>80% or more on the Basic exam</td>\n<td>Bands below 30 MHz (HF) too</td>\n</tr>\n<tr>\n<td>Morse code</td>\n<td>Send and receive at <strong>5 words per minute</strong></td>\n<td>All bands</td>\n</tr>\n<tr>\n<td>Advanced</td>\n<td>Advanced exam</td>\n<td>More power, homebrew transmitters, repeaters, club stations, remote control</td>\n</tr>\n</tbody></table>\n<p><strong>Some professional certificates count too.</strong> Section 42 of the\nRadiocommunication Regulations lets holders of certain <strong>general</strong>\nradiotelephone operator certificates (aeronautical, maritime or land) operate\nin the amateur service. The <strong>restricted</strong> operator certificates (like ROC-A\nor ROC-M) are not on that list.</p>\n<p><strong>An amateur certificate is for amateur radio only.</strong> Even the Advanced\nqualification doesn&#39;t let you operate stations in other services such as\nmaritime, aeronautical or land mobile. Those need their own certificates.</p>",
+      "sources": [
+        {
+          "label": "ISED, RIC-3, s. 7.1 (no age or nationality restrictions) and s. 5.2 (Morse code at 5 w.p.m.)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED amateur radio FAQ (pass the Basic exam; a valid Canadian address is needed for a call sign)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 36 and s. 42 (who may operate amateur radio apparatus)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-004)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-004.md"
+    },
+    "B-001-005": {
+      "title": "Installing or fixing radios for someone else",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Sooner or later a friend will ask you to set up, program or fix their radio.\n<strong>Section 39 of the Radiocommunication Regulations</strong> sets the rule. You may\ninstall, place in operation, modify, repair or maintain radio apparatus <strong>on\nbehalf of another person</strong> only if that person <strong>holds the authorization</strong>\nthat the apparatus needs. You must also follow the terms of that\nauthorization.</p>\n<p>For amateur radio, the other person&#39;s authorization is <strong>their own Amateur\nRadio Operator Certificate</strong>. The exam&#39;s rule of thumb:</p>\n<blockquote>\n<p><strong>Both of you</strong> must hold Amateur Radio Operator Certificates. You, because\nyou&#39;re doing amateur work on the station. Them, because the station must be\nauthorized for its owner.</p>\n</blockquote>\n<p>It doesn&#39;t matter how small the job is (installing, repairing, putting into\nservice) or how low the power. Being &quot;enrolled in a course&quot; or &quot;waiting for a\ncertificate&quot; is not enough.</p>\n<p><strong>Reprogramming a radio for the 2 m band</strong> follows the same logic. Turning a\nland mobile radio into a 2 m amateur radio for someone else is only allowed\nif that person <strong>holds an Amateur Radio Operator Certificate</strong>.</p>\n<p><strong>Memory hook:</strong> <em>&quot;No ticket, no install.&quot;</em> If the other person has no\nauthorization for the equipment, you can&#39;t set it up, fix it or program it\nfor them.</p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Regulations, s. 39, operation, repair and maintenance on behalf of another person",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED, RIC-3, s. 4.5 (privileges, including reprogramming)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-005)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-005.md"
+    },
+    "B-001-006": {
+      "title": "The right frequencies, the right equipment",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Every radio service in Canada has its own frequencies, its own rules and its\nown approved equipment. Amateur radio is one service among many.</p>\n<p><strong>Low power is still regulated.</strong> Section 4(1) of the Radiocommunication Act\nsays nobody may install or operate radio apparatus except under a radio\nauthorization (apart from equipment specifically exempted). A 2-watt amateur\nstation is still an amateur station. It needs a certified operator, or must\nbe run under the supervision of one.</p>\n<p><strong>Talk only to amateurs.</strong> Section 47(a) of the Regulations limits amateur\nstations to communicating with <strong>other amateur stations</strong>: stations operating\nunder similar authorizations. Contests and military exercises don&#39;t change\nthat.</p>\n<p><strong>Stay inside the amateur bands.</strong> Amateur equipment isn&#39;t certified for\nother services. Using it to transmit outside amateur frequencies is <strong>never</strong>\nallowed. Holding an Advanced qualification, owning other licensed gear, or\npicking a licence-exempt channel makes no difference.</p>\n<p><strong>Don&#39;t boost licence-exempt radios.</strong> Licence-exempt devices, such as family\nradios, are approved to work exactly as built. Adding an amplifier to one is\n<strong>not permitted</strong>.</p>\n<p><strong>Dual-use radios.</strong> Some VHF/UHF FM radios can also be programmed for land\nmobile frequencies. Using one there is only legal if the radio is <strong>certified\nand licensed for the land mobile service</strong>. Your amateur certificate doesn&#39;t\ncover it.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Amateur gear, amateur bands, amateur stations.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Act, s. 4(1), a radio authorization is needed to install or operate radio apparatus",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/R-2/FullText.html"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 46 (supervised participation) and s. 47(a) (amateurs talk only to amateur stations)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED amateur radio FAQ, amateur equipment transmits only on amateur frequencies (RBR-4, s. 3)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-006)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-006.md"
+    },
+    "B-001-007": {
+      "title": "What you may and may not transmit",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Amateur radio is for <strong>personal, non-commercial</strong> communication between radio\namateurs. Section 47 of the Radiocommunication Regulations spells out what\nthat means on the air.</p>\n<p><strong>You may only:</strong></p>\n<ul>\n<li>talk with <strong>other amateur stations</strong>;</li>\n<li>use codes or ciphers that are <strong>not secret</strong>;</li>\n<li>send communications that contain <strong>none</strong> of the following:<ul>\n<li><strong>music</strong>;</li>\n<li><strong>commercially recorded material</strong>;</li>\n<li><strong>programming from a broadcaster</strong>;</li>\n<li>communications that support <strong>industrial, business or professional\nactivities</strong>.</li>\n</ul>\n</li>\n</ul>\n<p><strong>No business, ever.</strong> Business communication is not allowed on any band or\nunder any circumstance. Section 49 adds that you can&#39;t accept payment for\nanything you transmit or receive.</p>\n<p><strong>No broadcasting.</strong> Amateur radio is two-way communication between amateurs.\nYou may <strong>never broadcast</strong> to the general public, however short or\ninteresting the broadcast.</p>\n<p><strong>Codes are fine if they&#39;re public.</strong> Q signals, abbreviations and procedural\nsignals are allowed because their meanings are published. A new digital mode\nyou invent is allowed <strong>once it is published</strong> in the public domain, so\nanyone can decode it. Secret codes are never allowed, contests and third-party\ntraffic included.</p>\n<p><strong>Allowed one-way transmissions</strong> include Morse code practice, brief test\ntransmissions to adjust your station, and radio-control commands for models\n(RBR-4 allows model control above 30 MHz).</p>\n<p><strong>Watch your background audio.</strong> If music from a radio or TV is playing near\nyour microphone, you&#39;d be retransmitting it. Turn it down.</p>\n<p><strong>Memory hook:</strong> <em>&quot;No music, no money, no secrets, no broadcasts.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Regulations, s. 47 (communications in the amateur radio service) and s. 49 (no remuneration)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "RBR-4, s. 5, radio control of models above 30 MHz",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-007)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-007.md"
+    },
+    "B-001-008": {
+      "title": "Where you can operate and what each qualification allows",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Anywhere in Canada.</strong> Your certificate isn&#39;t tied to your home address or\nyour province. You may operate an amateur station <strong>anywhere in Canada</strong>, at\nany time, not only during emergencies.</p>\n<p><strong>One-way stations.</strong> Most amateur stations hold two-way conversations. A\n<strong>beacon</strong> is the exception: it transmits one way so others can check\npropagation.</p>\n<p><strong>What Basic allows (RIC-3, s. 4.5.1)</strong></p>\n<ul>\n<li>assembling <strong>commercially available transmitter kits of professional\ndesign</strong> (not home-designed transmitters);</li>\n<li>reprogramming radios for the amateur bands by computer (no circuit\nchanges);</li>\n<li>operating <strong>cross-band repeaters</strong> (receive on one band, transmit on\nanother);</li>\n<li><strong>no remote control</strong> of fixed stations.</li>\n</ul>\n<p><strong>What needs the Advanced Qualification (Regulations, s. 44; RIC-3, s. 4.5.2)</strong></p>\n<table>\n<thead>\n<tr>\n<th>Activity</th>\n<th>Needs</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Building or operating a transmitter or RF amplifier that is <strong>not commercially manufactured</strong> (homebrew)</td>\n<td>Basic + Advanced</td>\n</tr>\n<tr>\n<td>Installing a repeater that receives and retransmits <strong>within the same band</strong></td>\n<td>Basic + Advanced</td>\n</tr>\n<tr>\n<td>Installing an <strong>amateur radio club station</strong></td>\n<td>Basic + Advanced</td>\n</tr>\n<tr>\n<td><strong>Remote control</strong> of a transmitter (changing frequency, mode or power from elsewhere)</td>\n<td>Basic + Advanced</td>\n</tr>\n</tbody></table>\n<p>Honours (80%) and Morse code add <strong>frequency privileges</strong> (HF bands). They\ndon&#39;t add any of the rights in this table.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Kits and cross-band: Basic. Homebrew, same-band repeaters,\nclubs and remote: Advanced.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED, RIC-3, s. 4.5 (privileges and restrictions of each qualification)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "Radiocommunication Regulations, s. 44 (what requires the Advanced Qualification)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED amateur radio FAQ (cross-band and same-band repeaters; club stations)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-008)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-008.md"
+    },
+    "B-001-009": {
+      "title": "Who is responsible: station owner and control operator",
+      "module": "B-001",
+      "status": "draft",
+      "lessonHtml": "<p>Two roles matter when a station is on the air:</p>\n<ul>\n<li><strong>Station owner:</strong> the certificate holder whose station it is. They are\nresponsible for the station operating <strong>according to the regulations</strong>.</li>\n<li><strong>Control operator:</strong> the qualified person actually running the\ntransmitter at that moment.</li>\n</ul>\n<p><strong>Both are responsible.</strong> If you operate a friend&#39;s station, you and your\nfriend <strong>share</strong> responsibility for what goes out.</p>\n<p><strong>A control operator is needed whenever the station transmits.</strong> Listening\nneeds no one, but transmitting does. The control operator must be <strong>at the\nstation&#39;s control point</strong>, the place where the transmitter is controlled.\nBeing &quot;in the building&quot; or &quot;within 50 km&quot; isn&#39;t enough.</p>\n<p><strong>Who can be the control operator?</strong> Any <strong>qualified</strong> amateur operator the\nowner chooses. There&#39;s no age rule.</p>\n<p><strong>Letting others talk.</strong> Section 46 of the Regulations, and RIC-3, allow\n<strong>anyone</strong> to take part in operating an amateur station <strong>under the\nsupervision and in the presence of</strong> a qualified operator. So a family\nmember, a student or a visitor can speak on the air while you&#39;re right\nthere in control. They may <strong>not</strong> transmit alone, because they can&#39;t be the\ncontrol operator until they hold the qualification themselves. Being enrolled\nin a course, holding a land mobile licence, or getting a briefing by phone\ndoesn&#39;t count.</p>\n<p>Owners don&#39;t have to lend their station to anyone who asks, and they don&#39;t\nhave to tell ISED who else operates it.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Owner answers for the station. Operator answers for the\ntransmission. Guests talk only with a qualified operator right beside them.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "Radiocommunication Regulations, s. 46 (participation under supervision and in the presence of a qualified operator)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        },
+        {
+          "label": "ISED, RIC-3, s. 4.5.4 (non-qualified persons need a qualified operator present)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-001-009)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-001/B-001-009.md"
     }
   },
   "explanations": {
@@ -42,6 +238,262 @@
     },
     "B-001-001-004": {
       "html": "<p>The definition lives in the <strong>Radiocommunication Regulations</strong>, in section 2:\nself-training, intercommunication or technical investigation, for personal\nreasons only and with no money involved. The Act provides the power and RBR-4\nsets the technical operating rules, but neither is where the definition is\nwritten.</p>",
+      "status": "draft"
+    },
+    "B-001-002-001": {
+      "html": "<p>RBR-4 requires certificate holders to report a new mailing address to <strong>ISED&#39;s\nAmateur Radio Service Centre within 30 days</strong>. Clubs, Radio Amateurs of Canada\nand examiners don&#39;t keep the official record. ISED does.</p>",
+      "status": "draft"
+    },
+    "B-001-002-002": {
+      "html": "<p>The Amateur Radio Operator Certificate is issued <strong>for life</strong>. There is no\nrenewal period. ISED&#39;s FAQ confirms it stays valid even if you later give up\nyour call sign.</p>",
+      "status": "draft"
+    },
+    "B-001-002-003": {
+      "html": "<p>The rule is about your <strong>mailing address</strong>, it applies to <strong>every</strong> move\n(even within the same province), and the deadline is <strong>30 days</strong>. You don&#39;t\nhave to stop operating while you send in the change.</p>",
+      "status": "draft"
+    },
+    "B-001-002-004": {
+      "html": "<p>The keyed answer is that the certificate <strong>stays at the station</strong>. That way it\ncan be produced for an inspector when asked. Filing it away, carrying it on\nyour person or keeping it in a safe somewhere else are not the rule.</p>",
+      "status": "draft"
+    },
+    "B-001-002-005": {
+      "html": "<p>Section 38 of the Radiocommunication Regulations gives the holder <strong>48 hours</strong>\nto show an inspector the authorization, or a copy of it, after being asked.</p>",
+      "status": "draft"
+    },
+    "B-001-002-006": {
+      "html": "<p>Your first certificate is <strong>free</strong>. ISED issues the initial certificate and\ncall sign without a fee. Any exam fee is charged by the examiner, not ISED.</p>",
+      "status": "draft"
+    },
+    "B-001-002-007": {
+      "html": "<p>The certificate should be kept at the <strong>address you gave ISED</strong>, which is your\nstation&#39;s address on record. That&#39;s why you must report address changes.</p>",
+      "status": "draft"
+    },
+    "B-001-002-008": {
+      "html": "<p>When you move to a different province or territory, you need a call sign with\nthat area&#39;s prefix. ISED issues the replacement <strong>free of charge</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-002-009": {
+      "html": "<p>Changing an existing call sign by choice, including asking for a two-letter\ncall sign, costs <strong>$60</strong>. Only the move-related replacement is free.</p>",
+      "status": "draft"
+    },
+    "B-001-003-001": {
+      "html": "<p>Amateur equipment may only transmit on frequencies allocated to the amateur\nservice. Transmitting outside the bands is <strong>prohibited</strong>, and penalties can\napply to the control operator. Low power, identification or &quot;short tests&quot; do\nnot make it legal.</p>",
+      "status": "draft"
+    },
+    "B-001-003-002": {
+      "html": "<p>Falsely sending &quot;MAYDAY&quot; is what the Radiocommunication Act calls a <strong>false or\nfraudulent</strong> distress signal or message (section 9(1)(a)). It is not a test,\nand it is not encryption.</p>",
+      "status": "draft"
+    },
+    "B-001-003-003": {
+      "html": "<p>Under section 10(1) of the Radiocommunication Act, an individual convicted of\nsending a false or fraudulent distress signal faces a <strong>fine of up to $5,000,\nup to one year in prison, or both</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-003-004": {
+      "html": "<p>Offences and penalties are written in the <strong>Radiocommunication Act</strong> itself\n(sections 9 and 10). The Regulations and policies sit below the Act, and the\nBroadcasting Act covers a different subject.</p>",
+      "status": "draft"
+    },
+    "B-001-003-005": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. Section 5(2) of the Act lets\nthe Minister suspend a certificate for breaking the rules, for\nmisrepresentation, or for unpaid fees. But for rule-breaking and\nmisrepresentation the holder must get <strong>notice and a chance to make\nrepresentations</strong>. So the statement &quot;with no notice, or opportunity to make\nrepresentations&quot; is the incorrect one.</p>",
+      "status": "draft"
+    },
+    "B-001-003-006": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. Under section 8 of the Act,\nan inspector may not enter a <strong>dwelling</strong> without the occupant&#39;s consent\nunless they have a warrant (apart from a narrow emergency exception). A\nblanket &quot;no consent and no warrant&quot; is incorrect. The other statements about\nwarrants, peace officers and providing information are correct.</p>",
+      "status": "draft"
+    },
+    "B-001-003-007": {
+      "html": "<p>Transmitting false information is <strong>never permitted</strong>. Not to exaggerate an\nemergency, not as a joke, and not to hide your identity. Deliberately false\ndistress messages are a criminal offence under the Act.</p>",
+      "status": "draft"
+    },
+    "B-001-003-008": {
+      "html": "<p>Interfering with or obstructing radiocommunication without lawful excuse is an\noffence under section 9(1)(b) of the Act. Section 10(1) sets the penalty for\nan individual: <strong>up to $5,000, up to one year in prison, or both</strong>. It&#39;s the\nsame penalty as for a false distress call.</p>",
+      "status": "draft"
+    },
+    "B-001-004-001": {
+      "html": "<p>RIC-3 states there are <strong>no age restrictions</strong> for amateur radio candidates.\nYoung people and seniors can both be certified.</p>",
+      "status": "draft"
+    },
+    "B-001-004-002": {
+      "html": "<p>The <strong>Basic Qualification</strong> is the entry exam. No Amateur Radio Operator\nCertificate is issued until you pass it. Morse code and Advanced are added\nlater.</p>",
+      "status": "draft"
+    },
+    "B-001-004-003": {
+      "html": "<p>The Regulations recognize holders of certain <strong>general</strong> radiotelephone\ncertificates, including the general maritime certificate, as qualified for\namateur operation. The <strong>restricted</strong> certificates (ROC-A, ROC-M, ROC-MC) are\nnot on that list.</p>",
+      "status": "draft"
+    },
+    "B-001-004-004": {
+      "html": "<p>Once you hold the Basic Qualification, you may try the other qualifications\n(Morse code and Advanced) in <strong>any order</strong>. There is no required sequence.</p>",
+      "status": "draft"
+    },
+    "B-001-004-005": {
+      "html": "<p>RIC-3 describes the Morse code exam as sending and receiving at <strong>5 words per\nminute</strong> for three consecutive minutes. Higher speeds are not required.</p>",
+      "status": "draft"
+    },
+    "B-001-004-006": {
+      "html": "<p>An Amateur Radio Operator Certificate, at any qualification level, covers\nstations in the <strong>amateur radio service only</strong>. Maritime, land mobile and\naeronautical stations need their own operator certificates.</p>",
+      "status": "draft"
+    },
+    "B-001-004-007": {
+      "html": "<p>There&#39;s no age or nationality requirement. What a candidate does need,\naccording to the keyed answer, is a <strong>valid address in Canada</strong>. ISED assigns\ncall signs by geographic area and can&#39;t issue one without a Canadian address.</p>",
+      "status": "draft"
+    },
+    "B-001-005-001": {
+      "html": "<p>Section 39 allows work on someone else&#39;s apparatus only if <strong>that person holds\nthe required authorization</strong> for it. Being certified or crystal-controlled,\nor an authorization still &quot;pending&quot;, doesn&#39;t meet the rule.</p>",
+      "status": "draft"
+    },
+    "B-001-005-002": {
+      "html": "<p>Reprogramming a land mobile radio for 2 m use on someone&#39;s behalf is only\nallowed if <strong>that person holds an Amateur Radio Operator Certificate</strong>. Their\nqualification level doesn&#39;t matter, and an Advanced operator doing the work\nisn&#39;t the deciding factor.</p>",
+      "status": "draft"
+    },
+    "B-001-005-003": {
+      "html": "<p>To install an amateur transmitter for another person, <strong>both of you</strong> must\nhold Amateur Radio Operator Certificates. The station must be authorized for\nits owner, and you must be qualified to do amateur radio work.</p>",
+      "status": "draft"
+    },
+    "B-001-005-004": {
+      "html": "<p>Power level and band are not the test. An operator with Basic and Morse code\nmay install a station for someone else <strong>only if that person holds a valid\nAmateur Radio Operator Certificate</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-005-005": {
+      "html": "<p>Repairs follow the same rule as installation. <strong>Both you and the other\nperson</strong> must hold Amateur Radio Operator Certificates. Being enrolled in a\ncourse is not an authorization.</p>",
+      "status": "draft"
+    },
+    "B-001-005-006": {
+      "html": "<p>Placing a transmitter in service on someone&#39;s behalf is covered by section 39\ntoo. <strong>Both of you</strong> must hold certificates.</p>",
+      "status": "draft"
+    },
+    "B-001-006-001": {
+      "html": "<p>Power level doesn&#39;t create an exemption. Under section 4(1) of the Act, radio\napparatus must be operated under an authorization. A 2-watt amateur station\nmust be run by, or under the supervision of, someone holding an <strong>Amateur\nRadio Operator Certificate and call sign</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-006-002": {
+      "html": "<p>Section 47(a) of the Regulations allows amateur stations to communicate only\nwith <strong>other amateur stations</strong>: stations operating under similar\nauthorizations. Being on an amateur frequency, joining a contest or taking\npart in a military exercise doesn&#39;t change that.</p>",
+      "status": "draft"
+    },
+    "B-001-006-003": {
+      "html": "<p>Amplifying the output of a licence-exempt transmitter is <strong>not permitted</strong>.\nThat&#39;s true even for short tests, even inside amateur bands, and even if no\none is bothered.</p>",
+      "status": "draft"
+    },
+    "B-001-006-004": {
+      "html": "<p>Amateur equipment is not certified for use outside the amateur bands, so\nusing it to transmit there is <strong>never</strong> allowed. Owning other licensed\nequipment, using licence-exempt frequencies or holding the Advanced\nqualification doesn&#39;t change this.</p>",
+      "status": "draft"
+    },
+    "B-001-006-005": {
+      "html": "<p>This question asks for the statement that is <strong>not</strong> correct. Amateur\napparatus may <strong>not</strong> be operated on aeronautical, marine or land mobile\nfrequencies. The other statements are real requirements: no boosting\nlicence-exempt devices outside amateur allocations, keeping equipment to\nISED&#39;s standards, and following RBR-4.</p>",
+      "status": "draft"
+    },
+    "B-001-006-006": {
+      "html": "<p>A radio that can be programmed for land mobile frequencies may only be used\nthere if it is <strong>certified and licensed for the land mobile service</strong>. Your\namateur certificate covers only amateur frequencies. Remote locations, low\npower and restricted operator certificates don&#39;t change that.</p>",
+      "status": "draft"
+    },
+    "B-001-007-001": {
+      "html": "<p>Section 47 bars communications that support business activities, so\n<strong>business planning</strong> is out. Planning recreation, emergency exercises or code\npractice is fine.</p>",
+      "status": "draft"
+    },
+    "B-001-007-002": {
+      "html": "<p>Amateur radio is communication between amateur stations. It is never a\nbroadcasting service, so you may <strong>never broadcast</strong> to the general public.\nLength, public interest or payment don&#39;t change this.</p>",
+      "status": "draft"
+    },
+    "B-001-007-003": {
+      "html": "<p>This question asks for the <strong>incorrect</strong> statement. Business on the air is not\nallowed, not even occasionally. The other statements describe good practice:\nkeeping your meaning clear, avoiding offensive language and not sending\nunnecessary signals.</p>",
+      "status": "draft"
+    },
+    "B-001-007-004": {
+      "html": "<p>Some one-way transmissions are allowed: code practice, brief adjustment tests\nand model control commands. <strong>Broadcasts to the general public</strong> are not.</p>",
+      "status": "draft"
+    },
+    "B-001-007-005": {
+      "html": "<p>A new encoding method is fine once it is <strong>published in the public domain</strong>.\nThen it isn&#39;t secret, because anyone can decode it. Sending your call sign\ndoesn&#39;t make a secret mode legal, and commercial traffic and music are banned\nanyway.</p>",
+      "status": "draft"
+    },
+    "B-001-007-006": {
+      "html": "<p>Section 47(b) allows codes and ciphers only if they are <strong>not secret</strong>. No\ncontest, emergency or frequency band creates an exception for secret\nencoding.</p>",
+      "status": "draft"
+    },
+    "B-001-007-007": {
+      "html": "<p>Abbreviations and procedural signals are allowed <strong>as long as they are not\nsecret</strong>. Q signals and procedure signals are published and widely known.\nThere&#39;s no &quot;10 codes only&quot; rule.</p>",
+      "status": "draft"
+    },
+    "B-001-007-008": {
+      "html": "<p>To avoid sending music or other non-amateur audio, <strong>turn down the background\naudio</strong> near your microphone. Adjusting the noise blanker or transmitting\nlouder doesn&#39;t help.</p>",
+      "status": "draft"
+    },
+    "B-001-007-009": {
+      "html": "<p>A secret code is <strong>not permitted</strong> in the amateur service. ISED doesn&#39;t\napprove exceptions, and contests or third-party traffic don&#39;t create one.</p>",
+      "status": "draft"
+    },
+    "B-001-007-010": {
+      "html": "<p><strong>Q codes</strong> are public, published abbreviations, so they&#39;re allowed. Commercial\nrecordings, business communications and broadcast programming are all banned\nby section 47(c).</p>",
+      "status": "draft"
+    },
+    "B-001-007-011": {
+      "html": "<p>Business communications are <strong>not permitted under any circumstance</strong>. Section\n47 rules out communications supporting industrial, business or professional\nactivities, and section 49 rules out being paid.</p>",
+      "status": "draft"
+    },
+    "B-001-008-001": {
+      "html": "<p>Certificate holders may operate <strong>anywhere in Canada</strong>. The certificate isn&#39;t\nlimited to the address on ISED&#39;s records, to your province or to\nemergencies.</p>",
+      "status": "draft"
+    },
+    "B-001-008-002": {
+      "html": "<p>A <strong>beacon</strong> transmits one-way signals so others can check how signals are\ntravelling. Repeaters and ordinary HF or VHF stations carry two-way traffic.</p>",
+      "status": "draft"
+    },
+    "B-001-008-003": {
+      "html": "<p>RIC-3 lets <strong>Basic</strong> holders assemble commercially available transmitter kits\nof professional design. Designing and building your own transmitter is the\nAdvanced privilege.</p>",
+      "status": "draft"
+    },
+    "B-001-008-004": {
+      "html": "<p>Section 44 of the Regulations requires the <strong>Advanced</strong> qualification to\ninstall equipment that receives and automatically retransmits voice within\nthe <strong>same</strong> band, which is a normal repeater. Basic alone isn&#39;t enough.</p>",
+      "status": "draft"
+    },
+    "B-001-008-005": {
+      "html": "<p>Installing an <strong>amateur radio club station</strong> requires <strong>Basic and\nAdvanced</strong> (Regulations, s. 44). Honours and Morse code don&#39;t grant it.</p>",
+      "status": "draft"
+    },
+    "B-001-008-006": {
+      "html": "<p>A transmitter or RF amplifier that is neither professionally designed nor\ncommercially manufactured (homebrew) needs <strong>Basic and Advanced</strong>\n(Regulations, s. 44(a)). Basic holders are limited to professional kits.</p>",
+      "status": "draft"
+    },
+    "B-001-008-007": {
+      "html": "<p>RIC-3 lists <strong>cross-band repeaters</strong> (receive on one band, transmit on\nanother) among the <strong>Basic</strong> privileges. Only same-band repeaters need the\nAdvanced qualification.</p>",
+      "status": "draft"
+    },
+    "B-001-008-008": {
+      "html": "<p>Remotely controlling a transmitter (changing its frequency, mode or power from\nelsewhere) is an <strong>Advanced</strong> privilege. RIC-3 says Basic holders may not\nremotely control fixed stations. Using a repeater doesn&#39;t count as remote\ncontrol.</p>",
+      "status": "draft"
+    },
+    "B-001-009-001": {
+      "html": "<p>Responsibility is shared. <strong>Both the control operator and the station owner</strong>\nanswer for how the station operates. Owning the equipment alone doesn&#39;t\nshift all the responsibility to one person.</p>",
+      "status": "draft"
+    },
+    "B-001-009-002": {
+      "html": "<p>When you transmit from someone else&#39;s station, <strong>both of you</strong> are\nresponsible: you as control operator, and the owner for their station.</p>",
+      "status": "draft"
+    },
+    "B-001-009-003": {
+      "html": "<p>As station owner, <strong>you are responsible for the station operating according\nto the regulations</strong>. You don&#39;t have to lend it on request, be present every\ntime, or notify ISED when another qualified operator uses it.</p>",
+      "status": "draft"
+    },
+    "B-001-009-004": {
+      "html": "<p>Any <strong>qualified amateur operator</strong> the station owner chooses may be the\ncontrol operator. There is no minimum age.</p>",
+      "status": "draft"
+    },
+    "B-001-009-005": {
+      "html": "<p>A control operator is needed <strong>whenever the station is transmitting</strong>.\nReceiving needs no control operator.</p>",
+      "status": "draft"
+    },
+    "B-001-009-006": {
+      "html": "<p>The control operator must be <strong>at the station&#39;s control point</strong> while it\ntransmits, the place from which the transmitter is controlled.</p>",
+      "status": "draft"
+    },
+    "B-001-009-007": {
+      "html": "<p>Family members without qualifications can&#39;t be control operators. They may\nspeak on the air only under the supervision and <strong>in the presence</strong> of a\nqualified operator. Alone with your equipment, they <strong>must not transmit</strong>.</p>",
+      "status": "draft"
+    },
+    "B-001-009-008": {
+      "html": "<p>Section 46 lets the owner permit <strong>any person</strong> to operate the station <strong>under\nthe supervision and in the presence</strong> of a certificate holder. Unrestricted use\nand use without supervision aren&#39;t allowed, and no written permission from ISED\nis involved.</p>",
+      "status": "draft"
+    },
+    "B-001-009-009": {
+      "html": "<p>A person without a certificate may operate only <strong>under the supervision of,\nand in the presence of</strong>, someone holding the appropriate qualifications.\nOther licences, being enrolled in a course, or a briefing by phone don&#39;t\ncount.</p>",
       "status": "draft"
     }
   }

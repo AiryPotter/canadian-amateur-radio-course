@@ -15,7 +15,7 @@ here in the same push.
 | 3 | 2026-11-30 | 3 Content system | `content/` format, build and validation, lesson view and explanations in the app, guide, B-001-001 reference lesson | B-001-001 visible in the app; content checks in CI | ✅ 2026-12-02 |
 | 4 | 2026-12-07 | 4 Paths | "Start here" with three paths; guided path (module map → lesson → topic quiz → complete) | guided path works end to end with tests | ✅ 2026-12-02 |
 | 5 | 2026-12-07 | 4 Paths | Test-first: placement exam → weak-topic study plan; "missed questions" drill | plan generated from a stored attempt; tests | ✅ 2026-12-02 |
-| 6 | 2026-12-14 | 5 Content | B-001-002 … B-001-009 (8 topics, 64 q) | content validates; status `draft` | ⏳ |
+| 6 | 2026-12-14 | 5 Content | B-001-002 … B-001-009 (8 topics, 64 q) | content validates; status `draft` | ✅ 2026-12-02 |
 | 7 | 2026-12-14 | 5 Content | B-001-010 … B-001-017 (8 topics, 78 q) | 〃 | ⏳ |
 | 8 | 2026-12-21 | 5 Content | B-001-018 … B-001-025 (8 topics, 53 q) | 〃 | ⏳ |
 | 9 | 2026-12-21 | 5 Content | B-002 all (9 topics, 99 q) | 〃 | ⏳ |

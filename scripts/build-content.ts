@@ -147,7 +147,9 @@ export function compileTopic(file: string, text: string, bank: BankQuestion[]): 
   const ours = normalize(body);
   for (const q of bank) {
     const stemText = normalize(q.question);
-    if (stemText.length >= 30 && ours.includes(stemText)) {
+    // only distinctive stems (10+ words): short stems like "The Amateur Radio
+    // Operator Certificate:" are ordinary phrases, not copying
+    if (stemText.split(' ').length >= 10 && ours.includes(stemText)) {
       fail(`copies the official text of question ${q.id}; explain it in your own words instead`);
     }
   }

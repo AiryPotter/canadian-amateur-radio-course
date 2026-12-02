@@ -41,6 +41,11 @@ describe('content compiler rules', () => {
     expect(r.errors.join()).toContain('raw HTML');
   });
 
+  it('does not flag short generic stems as copying', () => {
+    const r = compileTopic(FILE, topicFile({ extra: 'The Amateur Radio Operator Certificate is yours for life.\n' }), bank);
+    expect(r.errors).toEqual([]);
+  });
+
   it('rejects copied ISED question wording', () => {
     const stem = bank.find(q => q.id === 'B-001-001-001')!.question;
     const r = compileTopic(FILE, topicFile({ extra: `${stem}\n` }), bank);
