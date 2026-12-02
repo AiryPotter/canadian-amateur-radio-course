@@ -822,6 +822,101 @@
         }
       ],
       "file": "content/basic/B-003/B-003-008.md"
+    },
+    "B-003-009": {
+      "title": "Parts of a Yagi antenna",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p>A <strong>Yagi</strong> is a directional &quot;beam&quot; antenna made of parallel rods (elements)\nmounted on a <strong>boom</strong>. A 3-element Yagi has:</p>\n<table>\n<thead>\n<tr>\n<th>Part</th>\n<th>What it is</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Reflector</strong></td>\n<td>the <strong>longest</strong> element, at the back</td>\n</tr>\n<tr>\n<td><strong>Driven element</strong></td>\n<td>the middle element, the only one <strong>connected to the feed line</strong></td>\n</tr>\n<tr>\n<td><strong>Director</strong></td>\n<td>the <strong>shortest</strong> element, at the front, toward where the signal goes</td>\n</tr>\n<tr>\n<td><strong>Boom</strong></td>\n<td>the support that holds the elements. It&#39;s <strong>mechanical only</strong> and doesn&#39;t radiate.</td>\n</tr>\n</tbody></table>\n<p>The reflector and director aren&#39;t connected to anything. They pick up energy\nfrom the driven element and re-radiate it, which focuses the signal toward\nthe director end.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Reflector = rear and long; director = direction and short;\ndriven = the one that&#39;s wired.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-009.md"
+    },
+    "B-003-010": {
+      "title": "Receiver performance and filters",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Bandwidth by mode, narrowest to widest:</strong> <strong>CW → SSB voice → FM voice.</strong></p>\n<p><strong>Choosing a filter.</strong> Use the narrowest filter that still passes the whole\nsignal:</p>\n<ul>\n<li><strong>CW:</strong> <strong>250 Hz</strong> when there&#39;s heavy interference (500 Hz otherwise). A CW\naudio band-pass of about <strong>750–850 Hz</strong> fits a typical CW tone.</li>\n<li><strong>SSB:</strong> about <strong>2.4 kHz</strong>.</li>\n<li>If the filter is <strong>too narrow</strong>, you lose part of the signal and therefore\n<strong>information</strong>.</li>\n</ul>\n<p><strong>Three measures of receiver performance.</strong></p>\n<ul>\n<li><strong>Sensitivity:</strong> how weak a signal it can use, stated as the <strong>RF input\nneeded for a given signal-to-noise ratio</strong>.</li>\n<li><strong>Selectivity:</strong> how well it separates nearby signals.</li>\n<li><strong>Dynamic range:</strong> how well it handles weak and very strong signals at the\nsame time.</li>\n</ul>\n<p><strong>Other features.</strong></p>\n<ul>\n<li><strong>AGC (automatic gain control)</strong> adjusts gain automatically so the volume\ndoesn&#39;t jump when signal strength changes a lot.</li>\n<li>A <strong>waterfall display</strong> shows <strong>frequency</strong> across and <strong>amplitude</strong> as\ncolour or brightness, scrolling over time.</li>\n<li><strong>SSB must be tuned accurately</strong>, within about 100 Hz, or voices sound\nwrong.</li>\n</ul>\n<p><strong>Local oscillator arithmetic.</strong> If the LO runs <strong>above</strong> the signal: <strong>LO =\nsignal + IF</strong>. For a 3.54 MHz signal and 455 kHz IF: 3.540 + 0.455 = <strong>3.995\nMHz</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-010.md"
+    },
+    "B-003-011": {
+      "title": "CW and AM signals, stability and efficiency",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>CW.</strong> Morse is sent as an <strong>interrupted carrier</strong>: the carrier is switched on\nand off.</p>\n<ul>\n<li><strong>Chirp</strong> is a <strong>small frequency shift each time a dit or dah is sent</strong>. It&#39;s\nusually caused by the supply voltage sagging under load, so keep <strong>supply\nvoltages steady</strong>.</li>\n<li>A <strong>VFO</strong> lets you pick any frequency, so you&#39;re <strong>not limited to the\ncrystals you own</strong>.</li>\n<li>Oscillators must be <strong>electrically and mechanically stable</strong> so they don&#39;t\n<strong>drift</strong> over time.</li>\n</ul>\n<p><strong>AM.</strong> Amplitude modulation <strong>changes the RF wave&#39;s amplitude</strong> (its\nenvelope) to carry information. An AM signal contains the <strong>carrier plus two\nsidebands</strong>, so its bandwidth is <strong>twice the highest audio frequency</strong>: 3 kHz\nof voice gives <strong>6 kHz</strong>.</p>\n<p><strong>Where the rest of the power goes.</strong> An amplifier never turns all of its DC\ninput into RF. <strong>The difference becomes heat.</strong> For example, 200 W in and 125\nW out means 75 W is lost as heat.</p>\n<p><strong>Memory hook:</strong> <em>&quot;AM = carrier + 2 sidebands = 2 × audio.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-011.md"
+    },
+    "B-003-012": {
+      "title": "SSB signals and adjustments",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What SSB is.</strong> A <strong>balanced modulator</strong> <strong>suppresses the carrier and passes\nboth sidebands</strong>, and a filter then removes one of them. Removing the carrier\nlets <strong>more of the output power go into the sidebands</strong>, which carry the\ninformation. A typical amateur SSB signal is <strong>2–3 kHz wide</strong>.</p>\n<p><strong>Which frequency goes out?</strong> With a single tone, SSB transmits <strong>one RF\nfrequency</strong>, offset from the suppressed carrier by the tone frequency: <strong>USB\n= carrier + tone</strong>, <strong>LSB = carrier − tone</strong>. LSB at 7100 kHz with a 1000 Hz\ntone gives 7100 − 1 = <strong>7099 kHz</strong>.</p>\n<p><strong>Power.</strong> <strong>Peak envelope power (PEP)</strong> is the average power over one RF cycle\nat the <strong>peak</strong> of the modulation envelope. The amplifier must be <strong>linear</strong>,\nor the voice comes out distorted and unintelligible.</p>\n<p><strong>Don&#39;t overdrive it.</strong> Too much <strong>microphone gain</strong>, too much <strong>speech\nprocessing</strong>, or <strong>overmodulation</strong> gives <strong>distortion and splatter</strong>: the\nsignal gets wider and interferes with stations near your frequency.</p>\n<ul>\n<li>Set the mic gain so the <strong>ALC meter never goes past its range</strong> on voice\npeaks.</li>\n<li><strong>ALC (automatic level control)</strong> limits audio peaks so the transmitter\nisn&#39;t overdriven.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Watch the ALC: within range = clean; past it = splatter.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-012.md"
+    },
+    "B-003-013": {
+      "title": "FM signals",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>How FM carries sound.</strong> Frequency modulation changes the <strong>carrier&#39;s\nfrequency</strong> with the audio. How far it swings is the <strong>deviation</strong>: <strong>louder\naudio, bigger deviation</strong>. FM is closely related to <strong>phase modulation</strong>.</p>\n<p><strong>Bandwidth.</strong> With 5 kHz deviation, an FM voice signal is about <strong>10 to 20\nkHz</strong> wide. RBR-4 Schedule I allows only <strong>6 kHz or less on the bands below 28\nMHz</strong> (20 kHz on 28–29.7 MHz), so FM voice isn&#39;t used below 10 m.</p>\n<p><strong>Why FM suits local VHF/UHF.</strong> It gives a <strong>good signal-to-noise ratio even\nwith weak signals</strong>, and an FM receiver locks onto the <strong>strongest</strong> signal on\nthe channel (<strong>capture effect</strong>).</p>\n<p><strong>Common problems.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Symptom</th>\n<th>Likely cause</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Loud hiss</strong> with no signal</td>\n<td>the very high <strong>gain ahead of the discriminator</strong> amplifies noise (squelch mutes it)</td>\n</tr>\n<tr>\n<td>Your <strong>audio is low</strong> on a repeater</td>\n<td>your deviation is set too low (2.5 kHz on a 5 kHz system)</td>\n</tr>\n<tr>\n<td><strong>Loud and distorted</strong>, but on frequency</td>\n<td><strong>speaking too loudly</strong> into the mic (over-deviation)</td>\n</tr>\n<tr>\n<td>Microphone dead</td>\n<td>you transmit an <strong>unmodulated carrier</strong></td>\n</tr>\n</tbody></table>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 4 and Schedule I (maximum bandwidths by band; 6 kHz or less below 28 MHz, 20 kHz on 28–29.7 MHz)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-013.md"
+    },
+    "B-003-014": {
+      "title": "Station accessories and noise reduction",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Morse.</strong> An <strong>electronic keyer</strong> <strong>times the dits and dahs</strong> automatically,\nso your characters are well formed.</p>\n<p><strong>Microphones.</strong></p>\n<ul>\n<li>Before using a new mic, <strong>set the mic gain</strong>.</li>\n<li>A <strong>dynamic</strong> microphone works like a loudspeaker in reverse: a coil and\nmagnet.</li>\n<li><strong>VOX</strong> (voice-operated transmit) <strong>keys the transmitter automatically when\nyou speak</strong>.</li>\n<li>A properly adjusted <strong>speech processor</strong> makes your SSB signal <strong>easier to\nunderstand</strong> by raising its <strong>average power</strong>. It doesn&#39;t raise peak power.</li>\n</ul>\n<p><strong>Transmit/receive switching</strong> lets <strong>one antenna</strong> be used for both\ntransmitting and receiving.</p>\n<p><strong>Fighting noise in the receiver.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Tool</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Noise blanker</strong></td>\n<td>spots <strong>short, high-amplitude pulses</strong> (ignition noise, electric fences) and blanks them out</td>\n</tr>\n<tr>\n<td><strong>DSP noise reduction</strong></td>\n<td><strong>analyzes the noise and the signal</strong> and removes part of the noise</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;Blanker for bangs; DSP for hiss.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-014.md"
+    },
+    "B-003-015": {
+      "title": "Digital modes",
+      "module": "B-003",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Digital vs analog.</strong> <strong>Digital data</strong> uses <strong>discrete, pre-agreed values</strong>,\nsuch as ones and zeros. Analog data varies continuously. <strong>Any analog\ninformation</strong>, voice or pictures, <strong>can be converted to digital data</strong>, which\nis why digital systems can carry voice and images as well as text.</p>\n<p><strong>Packet radio.</strong></p>\n<ul>\n<li>A <strong>network</strong> links packet stations so data can travel <strong>long distances</strong>.</li>\n<li>A <strong>digipeater</strong> <strong>receives data and retransmits packets marked for\nretransmission</strong>.</li>\n<li>Packet offers <strong>reliable messaging</strong>: delivery is guaranteed, or you&#39;re told\nit failed. That&#39;s very useful in emergencies.</li>\n<li><strong>ARQ (automatic repeat request)</strong> asks for a resend of bad blocks, which\ngives <strong>error correction</strong>.</li>\n</ul>\n<p><strong>Narrow, weak-signal modes.</strong> <strong>FT8</strong> is <strong>very narrow</strong>, so dozens of FT8\nsignals fit in one SSB channel, and it works at <strong>lower signal-to-noise\nratios</strong> than RTTY, CW or PSK31.</p>\n<p><strong>Spacing.</strong> For <strong>RTTY</strong>, leave <strong>250–500 Hz</strong> (centre to centre) from a\ncontact in progress.</p>\n<p><strong>Audio level.</strong> Too much audio from the sound card causes <strong>splatter</strong>\n(out-of-channel emissions). Check by asking a nearby station whether your\nsignal is <strong>free of splatter</strong>. &quot;It decodes&quot; doesn&#39;t prove it&#39;s clean.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-003/B-003-015.md"
     }
   },
   "explanations": {
@@ -2267,6 +2362,286 @@
     },
     "B-003-008-006": {
       "html": "<p>The <strong>voltage regulator</strong> usually needs a heat sink, because it gets rid of\nexcess power as heat.</p>",
+      "status": "draft"
+    },
+    "B-003-009-001": {
+      "html": "<p>The <strong>boom</strong> is the support that holds the elements. It&#39;s there for\nmechanical support and isn&#39;t a radiating element.</p>",
+      "status": "draft"
+    },
+    "B-003-009-002": {
+      "html": "<p>The <strong>reflector</strong> is the longest element. It sits at the back of the antenna.</p>",
+      "status": "draft"
+    },
+    "B-003-009-003": {
+      "html": "<p>The <strong>director</strong> is the shortest element. It sits at the front, in the\ndirection the antenna points.</p>",
+      "status": "draft"
+    },
+    "B-003-009-004": {
+      "html": "<p>Only the <strong>driven element</strong> is connected to the transmission line. The other\nelements are fed by the driven element&#39;s radiation.</p>",
+      "status": "draft"
+    },
+    "B-003-010-001": {
+      "html": "<p>From narrowest to widest: <strong>CW, then SSB voice, then FM voice</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-010-002": {
+      "html": "<p>Sensitivity is given as the <strong>RF input signal needed to reach a stated\nsignal-to-noise ratio</strong>. The weaker that signal can be, the more sensitive\nthe receiver.</p>",
+      "status": "draft"
+    },
+    "B-003-010-003": {
+      "html": "<p>A waterfall shows <strong>amplitude and frequency</strong>: frequency across the display,\nsignal strength as colour or brightness.</p>",
+      "status": "draft"
+    },
+    "B-003-010-004": {
+      "html": "<p>AGC <strong>limits changes in volume caused by big changes in signal strength</strong>, so\nstrong and weak stations sound about the same.</p>",
+      "status": "draft"
+    },
+    "B-003-010-005": {
+      "html": "<p><strong>SSB</strong> needs accurate tuning, within about 100 Hz. Otherwise voices sound\nhigh- or low-pitched and hard to understand.</p>",
+      "status": "draft"
+    },
+    "B-003-010-006": {
+      "html": "<p>With the LO above the signal, add the IF: 3.540 MHz + 0.455 MHz = <strong>3.995\nMHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-010-007": {
+      "html": "<p>If the bandwidth is too narrow, part of the signal is cut off, so you get\n<strong>loss of information</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-010-008": {
+      "html": "<p>The third main measure, after sensitivity and selectivity, is <strong>dynamic\nrange</strong>: handling weak and strong signals together.</p>",
+      "status": "draft"
+    },
+    "B-003-010-009": {
+      "html": "<p>For SSB, choose the <strong>2.4 kHz</strong> filter. It&#39;s wide enough for voice without\nletting in extra noise.</p>",
+      "status": "draft"
+    },
+    "B-003-010-010": {
+      "html": "<p>For CW in heavy interference, choose the narrowest filter, <strong>250 Hz</strong>, to\nreject as much nearby interference as possible.</p>",
+      "status": "draft"
+    },
+    "B-003-010-011": {
+      "html": "<p>A CW tone sits at one pitch, so a narrow <strong>750–850 Hz</strong> audio band-pass works\nbest.</p>",
+      "status": "draft"
+    },
+    "B-003-011-001": {
+      "html": "<p>Chirp is a <strong>small change in the output frequency each time a dit or dah is\nsent</strong>, heard as a &quot;chirping&quot; note.</p>",
+      "status": "draft"
+    },
+    "B-003-011-002": {
+      "html": "<p>Chirp usually comes from voltage changes under load, so <strong>keep the power supply\nvoltages very steady</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-011-003": {
+      "html": "<p>A VFO means your <strong>frequency isn&#39;t limited to the crystals you have</strong>. You can\ntune anywhere.</p>",
+      "status": "draft"
+    },
+    "B-003-011-004": {
+      "html": "<p><strong>Amplitude modulation</strong> carries information by changing the RF wave&#39;s\namplitude.</p>",
+      "status": "draft"
+    },
+    "B-003-011-005": {
+      "html": "<p>In <strong>amplitude modulation</strong>, the envelope (instantaneous amplitude) follows the\naudio.</p>",
+      "status": "draft"
+    },
+    "B-003-011-006": {
+      "html": "<p>Morse is sent as an <strong>interrupted carrier</strong>: the carrier is keyed on for dits\nand dahs and off between them.</p>",
+      "status": "draft"
+    },
+    "B-003-011-007": {
+      "html": "<p>AM bandwidth is twice the highest audio frequency: 2 × 3 kHz = <strong>6 kHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-011-008": {
+      "html": "<p>An AM signal contains the <strong>carrier and two sidebands</strong>, one above and one\nbelow the carrier.</p>",
+      "status": "draft"
+    },
+    "B-003-011-009": {
+      "html": "<p>A stable oscillator <strong>doesn&#39;t drift in frequency</strong> over time, so your signal\nstays where you set it.</p>",
+      "status": "draft"
+    },
+    "B-003-011-010": {
+      "html": "<p>200 W in and 125 W out leaves 75 W, which is <strong>dissipated as heat</strong> in the\namplifier.</p>",
+      "status": "draft"
+    },
+    "B-003-011-011": {
+      "html": "<p>The difference between DC input and RF output <strong>turns into heat</strong> in the\namplifier. It isn&#39;t radiated.</p>",
+      "status": "draft"
+    },
+    "B-003-012-001": {
+      "html": "<p>Too much mic gain overdrives the transmitter. The signal gets wider and <strong>may\ninterfere with stations near your frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-012-002": {
+      "html": "<p>Too much speech processing causes <strong>distortion and splatter</strong> that interferes\nwith nearby stations.</p>",
+      "status": "draft"
+    },
+    "B-003-012-003": {
+      "html": "<p>That&#39;s <strong>peak envelope power (PEP)</strong>: the average power over one RF cycle at\nthe peak of the envelope.</p>",
+      "status": "draft"
+    },
+    "B-003-012-004": {
+      "html": "<p>A typical amateur SSB signal is <strong>2 to 3 kHz wide</strong>, about the width of voice\naudio.</p>",
+      "status": "draft"
+    },
+    "B-003-012-005": {
+      "html": "<p>A non-linear amplifier distorts the SSB signal, and the <strong>voice becomes\nunintelligible</strong>. Linear amplification keeps it clean.</p>",
+      "status": "draft"
+    },
+    "B-003-012-006": {
+      "html": "<p>Without the carrier, <strong>more of the output power goes into the sidebands</strong>,\nwhich carry the information.</p>",
+      "status": "draft"
+    },
+    "B-003-012-007": {
+      "html": "<p>An overmodulated SSB signal <strong>becomes distorted and wider</strong>, so it interferes\nwith nearby stations.</p>",
+      "status": "draft"
+    },
+    "B-003-012-008": {
+      "html": "<p>Set the mic gain so the <strong>ALC meter never goes past its range</strong> on voice\npeaks. Pinning the meter means overdrive.</p>",
+      "status": "draft"
+    },
+    "B-003-012-009": {
+      "html": "<p>A balanced modulator <strong>suppresses the carrier and passes both sidebands</strong>. The\nfilter after it removes one sideband.</p>",
+      "status": "draft"
+    },
+    "B-003-012-010": {
+      "html": "<p>On LSB, the signal is below the carrier by the tone frequency: 7100 kHz − 1\nkHz = <strong>7099 kHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-012-011": {
+      "html": "<p>ALC <strong>limits the audio peaks so the transmitter isn&#39;t overdriven</strong>, which keeps\nthe signal clean.</p>",
+      "status": "draft"
+    },
+    "B-003-013-001": {
+      "html": "<p>With no signal, the <strong>very high gain of the stages ahead of the\ndiscriminator</strong> amplifies noise into a loud hiss. Squelch mutes it.</p>",
+      "status": "draft"
+    },
+    "B-003-013-002": {
+      "html": "<p>Half the deviation the repeater expects means <strong>your audio will sound low</strong>,\nbut it will still work.</p>",
+      "status": "draft"
+    },
+    "B-003-013-003": {
+      "html": "<p>The frequency swing caused by modulation is called <strong>deviation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-013-004": {
+      "html": "<p>With no audio, nothing changes the frequency, so the transmitter sends an\n<strong>unmodulated carrier</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-013-005": {
+      "html": "<p>FM gives a <strong>good signal-to-noise ratio even at low signal levels</strong>, which is\nideal for local VHF/UHF contacts.</p>",
+      "status": "draft"
+    },
+    "B-003-013-006": {
+      "html": "<p>With 5 kHz deviation, an FM voice signal takes about <strong>10 to 20 kHz</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-013-007": {
+      "html": "<p>Louder audio produces a <strong>bigger deviation of the carrier frequency</strong>. The\namplitude stays the same.</p>",
+      "status": "draft"
+    },
+    "B-003-013-008": {
+      "html": "<p><strong>Phase modulation</strong> is the closest relative of FM. Both vary the carrier&#39;s\ntiming, not its amplitude.</p>",
+      "status": "draft"
+    },
+    "B-003-013-009": {
+      "html": "<p>FM voice is 10 to 20 kHz wide, but RBR-4 allows at most 6 kHz below 28 MHz, so\n<strong>the bandwidth would exceed the regulations</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-013-010": {
+      "html": "<p>Loud and distorted but on frequency points to over-deviation from <strong>speaking\ntoo loudly into the microphone</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-013-011": {
+      "html": "<p>An FM receiver locking onto the strongest signal is the <strong>capture effect</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-014-001": {
+      "html": "<p>Many operators use an <strong>electronic keyer</strong>, which times dits and dahs\nautomatically.</p>",
+      "status": "draft"
+    },
+    "B-003-014-002": {
+      "html": "<p>An electronic keyer <strong>controls the lengths of the dits and dahs</strong>, so they come\nout consistent.</p>",
+      "status": "draft"
+    },
+    "B-003-014-003": {
+      "html": "<p>Set the <strong>microphone gain</strong> first, so your signal is neither too weak nor\noverdriven.</p>",
+      "status": "draft"
+    },
+    "B-003-014-004": {
+      "html": "<p><strong>DSP noise reduction</strong> analyzes the noise and the signal and removes some of\nthe noise.</p>",
+      "status": "draft"
+    },
+    "B-003-014-005": {
+      "html": "<p><strong>VOX</strong> (voice-operated transmit) switches to transmit automatically when you\nspeak.</p>",
+      "status": "draft"
+    },
+    "B-003-014-006": {
+      "html": "<p>A well-adjusted speech processor <strong>makes your signal easier to understand</strong>,\nespecially when signals are weak.</p>",
+      "status": "draft"
+    },
+    "B-003-014-007": {
+      "html": "<p>A speech processor <strong>raises the average power</strong>. Peak power is already at its\nlimit at 100% modulation.</p>",
+      "status": "draft"
+    },
+    "B-003-014-008": {
+      "html": "<p>A <strong>noise blanker</strong> recognizes short, high-amplitude pulses and removes them.</p>",
+      "status": "draft"
+    },
+    "B-003-014-009": {
+      "html": "<p>A noise blanker works best on <strong>short impulse noise</strong>, such as ignition or\nelectric fence pulses.</p>",
+      "status": "draft"
+    },
+    "B-003-014-010": {
+      "html": "<p>T/R switching <strong>lets one antenna be used for both transmitting and\nreceiving</strong>, protecting the receiver while you transmit.</p>",
+      "status": "draft"
+    },
+    "B-003-014-011": {
+      "html": "<p>A <strong>dynamic</strong> microphone has a coil and magnet, built much like a small\nloudspeaker.</p>",
+      "status": "draft"
+    },
+    "B-003-015-001": {
+      "html": "<p><strong>Any analog information can be converted to digital data</strong>, so voice and\nimages can travel as data too.</p>",
+      "status": "draft"
+    },
+    "B-003-015-002": {
+      "html": "<p>Digital data is <strong>encoded as discrete, pre-agreed values</strong>. Analog data varies\ncontinuously.</p>",
+      "status": "draft"
+    },
+    "B-003-015-003": {
+      "html": "<p>A digipeater <strong>receives digital data and retransmits packets marked for\nretransmission</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-015-004": {
+      "html": "<p>In packet radio, a network <strong>links stations so data can be passed over long\ndistances</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-015-005": {
+      "html": "<p>An FT8 signal is <strong>very narrow</strong>, so dozens fit in the space of one SSB signal.</p>",
+      "status": "draft"
+    },
+    "B-003-015-006": {
+      "html": "<p>Of these modes, <strong>FT8</strong> works at the lowest signal-to-noise ratio. It was built\nfor very weak signals.</p>",
+      "status": "draft"
+    },
+    "B-003-015-007": {
+      "html": "<p>For RTTY, leave <strong>250 to 500 Hz</strong> centre to centre from a contact in progress.</p>",
+      "status": "draft"
+    },
+    "B-003-015-008": {
+      "html": "<p>Ask a nearby station to <strong>check that your signal is free of splatter</strong>. A\nsignal can decode fine and still be overdriven.</p>",
+      "status": "draft"
+    },
+    "B-003-015-009": {
+      "html": "<p>Packet offers <strong>reliable messaging</strong>: delivery is guaranteed or you&#39;re told it\nfailed. That&#39;s valuable in emergencies.</p>",
+      "status": "draft"
+    },
+    "B-003-015-010": {
+      "html": "<p>ARQ asks for repeats of corrupted data, which provides <strong>error correction</strong>.</p>",
+      "status": "draft"
+    },
+    "B-003-015-011": {
+      "html": "<p>Too much audio overdrives the transmitter and causes <strong>splatter or\nout-of-channel emissions</strong>.</p>",
       "status": "draft"
     }
   }
