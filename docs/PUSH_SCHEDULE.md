@@ -26,7 +26,7 @@ here in the same push.
 | 14 | 2027-01-11 | 5 Content | B-005-001 … B-005-007 (7 topics, 77 q) | 〃 | ✅ 2026-12-02 |
 | 15 | 2027-01-11 | 5 Content | B-005-008 … B-005-013 (6 topics, 65 q) | 〃 | ✅ 2026-12-02 |
 | 16 | 2027-01-18 | 5 Content | B-006-001 … B-006-007 (7 topics, 76 q) | 〃 | ✅ 2026-12-02 |
-| 17 | 2027-01-18 | 5 Content | B-006-008 … B-006-013 (6 topics, 64 q) | 〃 | ⏳ |
+| 17 | 2027-01-18 | 5 Content | B-006-008 … B-006-013 (6 topics, 64 q) | 〃 | ✅ 2026-12-02 |
 | 18 | 2027-01-25 | 5 Content | B-007 all (8 topics, 87 q) | 〃 | ⏳ |
 | 19 | 2027-01-25 | 5 Content | B-008 all (5 topics, 55 q) | all 100 topics and 984 explanations present | ⏳ |
 | 20 | 2027-02-01 | 6 Fact-check | Independent review of B-001 … B-004 | findings fixed; reviewed items marked `reviewed` | ⏳ |

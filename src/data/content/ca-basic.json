@@ -1337,6 +1337,84 @@
         }
       ],
       "file": "content/basic/B-006/B-006-007.md"
+    },
+    "B-006-008": {
+      "title": "Wavelength and antenna resonance",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Radio waves travel at the speed of light:</strong> about <strong>300 000 km per second</strong>\nin free space.</p>\n<p><strong>Wavelength in free space:</strong></p>\n<p><code>wavelength (m) = 300 ÷ frequency (MHz)</code></p>\n<ul>\n<li>25 MHz: 300 ÷ 25 = <strong>12 m</strong></li>\n<li>2 MHz: 300 ÷ 2 = <strong>150 m</strong></li>\n</ul>\n<p><strong>Length and frequency are inversely linked.</strong></p>\n<ul>\n<li><strong>Longer antenna = lower resonant frequency.</strong> To go from 3900 kHz down to\n3600 kHz, <strong>make it longer</strong>.</li>\n<li><strong>Shorter antenna = higher resonant frequency.</strong></li>\n<li>Adding <strong>series inductance</strong> (a loading coil) makes an antenna act longer,\nso it <strong>lowers the resonant frequency</strong>.</li>\n</ul>\n<p><strong>End insulators</strong> mark where the wire antenna ends electrically. They <strong>limit\nits electrical length</strong>, so the support ropes and wires don&#39;t become part of\nthe antenna.</p>\n<p><strong>Traps</strong> are a <strong>coil and capacitor in parallel</strong>. At their resonant frequency\nthey act like an insulator and cut off the rest of the element. That lets one\nantenna work on several bands.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-008.md"
+    },
+    "B-006-009": {
+      "title": "Antenna gain, directivity and bandwidth",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Antenna gain</strong> compares an antenna&#39;s <strong>radiated signal strength with a\nreference antenna&#39;s</strong>. Gain doesn&#39;t create power. It concentrates it in some\ndirections.</p>\n<ul>\n<li><strong>dBi:</strong> compared with an <strong>isotropic</strong> radiator.</li>\n<li><strong>dBd:</strong> compared with a <strong>half-wave dipole</strong>.</li>\n<li>A dipole has about <strong>2.1 dBi</strong> of gain, so <strong>dBd = dBi − 2.1</strong>. 4.1 dBi =\n<strong>2.0 dBd</strong>.</li>\n</ul>\n<p><strong>The dipole&#39;s pattern.</strong> In free space, a half-wave dipole radiates most\n<strong>broadside</strong>: at right angles to the wire.</p>\n<p><strong>Parasitic elements</strong> aren&#39;t connected to the feed line. They&#39;re energized\n<strong>by induction or radiation from the driven element</strong>. Adding them <strong>increases\ndirectivity</strong>: this is how a dipole becomes a Yagi.</p>\n<ul>\n<li>A slightly <strong>shorter</strong> element (<strong>director</strong>): radiation increases <strong>from\nthe dipole toward it</strong>.</li>\n<li>A slightly <strong>longer</strong> element (<strong>reflector</strong>): radiation increases <strong>from it\ntoward the dipole</strong>.</li>\n</ul>\n<p><strong>Bandwidth</strong> is the <strong>range of frequencies over which the antenna works\nwell</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-009.md"
+    },
+    "B-006-010": {
+      "title": "Vertical antennas",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Quarter-wave length (below 30 MHz):</strong></p>\n<p><code>length (m) ≈ 71.3 ÷ frequency (MHz)</code></p>\n<p>That&#39;s a free-space quarter wave (75 ÷ f) shortened about 5% for a real wire.\nFor 21.125 MHz: 71.3 ÷ 21.125 ≈ <strong>3.37 m</strong>.</p>\n<p>(For the 223 MHz question, the exam uses the free-space value: 300 ÷ 223 =\n1.345 m, and half of that is <strong>about 67 cm</strong>.)</p>\n<p><strong>Patterns and gain.</strong></p>\n<ul>\n<li>A quarter-wave whip on a car roof radiates <strong>equally in all horizontal\ndirections</strong>.</li>\n<li>A <strong>5/8-wave</strong> vertical has <strong>more gain</strong> than a 1/4-wave, which helps VHF\nand UHF mobiles.</li>\n</ul>\n<p><strong>Feeding a ground plane.</strong></p>\n<ul>\n<li>A quarter-wave ground plane&#39;s feed point matches <strong>50 Ω coax</strong> well.</li>\n<li>Sloping the radials <strong>downward</strong> brings the feed impedance <strong>closer to 50\nΩ</strong>.</li>\n<li>A <strong>ground-mounted</strong> HF vertical needs <strong>wire radials</strong> at its base to cut\nground losses.</li>\n</ul>\n<p><strong>Short HF mobile whips.</strong> A 2 m whip is far too short for 80 m. It looks like\na capacitor (capacitive reactance), so a <strong>series loading coil</strong> (inductor)\n<strong>tunes out the capacitive reactance</strong> and brings it to resonance.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic, including the 71.3 ÷ f quarter-wave formula)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-010.md"
+    },
+    "B-006-011": {
+      "title": "Yagi design",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Element lengths</strong> (the exam&#39;s numbers match these):</p>\n<ul>\n<li><strong>Driven element</strong> ≈ a half wave: <strong>143 ÷ f</strong> (MHz) metres. 14.0 MHz:\n143 ÷ 14.0 ≈ <strong>10.21 m</strong>.</li>\n<li><strong>Director</strong> ≈ <strong>5% shorter</strong> than the driven element. 21.1 MHz: 143 ÷ 21.1 ×\n0.95 ≈ <strong>6.44 m</strong>.</li>\n<li><strong>Reflector</strong> ≈ <strong>5% longer</strong>. 28.1 MHz: 143 ÷ 28.1 × 1.05 ≈ <strong>5.34 m</strong>.</li>\n</ul>\n<p><strong>Getting more performance.</strong></p>\n<ul>\n<li>A <strong>longer boom with more directors</strong> gives <strong>more gain</strong>.</li>\n<li><strong>Wider element spacing</strong> gives <strong>higher gain</strong>.</li>\n<li>About <strong>0.2 wavelength</strong> spacing is the best compromise between gain and\nfront-to-back ratio for three elements.</li>\n<li><strong>Thicker elements</strong> give <strong>wider bandwidth</strong>.</li>\n<li><strong>Stacking</strong> two identical Yagis adds about <strong>3 dB</strong>: 10 dBi becomes about\n<strong>13 dBi</strong>.</li>\n</ul>\n<p><strong>Front-to-back ratio</strong> compares the power radiated <strong>forward</strong> with the power\nradiated <strong>backward</strong>.</p>\n<p><strong>Why Yagis suit 20–10 m:</strong> the elements are short enough that a <strong>rotatable\nhigh-gain antenna</strong> is practical. <strong>Traps</strong> let one Yagi cover 20, 15 and 10 m.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-011.md"
+    },
+    "B-006-012": {
+      "title": "Dipoles and multi-band wire antennas",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Half-wave dipole length:</strong></p>\n<p><code>length (m) ≈ 143 ÷ frequency (MHz)</code></p>\n<ul>\n<li>28.150 MHz: 143 ÷ 28.15 ≈ <strong>5.08 m</strong></li>\n<li>3.75 MHz: 143 ÷ 3.75 ≈ <strong>38.13 m</strong></li>\n</ul>\n<p><strong>The dipole&#39;s pattern</strong> in free space is a <strong>torus (donut)</strong> around the wire.\nMost radiation goes <strong>broadside</strong>, so a dipole with its ends pointing\nnorth–south radiates mostly <strong>east and west</strong>.</p>\n<p><strong>Feed impedance:</strong> about <strong>73 Ω</strong> in free space.</p>\n<p><strong>Multi-band options.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Antenna</th>\n<th>Advantage</th>\n<th>Disadvantage</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Trap dipole</strong></td>\n<td><strong>multi-band</strong> operation</td>\n<td>may <strong>radiate harmonics</strong> more readily</td>\n</tr>\n<tr>\n<td><strong>End-fed half-wave (EFHW)</strong></td>\n<td><strong>multi-band</strong> operation</td>\n<td>needs a matching transformer</td>\n</tr>\n<tr>\n<td><strong>Random wire</strong></td>\n<td>simple</td>\n<td>can cause <strong>RF feedback</strong> in the station</td>\n</tr>\n</tbody></table>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-012.md"
+    },
+    "B-006-013": {
+      "title": "Loop antennas, quads and delta loops",
+      "module": "B-006",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Full-wave loops.</strong></p>\n<ul>\n<li>A <strong>quad</strong> has two or more parallel <strong>square</strong> loops, each about <strong>one\nwavelength</strong> around.</li>\n<li>A <strong>delta loop</strong> uses <strong>triangular</strong> loops, each also about <strong>one\nwavelength</strong>.</li>\n</ul>\n<p><strong>Loop length.</strong> The exam&#39;s answers all work out to about:</p>\n<p><code>loop length (m) ≈ 306 ÷ frequency (MHz)</code></p>\n<ul>\n<li>21.4 MHz: <strong>14.30 m</strong>; 14.3 MHz: <strong>21.40 m</strong></li>\n<li>28.7 MHz delta loop: <strong>10.66 m</strong>; 7.15 MHz horizontal loop: <strong>42.80 m</strong></li>\n</ul>\n<p><strong>Polarization follows the feed point.</strong></p>\n<ul>\n<li>Feed in the <strong>middle of a horizontal side</strong> (such as the bottom of a delta)\nfor <strong>horizontal</strong> polarization.</li>\n<li>Move the feed to a <strong>vertical side</strong> and the polarization becomes\n<strong>vertical</strong>.</li>\n</ul>\n<p><strong>Quad vs Yagi:</strong> a quad is <strong>more easily damaged by weather</strong> (ice and wind).</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-006/B-006-013.md"
     }
   },
   "explanations": {
@@ -4450,6 +4528,262 @@
     },
     "B-006-007-011": {
       "html": "<p>A matching vertical antenna receives a vertical wave <strong>at higher strength</strong>.\nCross-polarization causes a big loss.</p>",
+      "status": "draft"
+    },
+    "B-006-008-001": {
+      "html": "<p>Going from 3900 kHz down to 3600 kHz needs a lower resonant frequency, so\n<strong>make it longer</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-008-002": {
+      "html": "<p>Going from 3600 kHz up to 3900 kHz needs a higher resonant frequency, so <strong>make\nit shorter</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-008-003": {
+      "html": "<p>Wavelength = 300 ÷ 25 MHz = <strong>12 metres</strong>. Higher frequency, shorter wavelength.</p>",
+      "status": "draft"
+    },
+    "B-006-008-004": {
+      "html": "<p>In free space, radio energy travels at about <strong>300 000 km per second</strong>, the\nspeed of light.</p>",
+      "status": "draft"
+    },
+    "B-006-008-005": {
+      "html": "<p>Series inductance makes the antenna act electrically longer, so it <strong>lowers the\nresonant frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-008-006": {
+      "html": "<p><strong>Shortening the radiating element</strong> raises its resonant frequency.</p>",
+      "status": "draft"
+    },
+    "B-006-008-007": {
+      "html": "<p>A radio wave travels <strong>at the speed of light</strong>. Both are electromagnetic waves.</p>",
+      "status": "draft"
+    },
+    "B-006-008-008": {
+      "html": "<p>End insulators <strong>limit the antenna&#39;s electrical length</strong> to the wire itself,\nso the supports don&#39;t become part of it.</p>",
+      "status": "draft"
+    },
+    "B-006-008-009": {
+      "html": "<p>To lower the resonant frequency, <strong>lengthen</strong> the antenna. Longer elements\nresonate lower.</p>",
+      "status": "draft"
+    },
+    "B-006-008-010": {
+      "html": "<p>A trap is <strong>a coil and a capacitor in parallel</strong>. At its resonant frequency it\nblocks the signal like an insulator.</p>",
+      "status": "draft"
+    },
+    "B-006-008-011": {
+      "html": "<p>Wavelength = 300 ÷ 2 MHz = <strong>150 metres</strong>. This is in the 160 m band area.</p>",
+      "status": "draft"
+    },
+    "B-006-009-001": {
+      "html": "<p>A parasitic element is energized <strong>by induction or radiation from the driven\nelement</strong>. It isn&#39;t wired to the feed line.</p>",
+      "status": "draft"
+    },
+    "B-006-009-002": {
+      "html": "<p><strong>Adding one or more parasitic elements</strong> concentrates the radiation, which\nincreases directivity.</p>",
+      "status": "draft"
+    },
+    "B-006-009-003": {
+      "html": "<p>A slightly shorter element acts as a director, so radiation increases <strong>from\nthe dipole toward the new element</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-009-004": {
+      "html": "<p>A slightly longer element acts as a reflector, so radiation increases <strong>from\nthe new element toward the dipole</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-009-005": {
+      "html": "<p>The range of frequencies an antenna works well over is its <strong>bandwidth</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-009-006": {
+      "html": "<p>A half-wave dipole has about <strong>2.1 dB</strong> of gain over an isotropic radiator.</p>",
+      "status": "draft"
+    },
+    "B-006-009-007": {
+      "html": "<p>Antenna gain is the <strong>ratio of an antenna&#39;s radiated signal strength to a\nreference antenna&#39;s</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-009-008": {
+      "html": "<p>Antenna bandwidth is the <strong>range of frequencies over which the antenna performs\nwell</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-009-009": {
+      "html": "<p>In free space, a half-wave dipole radiates most <strong>broadside</strong>, at right angles\nto the wire.</p>",
+      "status": "draft"
+    },
+    "B-006-009-010": {
+      "html": "<p>The &quot;i&quot; in dBi stands for <strong>isotropic</strong>, the theoretical reference antenna.</p>",
+      "status": "draft"
+    },
+    "B-006-009-011": {
+      "html": "<p>Subtract the dipole&#39;s 2.1 dBi: 4.1 − 2.1 = <strong>2.0 dB</strong> over a dipole.</p>",
+      "status": "draft"
+    },
+    "B-006-010-001": {
+      "html": "<p>The exam&#39;s quarter-wave formula is <strong>71.3 divided by the frequency in MHz</strong>,\nwhich gives metres.</p>",
+      "status": "draft"
+    },
+    "B-006-010-002": {
+      "html": "<p>71.3 ÷ 21.125 MHz ≈ <strong>3.37 metres</strong>. A real wire comes out slightly shorter than a free-space quarter wave.</p>",
+      "status": "draft"
+    },
+    "B-006-010-003": {
+      "html": "<p>Free-space wavelength is 300 ÷ 223 ≈ 1.345 m, so a half wave is about <strong>67\ncm</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-010-004": {
+      "html": "<p>A 5/8-wave vertical <strong>has more gain</strong> than a 1/4-wave, putting more signal\ntoward the horizon.</p>",
+      "status": "draft"
+    },
+    "B-006-010-005": {
+      "html": "<p>A quarter-wave whip on a car roof radiates <strong>equally well in all horizontal\ndirections</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-010-006": {
+      "html": "<p>Sloping the radials downward <strong>brings the feed point impedance closer to 50\nohms</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-010-007": {
+      "html": "<p><strong>Downward-sloping quarter-wave radials</strong> match an elevated quarter-wave\nvertical to 50 Ω coax.</p>",
+      "status": "draft"
+    },
+    "B-006-010-008": {
+      "html": "<p>A quarter-wave ground plane is a good match for <strong>50-ohm coaxial cable</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-010-009": {
+      "html": "<p><strong>Add an inductor in series</strong> (a loading coil) to bring the short whip to\nresonance on 80 m.</p>",
+      "status": "draft"
+    },
+    "B-006-010-010": {
+      "html": "<p>A short whip shows capacitive reactance, and the loading coil <strong>tunes out that\ncapacitive reactance</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-010-011": {
+      "html": "<p><strong>Wire radials at the base</strong> give the return current a good path and cut\nground losses.</p>",
+      "status": "draft"
+    },
+    "B-006-011-001": {
+      "html": "<p><strong>Element traps</strong> make each element resonate on several bands, so one Yagi\ncovers 20, 15 and 10 m.</p>",
+      "status": "draft"
+    },
+    "B-006-011-002": {
+      "html": "<p>The driven element is about a half wave: 143 ÷ 14.0 ≈ <strong>10.21 metres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-011-003": {
+      "html": "<p>A director is about 5% shorter than a half wave: 143 ÷ 21.1 × 0.95 ≈ <strong>6.44\nmetres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-011-004": {
+      "html": "<p>A reflector is about 5% longer than a half wave: 143 ÷ 28.1 × 1.05 ≈ <strong>5.34\nmetres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-011-005": {
+      "html": "<p>A longer boom with more directors <strong>increases gain</strong>. Each added director concentrates the signal a little more.</p>",
+      "status": "draft"
+    },
+    "B-006-011-006": {
+      "html": "<p>Wider element spacing&#39;s main advantage is <strong>higher gain</strong>. Spacing is limited by how long a boom you can support.</p>",
+      "status": "draft"
+    },
+    "B-006-011-007": {
+      "html": "<p>From 20 to 10 m the elements are short enough that <strong>rotatable high-gain\nantennas become practical</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-011-008": {
+      "html": "<p>Front-to-back ratio is <strong>power radiated forward compared with power radiated\nbackward</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-011-009": {
+      "html": "<p><strong>Thicker elements</strong> widen a Yagi&#39;s bandwidth. Thicker elements are less sharply tuned.</p>",
+      "status": "draft"
+    },
+    "B-006-011-010": {
+      "html": "<p>About <strong>0.20 wavelength</strong> spacing gives the best compromise between gain and\nfront-to-back ratio.</p>",
+      "status": "draft"
+    },
+    "B-006-011-011": {
+      "html": "<p>Stacking two identical antennas adds about 3 dB: 10 dBi + 3 = <strong>13 dBi</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-012-001": {
+      "html": "<p>143 ÷ 28.150 MHz ≈ <strong>5.08 metres</strong> for a half-wave dipole. That&#39;s twice the 71.3 ÷ f quarter-wave length.</p>",
+      "status": "draft"
+    },
+    "B-006-012-002": {
+      "html": "<p>A random wire often brings RF right into the shack, so you <strong>may get RF\nfeedback</strong> in your station.</p>",
+      "status": "draft"
+    },
+    "B-006-012-003": {
+      "html": "<p>In free space, a half-wave dipole&#39;s pattern is <strong>a torus (donut)</strong> around the\nwire.</p>",
+      "status": "draft"
+    },
+    "B-006-012-004": {
+      "html": "<p>A half-wave dipole&#39;s feed point impedance in free space is about <strong>73 ohms</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-012-005": {
+      "html": "<p>A dipole radiates broadside, so with its ends north and south it radiates\nmostly <strong>east and west</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-012-006": {
+      "html": "<p>A major advantage of an EFHW is that it&#39;s <strong>capable of multi-band\noperation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-012-007": {
+      "html": "<p>A trap antenna <strong>may radiate harmonics more readily</strong>, since it also resonates\non other bands.</p>",
+      "status": "draft"
+    },
+    "B-006-012-008": {
+      "html": "<p>A trap antenna&#39;s advantage is that it <strong>can be used on several bands</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-012-009": {
+      "html": "<p>143 ÷ 3.75 MHz ≈ <strong>38.13 metres</strong>. It&#39;s a long wire, so check that you have room.</p>",
+      "status": "draft"
+    },
+    "B-006-013-001": {
+      "html": "<p>A quad has <strong>two or more parallel four-sided wire loops, each about one\nwavelength</strong> around.</p>",
+      "status": "draft"
+    },
+    "B-006-013-002": {
+      "html": "<p>It&#39;s an antenna of <strong>several elements, each a triangular loop about one\nwavelength</strong> around.</p>",
+      "status": "draft"
+    },
+    "B-006-013-003": {
+      "html": "<p>Loop length ≈ 306 ÷ 21.4 ≈ <strong>14.30 metres</strong>, about one wavelength.</p>",
+      "status": "draft"
+    },
+    "B-006-013-004": {
+      "html": "<p>Loop length ≈ 306 ÷ 14.3 ≈ <strong>21.40 metres</strong>. Every full-wave loop in these questions uses the same 306 ÷ f rule.</p>",
+      "status": "draft"
+    },
+    "B-006-013-005": {
+      "html": "<p>A delta loop is about one wavelength around: 306 ÷ 28.7 ≈ <strong>10.66 metres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-013-006": {
+      "html": "<p>A quad&#39;s wire loops and spreaders are <strong>more easily damaged by weather</strong> than\na Yagi&#39;s rigid elements.</p>",
+      "status": "draft"
+    },
+    "B-006-013-007": {
+      "html": "<p>For horizontal polarization, feed it <strong>in the centre of the bottom element</strong>,\nwhich is parallel to the ground.</p>",
+      "status": "draft"
+    },
+    "B-006-013-008": {
+      "html": "<p>Feeding a vertical side <strong>changes the polarization from horizontal to\nvertical</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-013-009": {
+      "html": "<p>A full-wave loop for 7.15 MHz: 306 ÷ 7.15 ≈ <strong>42.80 metres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-006-013-010": {
+      "html": "<p>A quad&#39;s driven element is about <strong>one wavelength</strong> around. Each side of the square is about a quarter wave.</p>",
+      "status": "draft"
+    },
+    "B-006-013-011": {
+      "html": "<p>A delta loop is about <strong>one wavelength</strong> around in total. Each side of the triangle is about a third of a wave.</p>",
       "status": "draft"
     }
   }
