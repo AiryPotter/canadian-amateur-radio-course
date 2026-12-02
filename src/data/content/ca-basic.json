@@ -1415,6 +1415,110 @@
         }
       ],
       "file": "content/basic/B-006/B-006-013.md"
+    },
+    "B-007-001": {
+      "title": "Ground wave, sky wave and line of sight",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Three ways a signal gets from A to B:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Path</th>\n<th>How it works</th>\n<th>Typical use</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Ground wave</strong></td>\n<td>follows the Earth&#39;s surface, which <strong>directly affects</strong> it</td>\n<td>daytime contacts <strong>out to about 200 km</strong> on the low HF bands. <strong>160 m</strong> has the longest ground-wave range.</td>\n</tr>\n<tr>\n<td><strong>Sky wave</strong> (ionospheric wave)</td>\n<td>goes up to the <strong>ionosphere and is returned to Earth</strong></td>\n<td>long distance: beyond 4000 km on HF</td>\n</tr>\n<tr>\n<td><strong>Line of sight</strong></td>\n<td>direct path</td>\n<td>nearby VHF stations</td>\n</tr>\n</tbody></table>\n<p><strong>The radio horizon</strong> on VHF and up reaches a bit <strong>beyond the visible\nhorizon</strong>, because the <strong>troposphere</strong> normally bends the waves slightly.</p>\n<p><strong>NVIS (near vertical incidence sky wave):</strong> send HF almost straight up and let\nit come back down nearby. It gives <strong>medium-range coverage, even in difficult\nterrain</strong> like mountains and valleys.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-001.md"
+    },
+    "B-007-002": {
+      "title": "The ionosphere and its regions",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What makes the ionosphere.</strong> <strong>Solar radiation</strong>, mostly <strong>ultraviolet</strong>,\nionizes the upper atmosphere.</p>\n<ul>\n<li>Ionization is <strong>highest around midday</strong>.</li>\n<li>It&#39;s <strong>lowest shortly before dawn</strong>, after a night without sunlight.</li>\n</ul>\n<p><strong>The regions, from lowest to highest:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Region</th>\n<th>Behaviour</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>D</strong></td>\n<td><strong>closest</strong> to Earth. In daytime it <strong>absorbs</strong> low HF signals, so 160 m and 80 m only work over short distances by day. It&#39;s the <strong>least useful</strong> for long distance.</td>\n</tr>\n<tr>\n<td><strong>E</strong></td>\n<td><strong>below the F region</strong></td>\n</tr>\n<tr>\n<td><strong>F</strong></td>\n<td><strong>splits into F1 and F2</strong> in daytime</td>\n</tr>\n<tr>\n<td><strong>F2</strong></td>\n<td>the <strong>highest</strong> region, so it gives the <strong>longest</strong> hops</td>\n</tr>\n</tbody></table>\n<p><strong>Memory hook:</strong> <em>&quot;D = daytime damper. F2 = farthest.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-002.md"
+    },
+    "B-007-003": {
+      "title": "Skip, hops and the skip zone",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Skip</strong> happens because the ionosphere <strong>refracts (bends) signals back to\nEarth</strong>.</p>\n<ul>\n<li><strong>Skip distance</strong> is the <strong>shortest distance</strong> at which the sky wave returns\nafter one hop.</li>\n<li>The <strong>skip zone</strong> is the gap <strong>between where the ground wave fades out and\nwhere the first sky wave comes down</strong>. You hear nothing there.</li>\n</ul>\n<p><strong>How far one hop goes:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Region</th>\n<th>Maximum single hop</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>E</strong></td>\n<td>about <strong>2000 km</strong></td>\n</tr>\n<tr>\n<td><strong>F2</strong></td>\n<td>about <strong>4000 km</strong></td>\n</tr>\n</tbody></table>\n<p>Farther than that, say <strong>5000 km</strong> to Europe, needs <strong>multi-hop</strong>. Between\nhops, the signal <strong>reflects</strong> off the Earth&#39;s surface.</p>\n<p><strong>Geometry rules:</strong></p>\n<ul>\n<li>A <strong>lower radiation angle</strong> gives a <strong>longer</strong> skip.</li>\n<li>A <strong>higher angle</strong> gives a <strong>shorter</strong> skip.</li>\n<li>A <strong>higher refracting region</strong> gives a <strong>longer</strong> skip.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-003.md"
+    },
+    "B-007-004": {
+      "title": "Absorption, fading and polarization changes",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Absorption.</strong> In daylight the <strong>D region absorbs</strong> lower HF signals. That&#39;s\nwhy you can&#39;t hear distant <strong>160 m</strong> or AM broadcast stations during the day.\nDuring a <strong>sudden ionospheric disturbance (SID)</strong>, absorption jumps, so <strong>try a\nhigher frequency band</strong>.</p>\n<p><strong>Multipath and fading.</strong> When a signal arrives by <strong>two or more paths</strong> (for\nexample one hop and two hops, or bouncing off buildings), the copies arrive\nwith <strong>phase differences</strong>.</p>\n<ul>\n<li>They can add or <strong>cancel</strong>, so you get <strong>fading</strong>: varying signal strength.</li>\n<li>With a hand-held in a city, moving <strong>less than a metre</strong> can drop the signal\nsharply.</li>\n<li><strong>Selective fading</strong> hits different frequencies in the signal differently.\nIt&#39;s <strong>worse for wide signals</strong>.</li>\n<li>Multipath also causes <strong>phase distortion</strong>.</li>\n</ul>\n<p><strong>Polarization changes.</strong> <strong>Refraction, reflection and Faraday rotation</strong> in\nthe ionosphere <strong>change a wave&#39;s polarization</strong>. On HF, matching your\npolarization to the other station&#39;s barely matters. On VHF and UHF line of\nsight, it matters a lot.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-004.md"
+    },
+    "B-007-005": {
+      "title": "The sun and the solar cycle",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>The sun drives propagation.</strong> It affects all radio frequencies to some\ndegree, and <strong>all communication beyond ground wave or line of sight</strong>.</p>\n<ul>\n<li>Day to day, the sun&#39;s <strong>electromagnetic and particle radiation</strong> changes the\nionosphere.</li>\n<li>How well the ionosphere bends HF depends on <strong>how much solar radiation</strong> it\ngets.</li>\n</ul>\n<p><strong>Sunspots.</strong> <strong>More sunspots, more ionization.</strong> Sunspot numbers rise and\nfall over the <strong>solar cycle</strong>, which averages <strong>11 years</strong>. That&#39;s the main\ncause of <strong>cyclical changes in HF propagation</strong>. Near solar maximum,\nfrequencies <strong>up to 40 MHz or higher</strong> can support long-distance contacts.</p>\n<p><strong>Solar flux.</strong> Solar flux is the <strong>radio energy the sun emits</strong>. The\n<strong>solar-flux index</strong> measures solar activity <strong>at one specific frequency</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-005.md"
+    },
+    "B-007-006": {
+      "title": "Critical frequency, MUF and band behaviour",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Critical frequency.</strong> The <strong>highest frequency a region can reflect straight\nback down</strong> (vertical incidence) at that moment.</p>\n<p><strong>MUF (maximum usable frequency).</strong> The <strong>highest frequency that will reach a\ngiven destination</strong>. Signals <strong>below the MUF are bent back to Earth</strong>; higher\nones pass through into space. The MUF is <strong>above the critical frequency</strong>,\nbecause real paths enter the ionosphere at a <strong>slant (oblique angle)</strong>.</p>\n<ul>\n<li>The MUF rises and falls with <strong>solar radiation</strong>. When the sun&#39;s <strong>UV\nincreases</strong> each day, the <strong>MUF goes up</strong>.</li>\n<li>The <strong>optimum working frequency</strong> is <strong>slightly below the MUF</strong>: it&#39;s the\nmost reliable.</li>\n<li>To check whether 28 MHz is open to Europe, <strong>listen for 10 m beacons</strong>.</li>\n</ul>\n<p><strong>Band behaviour.</strong></p>\n<ul>\n<li><strong>20 m</strong> supports worldwide daytime contacts <strong>at any point in the solar\ncycle</strong>.</li>\n<li><strong>80 m</strong> is weakest in <strong>summer daytime</strong>. <strong>160 m and 80 m</strong> are the hardest\nbands beyond ground-wave range on summer days, because of D-region\nabsorption.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-006.md"
+    },
+    "B-007-007": {
+      "title": "VHF propagation, sporadic-E and aurora",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Tropospheric propagation.</strong> The lower atmosphere bends VHF waves, keeping\npart of the signal (the <strong>tropospheric wave</strong>) close to the Earth. This <strong>lets\nyou reach stations farther away</strong>: normal VHF tropo reaches <strong>about 800 km</strong>.</p>\n<p><strong>Ducting.</strong> A <strong>temperature inversion</strong> (warm air over cool) can trap VHF\nsignals in a duct, carrying them <strong>beyond 800 km</strong>.</p>\n<p><strong>Sporadic-E.</strong> <strong>Patches of dense ionization at E-region height</strong> reflect\nVHF. It&#39;s seen most often on <strong>6 m</strong>, and the E region is the region that most\naffects 6 m sky wave.</p>\n<p><strong>Aurora.</strong></p>\n<ul>\n<li>It happens at <strong>E-region height</strong>.</li>\n<li>In the northern hemisphere, point your antenna <strong>north</strong>.</li>\n<li>Signals arrive <strong>distorted</strong>, so <strong>CW</strong> works best: it&#39;s <strong>readable even when\ndistorted</strong>.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-007.md"
+    },
+    "B-007-008": {
+      "title": "Scatter propagation",
+      "module": "B-007",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Scattering</strong> sends a wave off <strong>in many directions</strong> at once.</p>\n<p><strong>HF scatter</strong> lets <strong>weak signals be heard in the skip zone</strong>: too far for\nground wave, too near for normal sky wave.</p>\n<ul>\n<li>Only <strong>a small part of the energy</strong> is scattered there, so the signals are\n<strong>weak</strong>.</li>\n<li>The energy arrives by <strong>several paths</strong>, so it sounds <strong>distorted</strong>.</li>\n<li>It&#39;s most likely when you hear weak, distorted signals <strong>near the MUF</strong>.</li>\n</ul>\n<p><strong>Tropospheric scatter (VHF/UHF)</strong> comes from <strong>small variations in the lower\natmosphere&#39;s density and water vapour</strong>. It carries signals well <strong>beyond the\nradio horizon</strong>.</p>\n<p><strong>Meteor scatter</strong> uses the brief ionized trails meteors leave. It works best\nfrom <strong>30 to 100 MHz</strong>, especially on <strong>6 m</strong>.</p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for this topic)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-007/B-007-008.md"
     }
   },
   "explanations": {
@@ -4784,6 +4888,354 @@
     },
     "B-006-013-011": {
       "html": "<p>A delta loop is about <strong>one wavelength</strong> around in total. Each side of the triangle is about a third of a wave.</p>",
+      "status": "draft"
+    },
+    "B-007-001-001": {
+      "html": "<p>Two nearby VHF radios usually communicate by <strong>line of sight</strong>: the direct path\nbetween the antennas.</p>",
+      "status": "draft"
+    },
+    "B-007-001-002": {
+      "html": "<p>NVIS gives <strong>medium-range HF coverage, especially in difficult terrain</strong>, by\nsending signals nearly straight up.</p>",
+      "status": "draft"
+    },
+    "B-007-001-003": {
+      "html": "<p>A signal returned to Earth by the ionosphere is <strong>sky-wave propagation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-001-004": {
+      "html": "<p><strong>Normal refraction in the troposphere</strong> bends VHF waves slightly, so the radio\nhorizon lies beyond the visible one.</p>",
+      "status": "draft"
+    },
+    "B-007-001-005": {
+      "html": "<p>A sky wave is an <strong>ionospheric wave</strong>: it travels by way of the ionosphere.</p>",
+      "status": "draft"
+    },
+    "B-007-001-006": {
+      "html": "<p>The <strong>ground wave</strong> is the part of the signal directly affected by the Earth&#39;s\nsurface.</p>",
+      "status": "draft"
+    },
+    "B-007-001-007": {
+      "html": "<p>On the lower HF bands in daytime, the <strong>ground wave</strong> can reach about 200 km.</p>",
+      "status": "draft"
+    },
+    "B-007-001-008": {
+      "html": "<p>Ground waves go farthest at low frequencies, so <strong>160 m</strong> has the longest\nground-wave range.</p>",
+      "status": "draft"
+    },
+    "B-007-001-009": {
+      "html": "<p>A wave that goes up to the ionosphere and back down is a <strong>sky wave</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-001-010": {
+      "html": "<p>HF contacts beyond 4000 km are made by the <strong>ionospheric wave</strong> (sky wave),\noften with several hops.</p>",
+      "status": "draft"
+    },
+    "B-007-002-001": {
+      "html": "<p>The ionosphere forms when <strong>solar radiation ionizes the upper atmosphere</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-002-002": {
+      "html": "<p><strong>Ultraviolet</strong> radiation from the sun does most of the ionizing.</p>",
+      "status": "draft"
+    },
+    "B-007-002-003": {
+      "html": "<p>The <strong>D region</strong> is the lowest, closest to the Earth. It sits below the E and F regions.</p>",
+      "status": "draft"
+    },
+    "B-007-002-004": {
+      "html": "<p>The <strong>D region</strong> absorbs rather than returns signals, so it&#39;s the least useful\nfor long distance.</p>",
+      "status": "draft"
+    },
+    "B-007-002-005": {
+      "html": "<p>The <strong>F region</strong> splits into F1 and F2 during the day. The two sub-regions merge again at night.</p>",
+      "status": "draft"
+    },
+    "B-007-002-006": {
+      "html": "<p>Ionization peaks around <strong>midday</strong>, when the sun is highest.</p>",
+      "status": "draft"
+    },
+    "B-007-002-007": {
+      "html": "<p>Ionization is lowest <strong>shortly before dawn</strong>, after a night without sunlight.</p>",
+      "status": "draft"
+    },
+    "B-007-002-008": {
+      "html": "<p>F2 gives the longest hops <strong>because it&#39;s the highest region</strong>, so each hop\ncovers more ground.</p>",
+      "status": "draft"
+    },
+    "B-007-002-009": {
+      "html": "<p><strong>D-region absorption</strong> in daylight soaks up 160 m and 80 m signals, which\nlimits them to short range.</p>",
+      "status": "draft"
+    },
+    "B-007-002-010": {
+      "html": "<p>In daytime the F region splits into <strong>F1 and F2</strong>. They merge back into a single F region at night.</p>",
+      "status": "draft"
+    },
+    "B-007-002-011": {
+      "html": "<p>The E region is <strong>below the F region</strong>, above the D region. From the bottom up, the order is D, E, F.</p>",
+      "status": "draft"
+    },
+    "B-007-003-001": {
+      "html": "<p>The area too far for the ground wave and too close for the sky wave is the\n<strong>skip zone</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-003-002": {
+      "html": "<p>One F2 hop normally covers up to about <strong>4000 km</strong>. F2 is the highest region, so its hops are the longest.</p>",
+      "status": "draft"
+    },
+    "B-007-003-003": {
+      "html": "<p>One E-region hop normally covers up to about <strong>2000 km</strong>, since the E region is\nlower.</p>",
+      "status": "draft"
+    },
+    "B-007-003-004": {
+      "html": "<p>The skip zone lies <strong>between the end of the ground wave and where the first\nsky wave comes back down</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-003-005": {
+      "html": "<p>5000 km is more than one F2 hop (about 4000 km), so <strong>multi-hop</strong> is most\nlikely.</p>",
+      "status": "draft"
+    },
+    "B-007-003-006": {
+      "html": "<p>A higher radiation angle sends the signal down sooner, so the skip distance\n<strong>decreases, because of the path geometry</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-003-007": {
+      "html": "<p>At the midpoint, the Earth&#39;s surface <strong>reflects</strong> the wave back up for the\nsecond hop.</p>",
+      "status": "draft"
+    },
+    "B-007-003-008": {
+      "html": "<p>Skip distance is the <strong>shortest distance a signal reaches after one reflection\nfrom the ionosphere</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-003-009": {
+      "html": "<p>Skip is caused by <strong>refraction in the ionosphere</strong>, which bends the signal back\nto Earth.</p>",
+      "status": "draft"
+    },
+    "B-007-003-010": {
+      "html": "<p>Skip is longest when <strong>the angle between the ground and the radiation is\nsmallest</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-003-011": {
+      "html": "<p>A higher refracting region sends the signal down farther away, so skip\n<strong>increases, because of the path geometry</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-004-001": {
+      "html": "<p>In daytime, the D region <strong>absorbs</strong> lower-frequency HF waves.</p>",
+      "status": "draft"
+    },
+    "B-007-004-002": {
+      "html": "<p><strong>D-region ionization</strong> in daytime absorbs those signals before they can reach\nyou by sky wave.</p>",
+      "status": "draft"
+    },
+    "B-007-004-003": {
+      "html": "<p>Copies arriving out of phase add and cancel, causing <strong>fading</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-004-004": {
+      "html": "<p><strong>Signals arriving by different paths cancel each other</strong> at some spots, so a\nsmall move changes things a lot.</p>",
+      "status": "draft"
+    },
+    "B-007-004-005": {
+      "html": "<p>Small ionospheric changes shift the phases of the two paths, causing\n<strong>variations in signal strength</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-004-006": {
+      "html": "<p>During an SID, absorption is worst on the lower frequencies, so <strong>try a higher\nband</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-004-007": {
+      "html": "<p><strong>Refraction in the ionosphere changes the wave&#39;s polarization</strong>, so on HF the\ntransmitted polarization matters little.</p>",
+      "status": "draft"
+    },
+    "B-007-004-008": {
+      "html": "<p>Selective fading comes from <strong>phase differences between parts of the same\nsignal</strong> arriving at the receiver.</p>",
+      "status": "draft"
+    },
+    "B-007-004-009": {
+      "html": "<p>Selective fading is <strong>worse for wide signals</strong>, because different parts of the\nsignal fade differently.</p>",
+      "status": "draft"
+    },
+    "B-007-004-010": {
+      "html": "<p>Refraction, reflection and Faraday rotation <strong>change the wave&#39;s\npolarization</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-004-011": {
+      "html": "<p>Besides fading, multipath can cause <strong>phase distortion</strong>, which garbles the\nsignal.</p>",
+      "status": "draft"
+    },
+    "B-007-005-001": {
+      "html": "<p><strong>The more sunspots, the greater the ionization</strong>, and the higher the\nfrequencies the ionosphere can return.</p>",
+      "status": "draft"
+    },
+    "B-007-005-002": {
+      "html": "<p>The average sunspot cycle lasts about <strong>11 years</strong>. Propagation on the higher HF bands follows the cycle.</p>",
+      "status": "draft"
+    },
+    "B-007-005-003": {
+      "html": "<p>Solar flux is the <strong>radio-frequency energy given off by the sun</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-005-004": {
+      "html": "<p>The solar-flux index <strong>measures solar activity at one specific frequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-005-005": {
+      "html": "<p><strong>Solar radiation</strong> affects all communication beyond ground-wave or\nline-of-sight range.</p>",
+      "status": "draft"
+    },
+    "B-007-005-006": {
+      "html": "<p>Day to day, the sun&#39;s <strong>electromagnetic and particle radiation</strong> changes the\nionosphere.</p>",
+      "status": "draft"
+    },
+    "B-007-005-007": {
+      "html": "<p>With high sunspot numbers, <strong>frequencies up to about 40 MHz or more</strong> can\nsupport long-distance contacts.</p>",
+      "status": "draft"
+    },
+    "B-007-005-008": {
+      "html": "<p><strong>The sun</strong> affects every communication frequency, to varying degrees.</p>",
+      "status": "draft"
+    },
+    "B-007-005-009": {
+      "html": "<p>A solar cycle lasts about <strong>11 years</strong> on average. It&#39;s the same thing as the sunspot cycle.</p>",
+      "status": "draft"
+    },
+    "B-007-005-010": {
+      "html": "<p>The ionosphere&#39;s ability to bend HF signals depends on <strong>the amount of solar\nradiation</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-005-011": {
+      "html": "<p>The <strong>solar cycle</strong> is the main cause of cyclical changes in HF propagation.</p>",
+      "status": "draft"
+    },
+    "B-007-006-001": {
+      "html": "<p>The highest frequency a region reflects straight down is its <strong>critical\nfrequency</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-006-002": {
+      "html": "<p>The MUF varies with <strong>the amount of radiation received from the sun</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-006-003": {
+      "html": "<p>The MUF is <strong>the highest frequency that will reach a given destination</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-006-004": {
+      "html": "<p>Long paths <strong>enter the ionosphere at an oblique angle</strong>, which lets higher\nfrequencies be bent back than at vertical incidence.</p>",
+      "status": "draft"
+    },
+    "B-007-006-005": {
+      "html": "<p><strong>Listen for 10-metre beacons</strong> in that direction. If you hear them, 28 MHz is\nopen.</p>",
+      "status": "draft"
+    },
+    "B-007-006-006": {
+      "html": "<p>Waves below the MUF are <strong>bent back to Earth</strong> by the ionosphere.</p>",
+      "status": "draft"
+    },
+    "B-007-006-007": {
+      "html": "<p>20 m supports worldwide daytime propagation <strong>at any point in the solar\ncycle</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-006-008": {
+      "html": "<p>More solar UV means more ionization, so <strong>the MUF goes up</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-006-009": {
+      "html": "<p>80 m works worst in <strong>summer daytime</strong>, when D-region absorption is strongest.</p>",
+      "status": "draft"
+    },
+    "B-007-006-010": {
+      "html": "<p>The optimum working frequency is <strong>slightly lower</strong> than the MUF, for\nreliability.</p>",
+      "status": "draft"
+    },
+    "B-007-006-011": {
+      "html": "<p><strong>160 m and 80 m</strong> are hardest beyond ground-wave range on summer days, because\nof D-region absorption.</p>",
+      "status": "draft"
+    },
+    "B-007-007-001": {
+      "html": "<p>The <strong>E region</strong>, through sporadic-E, most affects 6 m sky-wave propagation.</p>",
+      "status": "draft"
+    },
+    "B-007-007-002": {
+      "html": "<p>Tropospheric bending <strong>lets you contact stations farther away</strong> on 2 m.</p>",
+      "status": "draft"
+    },
+    "B-007-007-003": {
+      "html": "<p>Tropospheric ducting is caused by <strong>a temperature inversion</strong>, with warm air\nabove cooler air.</p>",
+      "status": "draft"
+    },
+    "B-007-007-004": {
+      "html": "<p>The part of the wave kept near the Earth by atmospheric bending is the\n<strong>tropospheric wave</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-007-005": {
+      "html": "<p>Sporadic-E is <strong>patches of dense ionization at E-region height</strong> that can\nreflect VHF.</p>",
+      "status": "draft"
+    },
+    "B-007-007-006": {
+      "html": "<p>Sporadic-E long-distance openings show up most often on <strong>6 metres</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-007-007": {
+      "html": "<p>In the northern hemisphere, aurora is to the north, so point the antenna\n<strong>north</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-007-008": {
+      "html": "<p>Auroral activity happens <strong>at E-region height</strong>. That&#39;s roughly the same height as sporadic-E.</p>",
+      "status": "draft"
+    },
+    "B-007-007-009": {
+      "html": "<p>Auroral signals are badly distorted, and <strong>CW stays readable even when\ndistorted</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-007-010": {
+      "html": "<p>Normal VHF tropospheric propagation reaches about <strong>800 km</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-007-011": {
+      "html": "<p><strong>Tropospheric ducting</strong> can carry VHF signals beyond 800 km.</p>",
+      "status": "draft"
+    },
+    "B-007-008-001": {
+      "html": "<p><strong>Scatter</strong> propagation lets weak signals from the skip zone be heard.</p>",
+      "status": "draft"
+    },
+    "B-007-008-002": {
+      "html": "<p>A weak, distorted signal near the MUF points to <strong>scatter</strong> propagation.</p>",
+      "status": "draft"
+    },
+    "B-007-008-003": {
+      "html": "<p><strong>Tropospheric scatter</strong> relies on small variations in the air&#39;s density and\nwater vapour.</p>",
+      "status": "draft"
+    },
+    "B-007-008-004": {
+      "html": "<p>HF scatter sounds distorted because <strong>the energy reaches the skip zone by\nseveral paths</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-008-005": {
+      "html": "<p>Scatter signals are weak because <strong>only a small part of the energy is\nscattered into the skip zone</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-008-006": {
+      "html": "<p><strong>Scatter</strong> can fill in the skip zone, beyond ground wave and short of the\nfirst sky-wave hop.</p>",
+      "status": "draft"
+    },
+    "B-007-008-007": {
+      "html": "<p>On HF, scatter is likely when you hear <strong>weak, distorted signals near the\nMUF</strong>.</p>",
+      "status": "draft"
+    },
+    "B-007-008-008": {
+      "html": "<p><strong>Small variations in the lower atmosphere&#39;s properties</strong> make tropospheric\nscatter possible.</p>",
+      "status": "draft"
+    },
+    "B-007-008-009": {
+      "html": "<p>Meteor scatter works best on <strong>6 metres</strong>, within its best range of 30 to 100\nMHz.</p>",
+      "status": "draft"
+    },
+    "B-007-008-010": {
+      "html": "<p>Scattering <strong>sends the wave off in many directions</strong> at once.</p>",
+      "status": "draft"
+    },
+    "B-007-008-011": {
+      "html": "<p>Meteor scatter is most effective from <strong>30 MHz to 100 MHz</strong>.</p>",
       "status": "draft"
     }
   }
