@@ -97,6 +97,18 @@ Licence.
   regenerates the zip daily, so its date changes while the content stays the
   same. `.github/workflows/ised-watch.yml` re-checks weekly.
 
+## Bank items whose facts have changed (checked 2026-12-02)
+
+The bank stays as ISED wrote it. Lessons keep the keyed answer and add a
+dated note.
+
+- **B-002-009-011 (CHU).** The NRC ended CHU's shortwave time broadcasts on
+  June 22, 2026
+  (https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu).
+- **B-001-023 (CPC-2-0-03).** Lessons follow issue 6 (July 2022). In 2026 ISED
+  consulted on changes (DGSO-001-26). Re-check the lessons when a new issue
+  is published.
+
 ## Sources
 
 - ISED Amateur Radio Exam Generator: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator

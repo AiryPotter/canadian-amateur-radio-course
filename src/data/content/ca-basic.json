@@ -549,6 +549,175 @@
         }
       ],
       "file": "content/basic/B-001/B-001-025.md"
+    },
+    "B-002-001": {
+      "title": "Repeater operating practice",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What a repeater does.</strong> A repeater is a station, usually on a hill or tall\nbuilding, that <strong>listens on one frequency (its input) and retransmits on\nanother (its output)</strong> at the same time. Its job is to <strong>extend the range of\nhand-held and mobile stations</strong>.</p>\n<p><strong>Offset.</strong> The gap between input and output is the <strong>offset</strong>. On 2 m it&#39;s\n<strong>600 kHz</strong>. In RAC&#39;s 2 m band plan, for example, inputs run 146.010–146.370\nMHz and the matching outputs run 146.610–147.390 MHz, 600 kHz higher.</p>\n<p><strong>Coordination.</strong> So that nearby repeaters don&#39;t interfere with each other,\nlocal <strong>frequency coordinators</strong> recommend repeater frequencies. RAC&#39;s band\nplan tells you to check with your local coordination body.</p>\n<p><strong>Access tones.</strong> Many repeaters use <strong>CTCSS</strong>, a low, sub-audible tone sent\nwith your voice. The receiver only opens its audio when it hears the right\ntone.</p>\n<p><strong>Etiquette.</strong></p>\n<ul>\n<li>To call someone: say <strong>their call sign, then yours</strong>. No &quot;breaker breaker&quot;,\nno &quot;10-codes&quot;.</li>\n<li>To join a conversation: give <strong>your call sign in a gap between\ntransmissions</strong>.</li>\n<li><strong>Pause</strong> between overs so others (maybe with an emergency) can get in.</li>\n<li>Keep transmissions <strong>short</strong>. A <strong>time-out timer</strong> cuts off anyone who talks\ntoo long.</li>\n<li>Use plain language: &quot;Where are you?&quot;</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;Their call, my call, short overs, leave a gap.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RAC, Canadian Amateur Two Metre (2m) Band Plan (repeater input and output segments; local coordination bodies)",
+          "url": "https://www.rac.ca/?p=4072"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-001)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-001.md"
+    },
+    "B-002-002": {
+      "title": "The ITU phonetic alphabet",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Why spell with code words?</strong> Letters like B, D, E, G, P, T and V sound alike\nover a noisy radio. The fix is the <strong>ITU phonetic alphabet</strong> (ITU Radio\nRegulations, Appendix 14): a fixed code word for each letter. Use it to spell\nyour <strong>call sign</strong> and anything else that must be exact. Don&#39;t make up your\nown words, turn up the mic gain or talk faster.</p>\n<table>\n<thead>\n<tr>\n<th>Letter</th>\n<th>Word</th>\n<th>Letter</th>\n<th>Word</th>\n<th>Letter</th>\n<th>Word</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>A</td>\n<td>Alfa</td>\n<td>J</td>\n<td>Juliett</td>\n<td>S</td>\n<td>Sierra</td>\n</tr>\n<tr>\n<td>B</td>\n<td>Bravo</td>\n<td>K</td>\n<td>Kilo</td>\n<td>T</td>\n<td>Tango</td>\n</tr>\n<tr>\n<td>C</td>\n<td>Charlie</td>\n<td>L</td>\n<td>Lima</td>\n<td>U</td>\n<td>Uniform</td>\n</tr>\n<tr>\n<td>D</td>\n<td>Delta</td>\n<td>M</td>\n<td>Mike</td>\n<td>V</td>\n<td>Victor</td>\n</tr>\n<tr>\n<td>E</td>\n<td>Echo</td>\n<td>N</td>\n<td>November</td>\n<td>W</td>\n<td>Whiskey</td>\n</tr>\n<tr>\n<td>F</td>\n<td>Foxtrot</td>\n<td>O</td>\n<td>Oscar</td>\n<td>X</td>\n<td>X-ray</td>\n</tr>\n<tr>\n<td>G</td>\n<td>Golf</td>\n<td>P</td>\n<td>Papa</td>\n<td>Y</td>\n<td>Yankee</td>\n</tr>\n<tr>\n<td>H</td>\n<td>Hotel</td>\n<td>Q</td>\n<td>Quebec</td>\n<td>Z</td>\n<td>Zulu</td>\n</tr>\n<tr>\n<td>I</td>\n<td>India</td>\n<td>R</td>\n<td>Romeo</td>\n<td></td>\n<td></td>\n</tr>\n</tbody></table>\n<p>Note the ITU spellings <strong>Alfa</strong> and <strong>Juliett</strong>.</p>\n<p>Older alphabets (Able, Baker, Dog, Easy…) and country or city names are wrong\nanswers on the exam.</p>\n<p><strong>Practice:</strong> spell your name and postal code aloud with the alphabet until it\nfeels automatic.</p>",
+      "sources": [
+        {
+          "label": "ITU Radio Regulations (2024 edition), Appendix 14 (phonetic alphabet and figure code)",
+          "url": "https://www.itu.int/pub/R-REG-RR-2024"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-002)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-002.md"
+    },
+    "B-002-003": {
+      "title": "Calling, answering, simplex and sidebands",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Calling CQ on voice.</strong> &quot;CQ&quot; is a general call to any station. The exam\npattern is <strong>&quot;CQ&quot; three times, &quot;this is&quot;, then your call sign three times</strong>.\nKeep it short and repeat if nobody answers.</p>\n<p><strong>Answering, or calling someone specific:</strong> <strong>their call sign once, &quot;this is&quot;,\nthen your call sign</strong>. (On voice you say &quot;this is&quot;; in Morse you send &quot;DE&quot;.)</p>\n<p><strong>Simplex</strong> means <strong>transmitting and receiving on the same frequency</strong>, with no\nrepeater. Use it whenever the two stations can hear each other reliably\nwithout help; that leaves the repeater free. To test, <strong>listen on the\nrepeater&#39;s input frequency</strong>: if you can hear the other station clearly\nthere, you can probably work simplex. If you&#39;re on simplex on a repeater\nfrequency, move, because you&#39;ll interfere with repeater users.</p>\n<p><strong>Choose simplex frequencies with care.</strong> In the band plan, some VHF and UHF\nsegments are <strong>repeater inputs</strong>. Pick one of those for a simplex chat and you\ncould key up a local repeater.</p>\n<p><strong>Keep local chats local.</strong> Use <strong>VHF and UHF</strong> for local contacts so the <strong>HF\nbands</strong> stay clear for long-distance work.</p>\n<p><strong>Which sideband?</strong> By convention (RAC band plan), <strong>LSB</strong> is used on 160, 80\nand 40 m (so <strong>3755 kHz → LSB</strong>), and <strong>USB</strong> on the other bands, including\n<strong>20 m</strong>.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Below 10 MHz, lower; above, upper.&quot;</em> (60 m is the exception,\nand it uses USB.)</p>",
+      "sources": [
+        {
+          "label": "ITU-R Recommendation M.1172 (CQ = general call to all stations)",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1172-0-199510-I!!PDF-E.pdf"
+        },
+        {
+          "label": "RAC, Canadian 0–30 MHz Band Plan graphic (2015), note 2 (LSB on 160, 80 and 40 m; USB on other bands)",
+          "url": "https://wp.rac.ca/wp-content/uploads/files/pdf/RAC%20Bandplan%20December%201%202015.pdf"
+        },
+        {
+          "label": "RAC, Canadian Amateur Two Metre (2m) Band Plan (repeater inputs and simplex segments)",
+          "url": "https://www.rac.ca/?p=4072"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-003)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-003.md"
+    },
+    "B-002-004": {
+      "title": "Good operating habits",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Listen first, every time.</strong> Before you transmit, <strong>listen</strong> to make sure\nyou won&#39;t break into a contact already in progress. That&#39;s the first step\nbefore anything else.</p>\n<p><strong>Use only the power you need.</strong> If the other station says you&#39;re very strong\nand perfectly readable, <strong>turn your power down</strong> to the minimum that works.\nYou&#39;ll cause less interference to others.</p>\n<p><strong>Keep tests off the air.</strong></p>\n<ul>\n<li>For long transmitter tests, connect a <strong>dummy load</strong>: a resistor that soaks\nup your power instead of radiating it. You can test and adjust without\ninterfering.</li>\n<li>If you must tune up on the air, for example before joining an SSB net, do it\nbriefly <strong>3–5 kHz away</strong> from the net frequency, not on it. (RBR-4 allows an\nunmodulated carrier below 30 MHz only for brief tests.)</li>\n</ul>\n<p><strong>Spacing.</strong> When picking an SSB frequency, leave about <strong>3 kHz</strong> from a\ncontact in progress.</p>\n<p><strong>Share the band.</strong></p>\n<ul>\n<li>If a net is about to start on the frequency you&#39;re using, <strong>move as a\ncourtesy</strong>.</li>\n<li>If you run the net and the frequency is busy, <strong>ask the users to move</strong>; if\nthey won&#39;t, <strong>move the net</strong> to a clear frequency.</li>\n<li>If interference grows during your contact, <strong>you move</strong>. Nobody owns a\nfrequency.</li>\n</ul>\n<p><strong>Band plans</strong> are <strong>voluntary</strong> agreements, such as RAC&#39;s, that divide a band\nso incompatible modes don&#39;t clash. They&#39;re not ISED rules, but following them\nis good practice.</p>\n<p><strong>Memory hook:</strong> <em>&quot;Listen, lower power, load for tests, leave 3 kHz.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "RBR-4, s. 11 (unmodulated carrier below 30 MHz only for brief tests)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "RAC, Band Plans (voluntary guidance for the use of Canadian amateur bands)",
+          "url": "https://www.rac.ca/?p=4072"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-004)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-004.md"
+    },
+    "B-002-005": {
+      "title": "Morse code calling and abbreviations",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Calling CQ in Morse.</strong> Send <strong>CQ three times, DE, then your call sign three\ntimes</strong>, and repeat if needed. Send <strong>at a speed you can reliably copy\nyourself</strong>, because the reply will usually come back at about the same speed.</p>\n<p><strong>Answering.</strong> Send <strong>their call sign twice, DE, then your call sign twice</strong>.</p>\n<p><strong>Abbreviations to know</strong> (ITU-R M.1172 for the first four):</p>\n<table>\n<thead>\n<tr>\n<th>Sent</th>\n<th>Meaning</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>CQ</strong></td>\n<td>calling any station</td>\n</tr>\n<tr>\n<td><strong>DE</strong></td>\n<td>from (comes before your call sign)</td>\n</tr>\n<tr>\n<td><strong>K</strong></td>\n<td>invitation to transmit: any station, go ahead</td>\n</tr>\n<tr>\n<td><strong>R</strong></td>\n<td>received (all received)</td>\n</tr>\n<tr>\n<td><strong>DX</strong></td>\n<td>a distant station</td>\n</tr>\n<tr>\n<td><strong>73</strong></td>\n<td>best regards</td>\n</tr>\n</tbody></table>\n<p><strong>Full break-in (QSK)</strong> lets you <strong>hear incoming signals between your own dots\nand dashes</strong>, so the other station can interrupt you right away.</p>\n<p><strong>Spacing.</strong> A CW signal is narrow, so leave about <strong>150 to 500 Hz</strong> from a\ncontact in progress. Compare that with about 3 kHz for SSB.</p>\n<p><strong>Memory hook:</strong> <em>&quot;CQ ×3, DE, me ×3. Answer: you ×2, DE, me ×2.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ITU-R Recommendation M.1172 (CQ, DE, K, R)",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1172-0-199510-I!!PDF-E.pdf"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-005)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-005.md"
+    },
+    "B-002-006": {
+      "title": "Signal reports (RST) and S-meters",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What an RST report describes.</strong> A signal report describes <strong>how the other\nstation&#39;s signal is being received</strong> at your end. It&#39;s <strong>R-S-T</strong>:</p>\n<ul>\n<li><strong>R, Readability, 1 to 5.</strong> 5 = perfectly readable, 4 = quite readable,\n3 = readable with considerable difficulty, 1 = unreadable.</li>\n<li><strong>S, Signal strength, 1 to 9.</strong> 9 = very strong, 7 = moderately strong,\n5 = fair, 3 = weak, 1 = barely perceptible.</li>\n<li><strong>T, Tone, 1 to 9.</strong> Used <strong>in Morse only</strong>; 9 = perfect tone.</li>\n</ul>\n<p>Voice reports have only two digits: <strong>&quot;5 9&quot;</strong> means perfectly readable and very\nstrong. <strong>&quot;5 9 plus 20 dB&quot;</strong> means 20 dB stronger than S9.</p>\n<p><strong>Through a repeater</strong>, report how <strong>their signal and audio sound through the\nrepeater</strong>, not the repeater&#39;s own strength.</p>\n<p><strong>S-meters and decibels.</strong> The IARU standard is <strong>6 dB per S-unit</strong>. In power,\na 6 dB change is <strong>four times</strong>, since 10 × log₁₀(4) ≈ 6 dB. So:</p>\n<ul>\n<li>one S-unit <strong>up</strong> needs <strong>4 ×</strong> the power;</li>\n<li>one S-unit <strong>down</strong> means <strong>¼</strong> the power, so 100 W → <strong>25 W</strong>.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;R to 5, S and T to 9. One S-unit = 6 dB = 4× power.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-006, including the 6 dB per S-unit standard stated in its questions)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-006.md"
+    },
+    "B-002-007": {
+      "title": "Q codes",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>What Q codes are.</strong> Q codes are three-letter abbreviations starting with Q,\nlisted in <strong>ITU-R Recommendation M.1172</strong>. They save time in Morse code. Each\none is a <strong>question when followed by &quot;?&quot;</strong> and an answer or statement without\nit.</p>\n<table>\n<thead>\n<tr>\n<th>Code</th>\n<th>As a question</th>\n<th>As a statement</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>QRL</strong></td>\n<td>Are you busy? (Is this frequency in use?)</td>\n<td>I am busy</td>\n</tr>\n<tr>\n<td><strong>QRM</strong></td>\n<td>Am I being interfered with?</td>\n<td>You&#39;re being interfered with / interference</td>\n</tr>\n<tr>\n<td><strong>QRN</strong></td>\n<td>Are you troubled by static?</td>\n<td>I am troubled by static</td>\n</tr>\n<tr>\n<td><strong>QRS</strong></td>\n<td>Shall I send more slowly?</td>\n<td>Send more slowly</td>\n</tr>\n<tr>\n<td><strong>QRX</strong></td>\n<td>When will you call me again?</td>\n<td>I will call you again</td>\n</tr>\n<tr>\n<td><strong>QRZ</strong></td>\n<td>Who is calling me?</td>\n<td>You are being called by…</td>\n</tr>\n<tr>\n<td><strong>QSB</strong></td>\n<td>Are my signals fading?</td>\n<td>Your signals are fading</td>\n</tr>\n<tr>\n<td><strong>QSY</strong></td>\n<td>Shall I change frequency?</td>\n<td>Change frequency</td>\n</tr>\n<tr>\n<td><strong>QTH</strong></td>\n<td>What is your location?</td>\n<td>My location is…</td>\n</tr>\n</tbody></table>\n<p><strong>QRL? before you call.</strong> In CW, send <strong>QRL?</strong> before using a frequency. If\nsomeone answers, it&#39;s busy.</p>\n<p><strong>Memory hooks:</strong> QR<strong>M</strong> = <strong>M</strong>an-made interference; QR<strong>N</strong> = <strong>N</strong>atural\nnoise (static); QR<strong>S</strong> = <strong>S</strong>lower; QRZ = &quot;who&#39;s that?&quot;</p>",
+      "sources": [
+        {
+          "label": "ITU-R Recommendation M.1172 (Q codes QRL, QRM, QRN, QRS, QRX, QRZ, QSB, QSY, QTH)",
+          "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1172-0-199510-I!!PDF-E.pdf"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-007)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-007.md"
+    },
+    "B-002-008": {
+      "title": "Distress, urgency and emergency readiness",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Levels of priority.</strong> The ITU Radio Regulations list priorities in this\norder: <strong>distress</strong> first, then <strong>urgency</strong>, then <strong>safety</strong>, then everything\nelse. Distress always goes first.</p>\n<ul>\n<li><strong>Distress:</strong> a <strong>life-threatening</strong> situation needing immediate help. Any\nstation may use its radio to call for help.<ul>\n<li>Voice: <strong>MAYDAY</strong>, spoken three times (ITU RR Art. 32).</li>\n<li>Morse: <strong>SOS</strong>.</li>\n</ul>\n</li>\n<li><strong>Urgency:</strong> you need help, but <strong>no life is in immediate danger</strong>, such as\nbeing stranded somewhere remote. The ITU voice signal for urgency is\n<strong>PAN PAN</strong> (Art. 33).</li>\n</ul>\n<p><strong>On a repeater</strong>, the fastest way in is to <strong>break in between transmissions</strong>\nwith your call sign and your situation. Don&#39;t just shout &quot;help&quot; or &quot;SOS&quot;.</p>\n<p><strong>If you hear distress traffic:</strong></p>\n<ul>\n<li><strong>Stop your contact and respond</strong>: acknowledge the station, find out\n<strong>where</strong> they are and <strong>what help</strong> they need.</li>\n<li>If you can&#39;t help directly, <strong>contact the authorities and keep listening</strong>\nin case you&#39;re needed.</li>\n</ul>\n<p><strong>Be ready before an emergency.</strong></p>\n<ul>\n<li>Be able to run your station <strong>without commercial AC power</strong>, so you can\nkeep communicating during an outage.</li>\n<li>For a hand-held, carry <strong>plenty of charged batteries</strong>.</li>\n<li>For portable HF, pick a simple antenna that&#39;s quick to set up: a <strong>dipole or\na vertical</strong>.</li>\n</ul>\n<p><strong>Memory hook:</strong> <em>&quot;MAYDAY = life at risk; urgent = help needed, no immediate\ndanger.&quot;</em></p>",
+      "sources": [
+        {
+          "label": "ITU Radio Regulations (2024 edition), Art. 32 (MAYDAY), Art. 33 (PAN PAN urgency signal), Art. 53 (order of priority — distress, urgency, safety, other)",
+          "url": "https://www.itu.int/pub/R-REG-RR-2024"
+        },
+        {
+          "label": "RBR-4, s. 7 (international third-party traffic permitted in emergencies and disaster relief)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-008)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-008.md"
+    },
+    "B-002-009": {
+      "title": "Logs, QSL cards, maps and time",
+      "module": "B-002",
+      "status": "draft",
+      "lessonHtml": "<p><strong>Confirming contacts.</strong> A <strong>QSL card</strong> is written proof of a contact between\ntwo amateurs. Today, <strong>web-based logging systems</strong> do the same job. Either\ncounts as proof for awards.</p>\n<p><strong>Logbooks.</strong> Canadian rules (RBR-4 and the Radiocommunication Regulations)\n<strong>don&#39;t require</strong> amateurs to keep a log. A log is still useful: it supports\nawards, keeps your memories, and gives you a record if a neighbour complains\nabout interference.</p>\n<p><strong>Maps and directions.</strong></p>\n<ul>\n<li>An <strong>azimuthal (great-circle) map centred on your location</strong> shows the\n<strong>bearing to any place</strong> on Earth, which is where to point a beam.</li>\n<li>Signals can arrive by the <strong>short path</strong> or the <strong>long path</strong>, the other way\naround the globe. The long path is <strong>180°</strong> from the short-path heading. If\nyou can&#39;t hear New Zealand with the beam pointed at it, try the other\ndirection.</li>\n<li>A <strong>grid square</strong> is your location as a short <strong>4- or 6-character code</strong>,\nused a lot in VHF contests.</li>\n</ul>\n<p><strong>Time.</strong> Amateurs use <strong>UTC</strong> (Coordinated Universal Time), measured from the\nprime meridian at <strong>Greenwich, UK</strong>. To convert: <strong>local = UTC + your offset</strong>.\nAt UTC−6, a 19:00 UTC net is at 13:00, or <strong>1 PM</strong> local.</p>\n<p><strong>Time and frequency stations.</strong> <strong>CHU</strong> (Canada), <strong>WWV</strong> and <strong>WWVH</strong> (US)\nhave broadcast <strong>accurate time and frequency signals</strong>, useful for setting\nclocks and checking your receiver&#39;s calibration. Note: the NRC ended CHU&#39;s\nshortwave broadcasts on <strong>June 22, 2026</strong>. The exam bank still asks about it.</p>",
+      "sources": [
+        {
+          "label": "RBR-4 and Radiocommunication Regulations (no logbook requirement appears in either)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "National Research Council Canada, NRC shortwave station broadcasts (CHU); shortwave broadcasts ended June 22, 2026",
+          "url": "https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu"
+        },
+        {
+          "label": "ISED Basic Qualification question bank (answer key for B-002-009)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "content/basic/B-002/B-002-009.md"
     }
   },
   "explanations": {
@@ -1346,6 +1515,402 @@
     },
     "B-001-025-004": {
       "html": "<p>A garage door opener isn&#39;t a broadcast receiver and isn&#39;t home-entertainment\nequipment, so the exam classes it as <strong>radio-sensitive equipment</strong>, the\ncategory for all other electronic devices.</p>",
+      "status": "draft"
+    },
+    "B-002-001-001": {
+      "html": "<p>Call the other station by giving <strong>their call sign, then your own</strong>. CB-style\n&quot;breaker, breaker&quot; and repeating call signs three times aren&#39;t repeater\npractice.</p>",
+      "status": "draft"
+    },
+    "B-002-001-002": {
+      "html": "<p>A repeater&#39;s main purpose is to <strong>extend the range of portable and mobile\nstations</strong> by retransmitting them from a better location.</p>",
+      "status": "draft"
+    },
+    "B-002-001-003": {
+      "html": "<p>Frequency coordination is the process of <strong>recommending repeater frequencies\nto avoid interference</strong> between neighbouring repeaters. It isn&#39;t a band plan\nor contest planning.</p>",
+      "status": "draft"
+    },
+    "B-002-001-004": {
+      "html": "<p>A time-out timer <strong>cuts off transmissions that go on too long</strong>, which keeps\nthe repeater available and protects it from a stuck transmitter.</p>",
+      "status": "draft"
+    },
+    "B-002-001-005": {
+      "html": "<p>CTCSS is a <strong>sub-audible tone</strong>. A receiver set for it only opens its audio\nwhen that tone is present, so it ignores other signals on the channel.</p>",
+      "status": "draft"
+    },
+    "B-002-001-006": {
+      "html": "<p>If you know who you want, give <strong>their call sign, then identify yourself</strong>.\nThere&#39;s no need to wait for a CQ or say &quot;break&quot;.</p>",
+      "status": "draft"
+    },
+    "B-002-001-007": {
+      "html": "<p>Pausing between transmissions gives <strong>others a chance to break in</strong>,\nespecially someone who needs the repeater urgently.</p>",
+      "status": "draft"
+    },
+    "B-002-001-008": {
+      "html": "<p>Keep it short because a <strong>long transmission could block someone with an\nemergency</strong> from getting on the repeater.</p>",
+      "status": "draft"
+    },
+    "B-002-001-009": {
+      "html": "<p>To join a conversation, say <strong>your call sign in a gap between\ntransmissions</strong>. Shouting &quot;break&quot; or using more power is poor practice.</p>",
+      "status": "draft"
+    },
+    "B-002-001-010": {
+      "html": "<p>Plain language is preferred on amateur radio, so simply ask <strong>&quot;Where are\nyou?&quot;</strong> CB-style 10-codes aren&#39;t used.</p>",
+      "status": "draft"
+    },
+    "B-002-001-011": {
+      "html": "<p>On 2 m the standard repeater offset is <strong>600 kHz</strong>. RAC&#39;s band plan pairs its\nrepeater inputs and outputs 600 kHz apart.</p>",
+      "status": "draft"
+    },
+    "B-002-002-001": {
+      "html": "<p>Spell your call sign with the <strong>ITU phonetic alphabet</strong> code words. Louder,\nfaster or made-up words make it harder to copy, not easier.</p>",
+      "status": "draft"
+    },
+    "B-002-002-002": {
+      "html": "<p>The aid for clear voice identification is the <strong>ITU phonetic alphabet</strong>. Q codes\nare mainly for Morse, and a speech compressor doesn&#39;t spell anything.</p>",
+      "status": "draft"
+    },
+    "B-002-002-003": {
+      "html": "<p>A is <strong>Alfa</strong>, spelled with an &quot;f&quot; in the ITU alphabet. Able and Adam come from\nolder alphabets.</p>",
+      "status": "draft"
+    },
+    "B-002-002-004": {
+      "html": "<p>B is <strong>Bravo</strong>. Baker is from an older alphabet, and place names aren&#39;t used.</p>",
+      "status": "draft"
+    },
+    "B-002-002-005": {
+      "html": "<p>D is <strong>Delta</strong>. David and Dog come from older or informal alphabets.</p>",
+      "status": "draft"
+    },
+    "B-002-002-006": {
+      "html": "<p>E is <strong>Echo</strong>. Easy and Edward come from older alphabets, and country names\naren&#39;t used.</p>",
+      "status": "draft"
+    },
+    "B-002-002-007": {
+      "html": "<p>G is <strong>Golf</strong>. George is from an older alphabet, and country names aren&#39;t used.</p>",
+      "status": "draft"
+    },
+    "B-002-002-008": {
+      "html": "<p>I is <strong>India</strong>. Item is from an older alphabet. Other country names aren&#39;t\npart of the ITU list.</p>",
+      "status": "draft"
+    },
+    "B-002-002-009": {
+      "html": "<p>L is <strong>Lima</strong>. Love is from an older alphabet, and London isn&#39;t a code word.</p>",
+      "status": "draft"
+    },
+    "B-002-002-010": {
+      "html": "<p>P is <strong>Papa</strong>. Peter is from an older alphabet, and city names aren&#39;t used.</p>",
+      "status": "draft"
+    },
+    "B-002-002-011": {
+      "html": "<p>R is <strong>Romeo</strong>. &quot;Roger&quot; is from an older alphabet and is now used to mean\n&quot;received&quot;, so it&#39;s not the code word for R.</p>",
+      "status": "draft"
+    },
+    "B-002-003-001": {
+      "html": "<p>For a voice CQ, the exam pattern is <strong>&quot;CQ&quot; three times, &quot;this is&quot;, then your\ncall sign three times</strong>. Short, repeated calls work better than very long\nones.</p>",
+      "status": "draft"
+    },
+    "B-002-003-002": {
+      "html": "<p>Answer a CQ with <strong>the other station&#39;s call sign once, &quot;this is&quot;, then your\ncall sign</strong>. That&#39;s enough for them to copy you.</p>",
+      "status": "draft"
+    },
+    "B-002-003-003": {
+      "html": "<p>Simplex means <strong>transmitting and receiving on the same frequency</strong>, with no\nrepeater in between.</p>",
+      "status": "draft"
+    },
+    "B-002-003-004": {
+      "html": "<p>Use simplex when <strong>the two stations can hear each other reliably without a\nrepeater</strong>. That keeps the repeater free for those who need it.</p>",
+      "status": "draft"
+    },
+    "B-002-003-005": {
+      "html": "<p>Use VHF and UHF for local contacts so you <strong>don&#39;t clutter the HF bands</strong>, which\nare better suited to long-distance communication.</p>",
+      "status": "draft"
+    },
+    "B-002-003-006": {
+      "html": "<p>Choose carefully so you <strong>don&#39;t accidentally pick a local repeater&#39;s input\nfrequency</strong>. Band plans set those segments aside for repeaters.</p>",
+      "status": "draft"
+    },
+    "B-002-003-007": {
+      "html": "<p>Listen on the <strong>repeater&#39;s input frequency</strong>. If you hear the other station\nclearly there, a direct simplex contact will probably work.</p>",
+      "status": "draft"
+    },
+    "B-002-003-008": {
+      "html": "<p>Move off a repeater frequency because simplex there <strong>may interfere with\nrepeater users</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-003-009": {
+      "html": "<p>On 20 m (14 MHz) voice operation uses <strong>upper sideband</strong>. By convention, LSB is\nused only on 160, 80 and 40 m. Every other band that allows SSB, 20 m\nincluded, uses USB.</p>",
+      "status": "draft"
+    },
+    "B-002-003-010": {
+      "html": "<p>3755 kHz is in the 80 m band, where by convention voice operation uses <strong>lower\nsideband</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-003-011": {
+      "html": "<p>To call a specific station, give <strong>their call sign, then &quot;this is&quot; and your\ncall sign</strong>. Their call goes first, so they know the call is for them.</p>",
+      "status": "draft"
+    },
+    "B-002-004-001": {
+      "html": "<p>Before transmitting on any frequency, <strong>listen</strong> to make sure nobody else is\nusing it. Raising power or checking SWR doesn&#39;t tell you that.</p>",
+      "status": "draft"
+    },
+    "B-002-004-002": {
+      "html": "<p>If you&#39;re extremely strong and perfectly readable, <strong>reduce your power to the\nminimum needed</strong>. You&#39;ll interfere less with other stations.</p>",
+      "status": "draft"
+    },
+    "B-002-004-003": {
+      "html": "<p>Tune up <strong>3 to 5 kHz away from the net frequency</strong>. Tuning on the net, or just\n1 kHz away, would interfere with it.</p>",
+      "status": "draft"
+    },
+    "B-002-004-004": {
+      "html": "<p>For long tests, use a <strong>dummy load</strong>. It absorbs your power so almost nothing\nis radiated and nobody hears your testing.</p>",
+      "status": "draft"
+    },
+    "B-002-004-005": {
+      "html": "<p>A dummy load lets you <strong>test or adjust your transceiver without causing\ninterference</strong>, because it takes in the power instead of radiating it.</p>",
+      "status": "draft"
+    },
+    "B-002-004-006": {
+      "html": "<p>As net control, <strong>ask the stations on the frequency if they&#39;ll move</strong>. If they\nwon&#39;t, take the net to a clear frequency. Nobody owns a frequency.</p>",
+      "status": "draft"
+    },
+    "B-002-004-007": {
+      "html": "<p>If a net is about to start where you&#39;re talking, <strong>move to another frequency\nas a courtesy</strong>. Nets are scheduled, and moving costs you little.</p>",
+      "status": "draft"
+    },
+    "B-002-004-008": {
+      "html": "<p>When interference builds up during a contact, <strong>move to another frequency</strong>.\nBeing there first doesn&#39;t give you any rights to it.</p>",
+      "status": "draft"
+    },
+    "B-002-004-009": {
+      "html": "<p>For SSB, leave about <strong>3 kHz</strong> from a contact in progress, which is roughly the\nwidth of a voice signal.</p>",
+      "status": "draft"
+    },
+    "B-002-004-010": {
+      "html": "<p>A band plan is a <strong>voluntary division of a band</strong> that keeps incompatible modes\napart. ISED&#39;s rules are separate.</p>",
+      "status": "draft"
+    },
+    "B-002-004-011": {
+      "html": "<p>The first thing to do is <strong>listen carefully</strong> so you don&#39;t interrupt a contact\nthat&#39;s already going on.</p>",
+      "status": "draft"
+    },
+    "B-002-005-001": {
+      "html": "<p>For a Morse CQ, send <strong>CQ three times, then DE, then your call sign three\ntimes</strong>. Endless CQs or a call sign sent only once are poor practice.</p>",
+      "status": "draft"
+    },
+    "B-002-005-002": {
+      "html": "<p>Answer a CQ with <strong>their call sign twice, DE, then your call sign twice</strong>. Save\nyour name, location and report for the contact itself.</p>",
+      "status": "draft"
+    },
+    "B-002-005-003": {
+      "html": "<p>Send CQ <strong>at a speed you can reliably receive</strong>, since a station answering\nusually matches your speed.</p>",
+      "status": "draft"
+    },
+    "B-002-005-004": {
+      "html": "<p>CQ means <strong>calling any station</strong>, a general call (ITU-R M.1172).</p>",
+      "status": "draft"
+    },
+    "B-002-005-005": {
+      "html": "<p>DE means <strong>from</strong>. It goes in front of your own call sign (ITU-R M.1172).</p>",
+      "status": "draft"
+    },
+    "B-002-005-006": {
+      "html": "<p>K is an <strong>invitation to transmit</strong>: any station may go ahead and reply\n(ITU-R M.1172).</p>",
+      "status": "draft"
+    },
+    "B-002-005-007": {
+      "html": "<p>DX means a <strong>distant station</strong>. &quot;Working DX&quot; means making long-distance\ncontacts.</p>",
+      "status": "draft"
+    },
+    "B-002-005-008": {
+      "html": "<p>73 means <strong>best regards</strong>, the usual friendly sign-off at the end of a contact.</p>",
+      "status": "draft"
+    },
+    "B-002-005-009": {
+      "html": "<p>With full break-in (QSK), <strong>you hear incoming signals in the gaps between your\nown dots and dashes</strong>, so the other station can break in at once.</p>",
+      "status": "draft"
+    },
+    "B-002-005-010": {
+      "html": "<p>CW signals are narrow, so leave about <strong>150 to 500 Hz</strong> from a contact in\nprogress.</p>",
+      "status": "draft"
+    },
+    "B-002-005-011": {
+      "html": "<p>R means <strong>received</strong>: all of the last transmission was copied (ITU-R M.1172).</p>",
+      "status": "draft"
+    },
+    "B-002-006-001": {
+      "html": "<p>An RST report describes <strong>how a signal is being received</strong>: its readability,\nstrength and tone at the receiving station.</p>",
+      "status": "draft"
+    },
+    "B-002-006-002": {
+      "html": "<p>RST stands for <strong>Readability, Strength (signal strength) and Tone</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-003": {
+      "html": "<p>&quot;5 7&quot; means <strong>perfectly readable (R5) and moderately strong (S7)</strong>. Voice\nreports have no tone digit.</p>",
+      "status": "draft"
+    },
+    "B-002-006-004": {
+      "html": "<p>&quot;3 3&quot; means <strong>readable with considerable difficulty (R3) and weak (S3)</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-005": {
+      "html": "<p>&quot;5 9 plus 20 dB&quot; means <strong>perfectly readable, with a signal 20 dB stronger than\nS9</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-006": {
+      "html": "<p>Report <strong>how the station&#39;s signal and audio sound through the repeater</strong>. The\nrepeater&#39;s own strength isn&#39;t what they asked about.</p>",
+      "status": "draft"
+    },
+    "B-002-006-007": {
+      "html": "<p>One S-unit is 6 dB, which is a power ratio of 4. Dropping from S9 to S8 means\n<strong>¼ of 100 W = 25 W</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-008": {
+      "html": "<p>Going up one S-unit (6 dB) takes <strong>4 times the power</strong>, because a 6 dB increase\nis a fourfold power increase.</p>",
+      "status": "draft"
+    },
+    "B-002-006-009": {
+      "html": "<p>RST 579 means <strong>perfectly readable (5), moderately strong (7) and perfect tone\n(9)</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-010": {
+      "html": "<p>RST 459 means <strong>quite readable (4), fair strength (5) and perfect tone (9)</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-006-011": {
+      "html": "<p>&quot;1 1&quot; means <strong>unreadable (R1) and barely perceptible (S1)</strong>, the lowest report\non both scales.</p>",
+      "status": "draft"
+    },
+    "B-002-007-001": {
+      "html": "<p>QRS means <strong>send more slowly</strong> (ITU-R M.1172). Use it when the other station\nis sending faster than you can copy.</p>",
+      "status": "draft"
+    },
+    "B-002-007-002": {
+      "html": "<p>QTH means <strong>my location is…</strong> As a question, QTH? asks where the other station\nis.</p>",
+      "status": "draft"
+    },
+    "B-002-007-003": {
+      "html": "<p>Send <strong>QRL?</strong> (&quot;are you busy?&quot;) to check whether a frequency is in use before\nyou transmit in CW.</p>",
+      "status": "draft"
+    },
+    "B-002-007-004": {
+      "html": "<p>QSY means <strong>change frequency</strong>, for example to move a contact off a calling\nfrequency.</p>",
+      "status": "draft"
+    },
+    "B-002-007-005": {
+      "html": "<p>QSB means <strong>your signals are fading</strong>, which happens as propagation changes.</p>",
+      "status": "draft"
+    },
+    "B-002-007-006": {
+      "html": "<p><strong>QRZ?</strong> asks &quot;who is calling me?&quot; Use it when you hear a call but didn&#39;t copy\nthe call sign.</p>",
+      "status": "draft"
+    },
+    "B-002-007-007": {
+      "html": "<p>QRM means <strong>interference from other stations</strong>, the man-made kind. Static is\nQRN.</p>",
+      "status": "draft"
+    },
+    "B-002-007-008": {
+      "html": "<p>QRN means <strong>troubled by static</strong>: natural noise such as lightning crashes.\nInterference from other stations is QRM.</p>",
+      "status": "draft"
+    },
+    "B-002-007-009": {
+      "html": "<p><strong>QRS</strong> asks the other station to send more slowly. QRM and QRN are about\ninterference and static.</p>",
+      "status": "draft"
+    },
+    "B-002-007-010": {
+      "html": "<p><strong>QRZ?</strong> is the question &quot;who is calling me?&quot; (ITU-R M.1172).</p>",
+      "status": "draft"
+    },
+    "B-002-007-011": {
+      "html": "<p><strong>QRX</strong> means &quot;I will call you again&quot;, often used to ask someone to stand by.</p>",
+      "status": "draft"
+    },
+    "B-002-008-001": {
+      "html": "<p>A distress call such as SOS or MAYDAY is for <strong>life-threatening distress\nsituations</strong>, at any time. There are no set times.</p>",
+      "status": "draft"
+    },
+    "B-002-008-002": {
+      "html": "<p>You need help but no life is at immediate risk, so the priority is <strong>urgent</strong>.\nDistress is for life-threatening situations.</p>",
+      "status": "draft"
+    },
+    "B-002-008-003": {
+      "html": "<p>On voice, the distress signal is <strong>MAYDAY</strong>, spoken three times (ITU Radio\nRegulations, Art. 32).</p>",
+      "status": "draft"
+    },
+    "B-002-008-004": {
+      "html": "<p>In Morse code, the distress signal is <strong>SOS</strong>. MAYDAY is the voice equivalent.</p>",
+      "status": "draft"
+    },
+    "B-002-008-005": {
+      "html": "<p>On a repeater, <strong>break in between transmissions and give your call sign and\nyour situation</strong>. That&#39;s quickest and gives others what they need to help.</p>",
+      "status": "draft"
+    },
+    "B-002-008-006": {
+      "html": "<p>Being able to run without commercial power lets you <strong>keep communicating\nduring a power outage</strong>, exactly when you may be needed most.</p>",
+      "status": "draft"
+    },
+    "B-002-008-007": {
+      "html": "<p>A hand-held is useless with a flat battery, so an <strong>adequate supply of charged\nbatteries</strong> is the key extra for emergency work.</p>",
+      "status": "draft"
+    },
+    "B-002-008-008": {
+      "html": "<p>A <strong>dipole or vertical</strong> is light, simple and quick to put up. That suits a\nportable emergency HF station better than a big beam or dish.</p>",
+      "status": "draft"
+    },
+    "B-002-008-009": {
+      "html": "<p><strong>Acknowledge the station in distress</strong> and find out where they are and what\nhelp they need. Distress traffic comes before any other contact.</p>",
+      "status": "draft"
+    },
+    "B-002-008-010": {
+      "html": "<p>Distress comes first, so a distress message takes priority over <strong>an emergency\nmessage</strong> and everything else.</p>",
+      "status": "draft"
+    },
+    "B-002-008-011": {
+      "html": "<p>If you can&#39;t help directly, <strong>contact the authorities and keep listening</strong> in\ncase your help is needed later.</p>",
+      "status": "draft"
+    },
+    "B-002-009-001": {
+      "html": "<p>A QSL card is <strong>written proof of a contact</strong> between two amateur stations. Any\npostcard from a ham doesn&#39;t count.</p>",
+      "status": "draft"
+    },
+    "B-002-009-002": {
+      "html": "<p>An azimuthal map is a <strong>projection centred on a chosen location</strong>, normally\nyour own station.</p>",
+      "status": "draft"
+    },
+    "B-002-009-003": {
+      "html": "<p>A grid square gives <strong>your location as a 4- or 6-character code</strong>. It&#39;s the\nusual exchange in VHF contests.</p>",
+      "status": "draft"
+    },
+    "B-002-009-004": {
+      "html": "<p>The long path goes the other way around the Earth, so it&#39;s <strong>180°</strong> from the\nshort-path heading.</p>",
+      "status": "draft"
+    },
+    "B-002-009-005": {
+      "html": "<p>Proof of a contact is a <strong>QSL card or an entry in a web-based logging system</strong>\nthat both stations confirm.</p>",
+      "status": "draft"
+    },
+    "B-002-009-006": {
+      "html": "<p>If the short path doesn&#39;t work, <strong>turn the antenna 180°</strong> and try the long\npath the other way around the globe.</p>",
+      "status": "draft"
+    },
+    "B-002-009-007": {
+      "html": "<p>This question asks which statement is <strong>wrong</strong>. A logbook is <strong>not</strong> a\nregulatory requirement in Canada. The other statements about its usefulness\nare true.</p>",
+      "status": "draft"
+    },
+    "B-002-009-008": {
+      "html": "<p>A map centred on your location shows <strong>the bearing to any place</strong>, which tells\nyou where to point a directional antenna.</p>",
+      "status": "draft"
+    },
+    "B-002-009-009": {
+      "html": "<p>UTC is measured from the prime meridian at <strong>Greenwich, United Kingdom</strong>.</p>",
+      "status": "draft"
+    },
+    "B-002-009-010": {
+      "html": "<p>At UTC−6, subtract 6 hours: 19:00 UTC − 6 h = 13:00, which is <strong>1 PM</strong> local\ntime on the same day.</p>",
+      "status": "draft"
+    },
+    "B-002-009-011": {
+      "html": "<p>CHU, WWV and WWVH have provided <strong>accurate time and frequency signals</strong>. Note\nthat CHU&#39;s shortwave broadcasts ended June 22, 2026 (NRC).</p>",
       "status": "draft"
     }
   }

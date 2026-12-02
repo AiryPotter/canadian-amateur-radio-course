@@ -18,7 +18,7 @@ here in the same push.
 | 6 | 2026-12-14 | 5 Content | B-001-002 … B-001-009 (8 topics, 64 q) | content validates; status `draft` | ✅ 2026-12-02 |
 | 7 | 2026-12-14 | 5 Content | B-001-010 … B-001-017 (8 topics, 78 q) | 〃 | ✅ 2026-12-02 |
 | 8 | 2026-12-21 | 5 Content | B-001-018 … B-001-025 (8 topics, 53 q) | 〃 | ✅ 2026-12-02 |
-| 9 | 2026-12-21 | 5 Content | B-002 all (9 topics, 99 q) | 〃 | ⏳ |
+| 9 | 2026-12-21 | 5 Content | B-002 all (9 topics, 99 q) | 〃 | ✅ 2026-12-02 |
 | 10 | 2026-12-28 | 5 Content | B-003-001 … B-003-008 (8 topics, 63 q) | 〃 | ⏳ |
 | 11 | 2026-12-28 | 5 Content | B-003-009 … B-003-015 (7 topics, 70 q) | 〃 | ⏳ |
 | 12 | 2027-01-04 | 5 Content | B-003-016 … B-003-021 (6 topics, 66 q) | 〃 | ⏳ |
