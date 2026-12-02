@@ -1,0 +1,44 @@
+# Push schedule
+
+One push = one work session = one coherent change on `main`.
+
+**Cadence:** about 2 sessions a week. Target weeks are planning aids, not
+deadlines.
+**Rule for every push:** run `npm run validate` and `npm run verify:data`
+(from Push 2 on), both green, before pushing. Then update the status column
+here in the same push.
+
+| # | Target week | Phase | Scope | Done when | Status |
+|---|---|---|---|---|---|
+| 1 | 2026-11-30 | 1 Foundation | Fork import, Canadian-only English edition, branding, licences, CLAUDE.md, docs, CI and Pages workflows | validate green; app shows Canadian Basic only | ✅ 2026-12-02 |
+| 2 | 2026-11-30 | 2 Exam fidelity | One question per topic rule, module breakdown, data manifest and verification, fresh ISED download compared | structure and manifest tests green in CI | ⏳ |
+| 3 | 2026-11-30 | 3 Content system | `content/` format, build and validation, lesson view and explanations in the app, guide, B-001-001 reference lesson | B-001-001 visible in the app; content checks in CI | ⏳ |
+| 4 | 2026-12-07 | 4 Paths | "Start here" with three paths; guided path (module map → lesson → topic quiz → complete) | guided path works end to end with tests | ⏳ |
+| 5 | 2026-12-07 | 4 Paths | Test-first: placement exam → weak-topic study plan; "missed questions" drill | plan generated from a stored attempt; tests | ⏳ |
+| 6 | 2026-12-14 | 5 Content | B-001-002 … B-001-009 (8 topics, 64 q) | content validates; status `draft` | ⏳ |
+| 7 | 2026-12-14 | 5 Content | B-001-010 … B-001-017 (8 topics, 78 q) | 〃 | ⏳ |
+| 8 | 2026-12-21 | 5 Content | B-001-018 … B-001-025 (8 topics, 53 q) | 〃 | ⏳ |
+| 9 | 2026-12-21 | 5 Content | B-002 all (9 topics, 99 q) | 〃 | ⏳ |
+| 10 | 2026-12-28 | 5 Content | B-003-001 … B-003-008 (8 topics, 63 q) | 〃 | ⏳ |
+| 11 | 2026-12-28 | 5 Content | B-003-009 … B-003-015 (7 topics, 70 q) | 〃 | ⏳ |
+| 12 | 2027-01-04 | 5 Content | B-003-016 … B-003-021 (6 topics, 66 q) | 〃 | ⏳ |
+| 13 | 2027-01-04 | 5 Content | B-004 all (6 topics, 63 q) | 〃 | ⏳ |
+| 14 | 2027-01-11 | 5 Content | B-005-001 … B-005-007 (7 topics, 77 q) | 〃 | ⏳ |
+| 15 | 2027-01-11 | 5 Content | B-005-008 … B-005-013 (6 topics, 65 q) | 〃 | ⏳ |
+| 16 | 2027-01-18 | 5 Content | B-006-001 … B-006-007 (7 topics, 76 q) | 〃 | ⏳ |
+| 17 | 2027-01-18 | 5 Content | B-006-008 … B-006-013 (6 topics, 64 q) | 〃 | ⏳ |
+| 18 | 2027-01-25 | 5 Content | B-007 all (8 topics, 87 q) | 〃 | ⏳ |
+| 19 | 2027-01-25 | 5 Content | B-008 all (5 topics, 55 q) | all 100 topics and 984 explanations present | ⏳ |
+| 20 | 2027-02-01 | 6 Fact-check | Independent review of B-001 … B-004 | findings fixed; reviewed items marked `reviewed` | ⏳ |
+| 21 | 2027-02-01 | 6 Fact-check | Independent review of B-005 … B-008 | 〃 | ⏳ |
+| 22 | 2027-02-08 | 7 Guides | Booking your exam (incl. virtual), field radios (FRS/GMRS vs amateur), after you pass | guides in `docs/guides/` and in the app | ⏳ |
+| 23 | 2027-02-08 | 7 Polish | ISED reference sheets, optional 2-h timer, seeded group exams, trim unused banks from offline download | tests; precache contains Canadian Basic only | ⏳ |
+| 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; tag pushed | ⏳ |
+| 25 | 2027-02-15 | 8 Release | Final compliance review; **`v1.0.0`** | checklist in LEGAL_AND_LICENSING.md satisfied; tag pushed | ⏳ |
+
+## Session checklist (for whoever runs a push)
+
+1. Read `CLAUDE.md`, then the row for the next ⏳ push.
+2. Do **only** that push's scope.
+3. `npm run validate` and `npm run verify:data`, both green.
+4. Mark the row ✅ with the date and commit, then push to `main`.

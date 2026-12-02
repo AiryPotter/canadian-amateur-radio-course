@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Open Source Canadian Amateur's Radio Operator Guild</title>
+  <!-- Original mark: a lattice antenna mast radiating signal arcs.
+       Drawn for this project; released under the repository's MIT licence. -->
+  <rect width="512" height="512" rx="96" fill="#173847"/>
+  <g fill="none" stroke-linecap="round">
+    <!-- signal arcs, left and right -->
+    <g stroke="#F58A6A" stroke-width="22">
+      <path d="M196 132 a84 84 0 0 0 0 112"/>
+      <path d="M316 132 a84 84 0 0 1 0 112"/>
+    </g>
+    <g stroke="#97A28A" stroke-width="22">
+      <path d="M150 96 a140 140 0 0 0 0 184"/>
+      <path d="M362 96 a140 140 0 0 1 0 184"/>
+    </g>
+    <!-- mast -->
+    <g stroke="#F4EFE5" stroke-width="20" stroke-linejoin="round">
+      <path d="M256 188 L196 420 M256 188 L316 420"/>
+      <path d="M222 318 L290 318 M210 366 L302 366 M236 266 L276 266"/>
+      <path d="M232 280 L302 366 M280 280 L210 366"/>
+    </g>
+  </g>
+  <circle cx="256" cy="188" r="26" fill="#F58A6A"/>
+</svg>

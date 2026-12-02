@@ -1,6 +1,6 @@
 node_modules/
 dist/
-deploy/package/
+docs/upstream/deploy/package/
 .env
 .env.*
 .worktrees/

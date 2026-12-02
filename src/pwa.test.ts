@@ -12,7 +12,7 @@ import { resolve } from 'node:path';
  *  - every figure EMITTED INTO DIST is precached (today only the shipped
  *    banks' figures are emitted; the parked banks' figures are not even
  *    copied, so the precache stays lean).
- *  - offline navigations to any /trainer/ subpath fall back to the app shell
+ *  - offline navigations to any subpath of the app fall back to the app shell
  *    (navigateFallback).
  *  - nothing precached may exceed the 2 MiB per-asset cap set in
  *    vite.config.ts (maximumFileSizeToCacheInBytes).
@@ -38,11 +38,12 @@ describe('pwa precache manifest (after build)', () => {
     expect(existsSync(resolve(dist, 'manifest.webmanifest'))).toBe(true);
   });
 
-  it('manifest.webmanifest has the Tartanleaf identity', () => {
+  it('manifest.webmanifest has the Guild edition identity (GitHub Pages base path)', () => {
     const m = JSON.parse(readFileSync(resolve(dist, 'manifest.webmanifest'), 'utf8'));
-    expect(m.name).toBe('Tartanleaf Ham Exam Trainer');
-    expect(m.start_url).toBe('/trainer/');
-    expect(m.scope).toBe('/trainer/');
+    expect(m.name).toBe('Canadian Amateur Radio Course');
+    expect(m.start_url).toBe('/canadian-amateur-radio-course/');
+    expect(m.scope).toBe('/canadian-amateur-radio-course/');
+    expect(m.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBe(true);
     expect(m.theme_color.toLowerCase()).toBe('#2f5e5b');
     expect(m.display).toBe('standalone');
   });
@@ -90,7 +91,7 @@ describe('pwa precache manifest (after build)', () => {
   it('offline navigations fall back to the app shell (navigateFallback)', () => {
     const sw = swText();
     // the SW registers a NavigationRoute bound to index.html —
-    // any /trainer/ subpath falls back to the app shell offline.
+    // any subpath of the app falls back to the app shell offline.
     expect(sw).toContain('registerRoute');
     expect(sw).toMatch(/NavigationRoute\(/);
     expect(sw).toMatch(/createHandlerBoundToURL\("index\.html"\)/);
@@ -120,7 +121,7 @@ describe('pwa icons (installability)', () => {
     const html = readFileSync(resolve(dist, 'index.html'), 'utf8');
     const link = html.match(/<link\s+rel="apple-touch-icon"\s+href="([^"]+)"\s*\/?>/);
     expect(link, 'apple-touch-icon link present in the built head').not.toBeNull();
-    expect(link![1]).toBe('/trainer/pwa-192.png');
+    expect(link![1]).toBe('/canadian-amateur-radio-course/pwa-192.png');
     expect(existsSync(resolve(dist, 'pwa-192.png'))).toBe(true);
   });
 });

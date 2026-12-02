@@ -2,26 +2,30 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// GitHub Pages serves this project at /<repo>/. Override with BASE_PATH for
+// another host (e.g. BASE_PATH=/ for a custom domain root).
+const base = process.env.BASE_PATH ?? '/canadian-amateur-radio-course/';
+
 export default defineConfig({
-  base: '/trainer/',
+  base,
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico'],
       manifest: {
-        name: 'Tartanleaf Ham Exam Trainer',
-        short_name: 'Ham Trainer',
+        name: 'Canadian Amateur Radio Course',
+        short_name: 'Ham Course CA',
         description:
-          'Offline-first study trainer for US and Canadian amateur radio license exams, by Tartanleaf.',
-        start_url: '/trainer/',
-        scope: '/trainer/',
+          "Free, offline study course for the ISED Amateur Radio Operator Certificate (Basic Qualification) — Open Source Canadian Amateur's Radio Operator Guild.",
+        start_url: base,
+        scope: base,
         display: 'standalone',
         background_color: '#F4EFE5',
         theme_color: '#2F5E5B',
         icons: [
           { src: 'pwa-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          { src: 'pwa-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
       workbox: {
@@ -31,7 +35,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,jpg,png,svg,woff2}'],
         // Guard against a stray oversized asset ballooning the precache.
         maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
-        // Offline navigations to any /trainer/ subpath fall back to the shell.
+        // Offline navigations to any subpath of the app fall back to the shell.
         navigateFallback: 'index.html',
       },
     }),

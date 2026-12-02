@@ -96,11 +96,17 @@ const en = {
   'toast.newVersion': 'New version ready — a quick reload picks it up.',
   'toast.reload': 'Reload',
   'us.englishNote': 'US exams are offered in English only — their questions stay in English here.',
+  'footer.aria': 'About this course',
+  'footer.mission': 'A free, open-source course and study app for the ISED Amateur Radio Operator Certificate — Basic Qualification. Not affiliated with ISED.',
+  'footer.questions': 'Exam questions: {{title}}, {{author}}.',
+  'footer.code': 'Built on the {{upstream}} (MIT licence).',
+  'footer.source': 'Source code and course content on GitHub',
 } satisfies Record<string, string | Fn>;
 
 type Dict = typeof en;
 
-const fr: Dict = {
+/** Upstream's French dictionary. Keys added after the fork fall back to English. */
+const fr: Partial<Dict> = {
   'tab.practice': 'Pratique',
   'tab.review': 'Révision',
   'tab.exam': 'Examen',
@@ -180,7 +186,7 @@ const fr: Dict = {
   'us.englishNote': 'Les examens américains se donnent en anglais seulement — leurs questions restent en anglais ici.',
 };
 
-const dicts: Record<Lang, Dict> = { en, fr };
+const dicts: Record<Lang, Partial<Dict>> = { en, fr };
 
 let current: Lang = 'en';
 
@@ -202,7 +208,23 @@ export function getLang(): Lang {
   return current;
 }
 
+/**
+ * Edition lock: an edition that ships a single interface language pins it at
+ * startup (src/main.ts). While locked, setLang is a no-op and the stored or
+ * browser-language preference is ignored. Unlocked by default, so the
+ * upstream bilingual behaviour (and its tests) is unchanged.
+ */
+let locked: Lang | null = null;
+export function lockLanguage(lang: Lang): void {
+  locked = lang;
+  current = lang;
+}
+export function isLanguageLocked(): boolean {
+  return locked !== null;
+}
+
 export function setLang(lang: Lang): void {
+  if (locked !== null) return;
   if (lang === current) return;
   current = lang;
   try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* non-fatal */ }
@@ -224,7 +246,7 @@ function interp(tpl: string, vars?: Record<string, string | number>): string {
 
 /** The translated string for this app's current language, interpolated. */
 export function t(key: keyof Dict, vars?: Record<string, string | number>): string {
-  return interp(dicts[current][key], vars);
+  return interp(dicts[current][key] ?? en[key], vars);
 }
 
 declare global {

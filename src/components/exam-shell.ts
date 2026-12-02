@@ -1,6 +1,7 @@
 import { LitElement, html, css } from 'lit';
-import { customElement, state } from 'lit/decorators.js';
-import logoUrl from '../assets/logo.jpg';
+import { customElement, property, state } from 'lit/decorators.js';
+import logoUrl from '../assets/guild-logo.svg';
+import { APP_IDENTITY } from '../data/app-config.js';
 import {
   BANKS,
   bankBlock,
@@ -20,10 +21,10 @@ import { initialThemeMode, cycleThemeMode } from '../lib/theme.js';
 import { ProgressStore } from '../lib/progress.js';
 import { nextSchedule } from '../lib/sm2.js';
 import { contentIdentityFromQuestion } from '../lib/ident.js';
-import { getLang, onLangChange, setLang, t, type Lang } from '../lib/i18n.js';
+import { getLang, isLanguageLocked, onLangChange, setLang, t, type Lang } from '../lib/i18n.js';
 import './question-card.js';
 import './chapter-list.js';
-import './book-cta.js';
+import './site-footer.js';
 import './review-session.js';
 import './exam-session.js';
 import './install-dialog.js';
@@ -52,6 +53,12 @@ const bankData: Partial<Record<BankDefinition['id'], ExamQuestion[]>> = {
 @customElement('exam-shell')
 export class ExamShell extends LitElement {
   progress = new ProgressStore();
+  /**
+   * The banks this shell offers. Defaults to the full upstream registry; the
+   * edition entry point (src/main.ts) passes APP_BANKS (Canadian Basic only).
+   * With a single bank the chooser is not rendered.
+   */
+  @property({ attribute: false }) banks: BankDefinition[] = BANKS;
   @state() bank: BankDefinition = BANKS[0]!;
   @state() tab: Tab = 'practice';
   @state() view: View = { kind: 'practice-pick' };
@@ -110,9 +117,18 @@ export class ExamShell extends LitElement {
     } catch {
       return; // settings store inaccessible: default bank, untouched
     }
-    const pick = BANKS.find(b => b.id === stored);
+    const pick = this.banks.find(b => b.id === stored);
     if (pick && !this.bankTouched) {
       this.bank = pick;
+    }
+  }
+
+  protected willUpdate(changed: Map<string, unknown>): void {
+    super.willUpdate(changed);
+    // the offered banks changed (the edition entry point narrows them): keep
+    // the current bank only if it is still offered
+    if (changed.has('banks') && this.banks.length && !this.banks.includes(this.bank)) {
+      this.bank = this.banks[0]!;
     }
   }
 
@@ -214,6 +230,8 @@ export class ExamShell extends LitElement {
       border-radius: 8px;
     }
 
+    .brand-text { margin-right: auto; }
+
     .brand-name {
       font-size: 18px;
       font-weight: 700;
@@ -240,7 +258,6 @@ export class ExamShell extends LitElement {
     .mode-btn:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
 
     .bank-chooser {
-      margin-left: auto;
       background: var(--tl-chrome-bg, #255665);
       color: var(--tl-cream, #f4efe5);
       border: 1px solid rgba(244, 239, 229, 0.3);
@@ -344,9 +361,6 @@ export class ExamShell extends LitElement {
       border: 1px solid var(--tl-border, #e5e0d5);
     }
 
-    book-cta {
-      margin-top: 14px;
-    }
 
     .lang-note {
       font-size: 12.5px;
@@ -364,9 +378,9 @@ export class ExamShell extends LitElement {
     const mode = this.display;
     return html`
       <div class="brandbar">
-        <img class="brand-logo" src="${logoUrl}" alt="Tartanleaf">
-        <div>
-          <div class="brand-name">Tartanleaf Ham Exam Trainer</div>
+        <img class="brand-logo" src="${logoUrl}" alt="${APP_IDENTITY.guild}">
+        <div class="brand-text">
+          <div class="brand-name">${APP_IDENTITY.name}</div>
           <div class="brand-sub">${mode.subtitle}</div>
         </div>
         <button
@@ -379,12 +393,12 @@ export class ExamShell extends LitElement {
           aria-label="Install this app — instructions per device"
           @click="${() => this.renderRoot.querySelector('install-dialog')?.show()}"
         >${t('install.button')}</button>
-        <select
+        ${this.banks.length > 1 ? html`<select
           class="bank-chooser"
           aria-label="${t('a11y.bank')}"
           .value="${this.bank.id}"
           @change="${(e: Event) => {
-            const pick = BANKS.find(b => b.id === (e.target as HTMLSelectElement).value) ?? BANKS[0]!;
+            const pick = this.banks.find(b => b.id === (e.target as HTMLSelectElement).value) ?? this.banks[0]!;
             this.bankTouched = true;
             this.bank = pick;
             this.view = { kind: 'practice-pick' };
@@ -393,13 +407,13 @@ export class ExamShell extends LitElement {
             });
           }}"
         >
-          ${BANKS.map(b => html`<option value="${b.id}">${b.titleFr && this.uiLang === 'fr' ? b.titleFr : b.title}</option>`)}
-        </select>
-        <button
+          ${this.banks.map(b => html`<option value="${b.id}">${b.titleFr && this.uiLang === 'fr' ? b.titleFr : b.title}</option>`)}
+        </select>` : ''}
+        ${isLanguageLocked() ? '' : html`<button
           class="mode-btn lang-btn"
           aria-label="Switch between English and French"
           @click="${() => setLang(this.uiLang === 'fr' ? 'en' : 'fr')}"
-        >${this.uiLang === 'fr' ? 'EN' : 'FR'}</button>
+        >${this.uiLang === 'fr' ? 'EN' : 'FR'}</button>`}
       </div>
       <div class="tabs" role="tablist" aria-label="${t('a11y.modes')}">
         ${(['practice', 'review', 'exam'] as const).map(tab => html`
@@ -428,10 +442,7 @@ export class ExamShell extends LitElement {
           ></exam-session>
         `}
       </div>
-      <book-cta
-        .bookHref="${mode.bookCta.href}"
-        .bookLabel="${mode.bookCta.label}"
-      ></book-cta>
+      <site-footer></site-footer>
       <install-dialog></install-dialog>
       <update-toast></update-toast>
     `;

@@ -1,6 +1,6 @@
 // Parse the ISED (Canada) semicolon-delimited question banks into normalized rows.
 //
-// Legal framing (see docs/specs + data/raw/SOURCES.md): the CA bank text ships
+// Legal framing (see docs/upstream/specs + data/raw/SOURCES.md): the CA bank text ships
 // VERBATIM (Crown copyright permits unaltered reproduction with attribution).
 // This parser therefore never rewrites a string — it only splits on the ';'
 // delimiter and stores the raw fields byte-for-byte. The only normalization is

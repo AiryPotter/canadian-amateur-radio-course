@@ -1,26 +1,39 @@
-NOTICE — Tartanleaf Ham Exam Trainer
-====================================
+NOTICE — Canadian Amateur Radio Course
+(Open Source Canadian Amateur's Radio Operator Guild)
+=====================================================
 
-This product (the application code in this repository) is licensed under the
-MIT License; see the LICENSE file.
+This repository has three layers with different terms. See
+LEGAL_AND_LICENSING.md for the full explanation.
 
-Question-pool data bundled under `data/` is covered by separate terms:
+1. Application code and configuration: MIT licence (see LICENSE).
+   This project is built on the Tartanleaf Ham Exam Trainer,
+   Copyright (c) 2026 Tartanleaf, MIT licence:
+   https://github.com/gregweir/HamExamTrainer
+   Its full commit history is preserved in this repository.
 
-US pools (Technician 2026-2030, General 2023-2027, Amateur Extra 2024-2028)
-  - Question text and figures originate from the NCVEC (National Conference of
-    Volunteer Examiner Coordinators) question pools, which are in the public
-    domain.
-  - The packaged JSON plus figure files are used from
-    https://github.com/russolsen/ham_radio_question_pool, which is licensed
-    under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
-    The pool content itself remains NCVEC public domain.
+2. Course content (content/ and docs/guides/): CC BY 4.0
+   (see LICENSE-CONTENT.md).
 
-Canadian pools (ISED Basic 984-question bank, re-based 2025-07-15; ISED
-Advanced bank)
-  - Subject to Crown copyright. Shipped verbatim, without alteration, as
-    downloaded from https://apc-cap.ic.gc.ca/datafiles/amat_basic_quest.zip
-    and https://apc-cap.ic.gc.ca/datafiles/amat_adv_quest.zip.
-    Source: Innovation, Science and Economic Development Canada (ISED),
-    Amateur Radio question banks.
+3. Exam question banks: not covered by 1 or 2.
 
-See `data/raw/SOURCES.md` for the full source list and fetch dates.
+Canadian banks (ISED)
+  - "Basic Qualification Question Bank for Amateur Radio Operator Certificate
+    Examinations" and the Advanced Qualification question bank.
+    Author organization: Innovation, Science and Economic Development Canada
+    (ISED). Crown copyright.
+  - Reproduced verbatim, without alteration, as downloaded from
+    https://apc-cap.ic.gc.ca/datafiles/amat_basic_quest.zip and
+    https://apc-cap.ic.gc.ca/datafiles/amat_adv_quest.zip
+    (fetch dates in data/raw/SOURCES.md).
+  - This is a copy of an official work that is published by the Government
+    of Canada. It has not been produced in affiliation with, or with the
+    endorsement of, the Government of Canada.
+  - ISED's terms allow free, non-commercial reproduction of the unaltered
+    work with this attribution. Commercial distribution, and any revision,
+    adaptation or translation of the work, need ISED's written permission.
+
+US pools (NCVEC), carried in the codebase from upstream but not shown in
+this edition's app
+  - Question text and figures originate from the NCVEC question pools, which
+    are in the public domain. Packaged JSON and figures come from
+    https://github.com/russolsen/ham_radio_question_pool (Apache License 2.0).

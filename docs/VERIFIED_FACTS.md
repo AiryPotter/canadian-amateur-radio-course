@@ -1,0 +1,101 @@
+# Verified facts
+
+_Checked 2026-12-02 against official ISED sources and ISED's own data file.
+Re-check before every release. If anything else in this repository (including
+the original Gemini/Copilot planning documents) disagrees with this page, this
+page wins until a newer official source says otherwise. Update the date when
+you re-verify._
+
+## The Basic exam
+
+| Fact | Value | Source |
+|---|---|---|
+| Question bank in force | effective **2025-07-15** (released 2025-01-27) | ISED Amateur Radio Exam Generator page; RAC news |
+| Later edition | a PDF edition dated **2025-08-26** exists | ISED question bank PDF |
+| Exam length | **100 questions**, **one drawn from each of 100 topics** | RIC-3 §5.1 |
+| Pass mark | **70%** | RIC-3 §5.1 |
+| Honours | **80% or more** overall; **no per-module minimum** | RIC-3 §5.1 |
+| Time limit | **none set**; most candidates finish within ~1 hour, normally ≤ 2 hours | RIC-3 §5.4 |
+| Reference sheets | ISED publishes a **labelled** formula and block-diagram set for study, and an identical **unlabelled** set usable **during** the exam | ISED Amateur Radio Exam Generator page |
+| Virtual exams | formalized in RIC-1 Issue 8 (May 2025) | ISED Accredited examiners page |
+| RIC-3 | Issue 5, March 2022 (the 2025-07-15 date is the bank's, not RIC-3's) | ISED documents list |
+
+## Questions per module
+
+The topic count per module **is** the number of questions per module on every
+exam.
+
+| Module | Official title (RIC-3 syllabus) | On each exam (= topics) | In the bank |
+|---|---|---|---|
+| B-001 | Regulations and Policies | 25 | 199 |
+| B-002 | Operating and Procedures | 9 | 99 |
+| B-003 | Station Assembly, Practice and Safety | 21 | 199 |
+| B-004 | Circuit Components | 6 | 63 |
+| B-005 | Basic Electronics and Theory | 13 | 142 |
+| B-006 | Feedlines and Antenna Systems | 13 | 140 |
+| B-007 | Radio Wave Propagation | 8 | 87 |
+| B-008 | Interference and Suppression | 5 | 55 |
+| **Total** | | **100** | **984** |
+
+Counted from ISED's `amat_basic_quest_delim.txt` (984 rows, every row with 11
+fields and full French text). The count matches the RIC-3 syllabus.
+
+## The official data file
+
+- URL: `https://apc-cap.ic.gc.ca/datafiles/amat_basic_quest.zip` contains
+  `amat_basic_quest_delim.txt`.
+- **Semicolon-delimited**, UTF-8, CRLF line endings, one header row,
+  **11 fields**: `question_id; question_english; correct_answer_english;
+  incorrect_answer_1..3_english; question_french; correct_answer_french;
+  incorrect_answer_1..3_french`.
+- **The correct answer is always field 3.** There is no A–D key, so the app
+  shuffles the answers. `scripts/parse-ca.ts` uses a deterministic,
+  ID-seeded order.
+
+## Privileges (RIC-3 Issue 5, §4.5)
+
+- **Basic:** all amateur bands **above 30 MHz**; **250 W DC input**; may
+  assemble only **commercially available transmitter kits of professional
+  design** (no home-made transmitters); may reprogram radios but not modify
+  their circuits.
+- **Basic with Honours:** adds all bands **below 30 MHz** (HF). Nothing else.
+- **Advanced:** **1000 W DC input**; may build and modify transmitters, set up
+  repeaters and club stations, and remotely control stations.
+- **Morse code:** all bands, when held with Basic.
+
+## Licensing of the bank
+
+See [LEGAL_AND_LICENSING.md](../LEGAL_AND_LICENSING.md). In short:
+non-commercial, unaltered, attributed copies are allowed. Commercial
+distribution and any revision, adaptation or translation need ISED's written
+permission. We found no evidence that the bank is under the Open Government
+Licence.
+
+## Corrections to the original planning documents
+
+| The plans said | Verified |
+|---|---|
+| Exam split 18/13/7/7/18/14/11/12 | **25/9/21/6/13/13/8/5** |
+| Pipe-delimited file with an A–D answer key | Semicolon-delimited, EN+FR, correct answer first |
+| 120-minute hard timer | No official limit |
+| Honours lets you build homebrew transmitters | Advanced only |
+| Bank is under the Open Government Licence | ISED non-commercial terms |
+| "RIC-3 July 15, 2025 revision" | RIC-3 is Issue 5 (2022); 2025-07-15 is the bank date |
+| Per-module honours minimums | Honours = 80% overall |
+| "QUEREDO" emergency term | Not a procedure word (MAYDAY / PAN PAN / SÉCURITÉ) |
+| React + Zustand stack | This repository builds on the Tartanleaf trainer: Lit + TypeScript + Vite + idb |
+
+## Notes from the code audit (2026-12-02)
+
+- Upstream's mock-exam sampler allocates questions in proportion to topic
+  size. For the current bank this happens to give exactly one question per
+  topic (0 topics skipped or doubled in 200 seeded exams). Phase 2 makes
+  "one per topic" an explicit rule with tests, so a future bank revision with
+  uneven topic sizes cannot break it.
+
+## Sources
+
+- ISED Amateur Radio Exam Generator: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator
+- RIC-3, Information on the Amateur Radio Service: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service
+- ISED copyright terms: https://ised-isde.canada.ca/site/ised/en/node/44
+- ISED downloads (question banks, examiner list): https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/node/5

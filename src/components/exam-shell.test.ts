@@ -10,7 +10,7 @@ describe('exam-shell', () => {
     const el = await fixture<ExamShell>(html`<exam-shell></exam-shell>`);
     await el.updateComplete;
     const text = el.shadowRoot!.textContent!;
-    expect(text).toContain('Tartanleaf Ham Exam Trainer');
+    expect(text).toContain('Canadian Amateur Radio Course');
     const options = [...el.shadowRoot!.querySelectorAll('select.bank-chooser option')] as HTMLOptionElement[];
     expect(options.map(o => o.value)).toEqual(expect.arrayContaining(['us-tech', 'ca-basic']));
     expect(el.shadowRoot!.querySelector('img.brand-logo')).not.toBeNull();
@@ -96,12 +96,12 @@ describe('exam-shell', () => {
     });
   });
 
-  it('Practice tab lists the bank sections (chapter list); book CTA links present', async () => {
+  it('Practice tab lists the bank sections (chapter list); the edition footer is present', async () => {
     const el = await fixture<ExamShell>(html`<exam-shell></exam-shell>`);
     await el.updateComplete;
     const cl = await waitForChapterList(el);
     expect(cl).not.toBeNull();
-    expect(el.shadowRoot!.querySelector('book-cta')).not.toBeNull();
+    expect(el.shadowRoot!.querySelector('site-footer')).not.toBeNull();
   });
 
   it('starting a section shows the question card with that bank+section’s first question', async () => {

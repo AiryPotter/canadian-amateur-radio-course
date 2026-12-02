@@ -1,17 +1,17 @@
 {
-  "name": "tartanleaf-ham-exam-trainer",
-  "version": "0.1.0",
+  "name": "canadian-amateur-radio-course",
+  "version": "0.2.0",
   "private": true,
-  "description": "Offline-first FOSS study trainer for US and Canadian amateur radio license exams. Part of the Tartanleaf RadioBook series.",
+  "description": "Open Source Canadian Amateur's Radio Operator Guild: free, open course and offline study app for the ISED Amateur Radio Operator Certificate (Basic Qualification). Built on the MIT-licensed Tartanleaf Ham Exam Trainer.",
   "type": "module",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/gregweir/HamExamTrainer"
+    "url": "https://github.com/AiryPotter/canadian-amateur-radio-course"
   },
-  "homepage": "https://radiobook.ca/trainer/",
+  "homepage": "https://airypotter.github.io/canadian-amateur-radio-course/",
   "bugs": {
-    "url": "https://github.com/gregweir/HamExamTrainer/issues"
+    "url": "https://github.com/AiryPotter/canadian-amateur-radio-course/issues"
   },
   "scripts": {
     "dev": "vite",

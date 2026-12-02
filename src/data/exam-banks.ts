@@ -1,7 +1,7 @@
 // Bank registry — the single place every UI/progress task imports bank data from.
 //
 // The normalized question schema below is pinned by the design spec
-// (docs/specs/2026-11-05-tartanleaf-ham-exam-trainer-design.md) and is produced
+// (docs/upstream/specs/2026-11-05-tartanleaf-ham-exam-trainer-design.md) and is produced
 // byte-for-byte by scripts/parse-us.ts and scripts/parse-ca.ts.
 
 import caAdvancedData from './banks/ca-advanced.json';
