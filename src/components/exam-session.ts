@@ -19,6 +19,8 @@ import { topicTitle } from '../lib/learning-paths.js';
 import { TIME_LIMIT_MS, codeToSeed, formatClock, isValidCode, normalizeCode, randomCode, remainingMs } from '../lib/exam-options.js';
 import { REFERENCE_SHEETS } from '../data/reference-sheets.js';
 import './question-card.js';
+import './paper-print.js';
+import type { PrintKind } from './paper-print.js';
 
 /** Bank questions by id (the shipped v1 banks; parked banks resolve empty). */
 const bankQuestions: Partial<Record<BankDefinition['id'], ExamQuestion[]>> = {
@@ -64,6 +66,10 @@ export class ExamSession extends LitElement {
   @state() private uiLang: Lang = getLang();
   /** Group-exam code typed on the intro screen (optional). */
   @state() codeInput = '';
+  /** Instructor print view (paper or answer key) for codeInput, or null. */
+  @state() printing: PrintKind | null = null;
+  /** Keeps the instructor panel open when returning from the print view. */
+  private instructorOpen = false;
   /** Opt-in practice timer (2-hour cap; ISED sets no official limit). */
   @state() timed = false;
   @state() private now = Date.now();
@@ -127,6 +133,10 @@ export class ExamSession extends LitElement {
     }
 
     question-card { margin-bottom: 12px; }
+    details.instructor { margin-top: 14px; }
+    details.instructor summary { cursor: pointer; }
+    details.instructor button { margin: 4px 8px 0 0; font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 8px; cursor: pointer; border: 1px solid var(--tl-border, #e5e0d5); background: var(--tl-card-bg, #fff); color: var(--tl-text, #173847); }
+    details.instructor button:focus-visible, details.instructor summary:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
 
     .verdict {
       text-align: center;
@@ -567,6 +577,7 @@ export class ExamSession extends LitElement {
   protected render() {
     if (!this.bank) return nothing;
     if (this.submitted && this.session) return this.renderVerdict();
+    if (!this.started && this.printing) return this.renderPrint(this.printing);
     if (!this.started) {
       const honours = this.bank.honoursPercent ?? null;
       return html`
@@ -597,6 +608,12 @@ export class ExamSession extends LitElement {
             </label>
           </div>
           <button class="primary" @click="${() => void this.startExam()}">${t('exam.start')}</button>
+          <details class="instructor" ?open="${this.instructorOpen}" @toggle="${(e: Event) => { this.instructorOpen = (e.target as HTMLDetailsElement).open; }}">
+            <summary>${t('exam.instructor')}</summary>
+            <p class="hint">${t('exam.instructorHint')}</p>
+            <button class="print-paper" @click="${() => this.openPrint('paper')}">${t('exam.printPaper')}</button>
+            <button class="print-key" @click="${() => this.openPrint('key')}">${t('exam.printKey')}</button>
+          </details>
           ${this.bank.id === 'ca-basic' ? html`
             <p class="refs">
               ${t('exam.refsLead')}
@@ -621,6 +638,29 @@ export class ExamSession extends LitElement {
       `;
     }
     return this.renderRunning();
+  }
+
+  /** Questions for a code: exactly what startExam() stores for that code. */
+  static paperFor(bank: BankDefinition, code: string): ExamQuestion[] {
+    return ExamSession.sampleQuestions(bank, codeToSeed(code));
+  }
+
+  private openPrint(kind: PrintKind): void {
+    if (!isValidCode(this.codeInput)) this.codeInput = randomCode();
+    this.instructorOpen = true;
+    this.printing = kind;
+  }
+
+  private renderPrint(kind: PrintKind) {
+    const bank = this.bank!;
+    return html`<paper-print
+      .questions="${ExamSession.paperFor(bank, this.codeInput)}"
+      .code="${this.codeInput}"
+      .kind="${kind}"
+      .bankTitle="${this.bankDisplay.title}"
+      .passPercent="${bank.passPercent}"
+      @close="${() => { this.printing = null; }}"
+    ></paper-print>`;
   }
 
   private renderRunning() {

@@ -330,6 +330,11 @@ export class ExamShell extends LitElement {
       box-shadow: inset 0 -3px 0 var(--tl-tab-active-line, #2f5e5b);
     }
 
+    @media print {
+      .brandbar, .tabs { display: none !important; }
+      .content { max-width: none; padding: 0; }
+    }
+
     .content {
       max-width: 780px;
       margin: 0 auto;

@@ -29,8 +29,15 @@ questions, at no cost and with no account.
   which adds HF (below 30 MHz).
 - **Topic practice** with instant feedback, and **spaced review** that brings
   back the questions you miss.
-- **Plain-language lessons and explanations** for every topic _(in
-  progress: 1 of 100 topics written; see [content/](content/))_.
+- **Plain-language lessons and explanations** for all 100 topics and all
+  984 questions, fact-checked against official sources (see
+  [content/](content/)).
+- **For study groups and instructors:** a 6-character group code gives
+  everyone the same practice paper, and an instructor can print that paper
+  and its answer key straight from the Exam tab. Practice papers are not
+  official ISED exams.
+- **Practical guides:** booking your exam, field radios, and what to do
+  after you pass. ISED's two reference sheets are included.
 - **Three ways to study:** a guided course, question-first drilling (with a
   "missed questions" drill), or test-first with a personal study plan.
 - **Works offline** and installs on phones and computers.
