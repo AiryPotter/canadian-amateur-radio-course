@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { CA_BASIC, type ExamQuestion } from '../exam-banks.js';
 import { COURSE, attachCourseContent, lessonFor } from '../course-content.js';
-import { buildContent, compileTopic, serialize, OUTPUT_PATH } from '../../../scripts/build-content.js';
+import { buildContent, compileGuide, compileTopic, serialize, OUTPUT_PATH } from '../../../scripts/build-content.js';
 
 const bank = CA_BASIC as unknown as ExamQuestion[];
 const FILE = 'content/basic/B-001/B-001-001.md';
@@ -60,6 +60,16 @@ describe('content compiler rules', () => {
       .toContain('copies the official text of question B-001-001-001');
     const nine = words.slice(0, 9).join(' ').toLowerCase();
     expect(compileTopic(FILE, topicFile({ extra: `As we saw, ${nine} matters.\n` }), bank).errors).toEqual([]);
+  });
+
+  it('compiles a guide and rejects one without a checked date or sources', () => {
+    const good = `---\nid: sample\ntitle: Sample\norder: 1\nsummary: A sample guide.\nchecked: 2026-12-03\nsources:\n  - label: ISED\n    url: https://ised-isde.canada.ca/\n---\n\n${'Plain words about the exam. '.repeat(20)}\n`;
+    const ok = compileGuide('docs/guides/sample.md', good);
+    expect(ok.errors).toEqual([]);
+    expect(ok.guide?.checked).toBe('2026-12-03');
+    const bad = compileGuide('docs/guides/sample.md', good.replace('checked: 2026-12-03\n', '').replace(/sources:[\s\S]*?---/, '---'));
+    expect(bad.errors.join()).toContain('checked');
+    expect(bad.errors.join()).toContain('source');
   });
 
   it('checks file name, folder, status and sources', () => {

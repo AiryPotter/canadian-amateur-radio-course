@@ -19,11 +19,11 @@ const q = (el: Element, sel: string) => el.shadowRoot!.querySelector(sel) as HTM
 async function settle(el: ExamShell) { await new Promise(r => setTimeout(r, 15)); await el.updateComplete; }
 
 describe('edition: Start here and the guided course', () => {
-  it('opens on "Start here" with the three paths and five tabs', async () => {
+  it('opens on "Start here" with the three paths and six tabs', async () => {
     const el = await shell();
     expect(el.tab).toBe('start');
     const tabs = [...el.shadowRoot!.querySelectorAll('button.tab')].map(b => b.getAttribute('data-tab'));
-    expect(tabs).toEqual(['start', 'course', 'practice', 'review', 'exam']);
+    expect(tabs).toEqual(['start', 'course', 'practice', 'review', 'exam', 'guides']);
     const start = q(el, 'start-here')!;
     await (start as any).updateComplete;
     expect(start.shadowRoot!.querySelectorAll('button.card')).toHaveLength(3);

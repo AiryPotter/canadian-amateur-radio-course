@@ -29,6 +29,7 @@ import './site-footer.js';
 import './lesson-view.js';
 import './start-here.js';
 import './course-map.js';
+import './guides-view.js';
 import { COURSE } from '../data/course-content.js';
 import { COURSE_COMPLETED_KEY, STUDY_PLAN_KEY, markCompleted, missedIdentities, nextTopic, studyPlanFromExam, type PathId, type StudyPlan } from '../lib/learning-paths.js';
 import './review-session.js';
@@ -37,7 +38,7 @@ import './install-dialog.js';
 import './update-toast.js';
 import type { SubjectBlock, SubsectionStat } from './chapter-list.js';
 
-type Tab = 'start' | 'course' | 'practice' | 'review' | 'exam';
+type Tab = 'start' | 'course' | 'practice' | 'review' | 'exam' | 'guides';
 type Origin = 'practice' | 'course';
 type View =
   | { kind: 'practice-pick' }
@@ -446,7 +447,7 @@ export class ExamShell extends LitElement {
         >${this.uiLang === 'fr' ? 'EN' : 'FR'}</button>`}
       </div>
       <div class="tabs" role="tablist" aria-label="${t('a11y.modes')}">
-        ${(this.edition ? (['start', 'course', 'practice', 'review', 'exam'] as const) : (['practice', 'review', 'exam'] as const)).map(tab => html`
+        ${(this.edition ? (['start', 'course', 'practice', 'review', 'exam', 'guides'] as const) : (['practice', 'review', 'exam'] as const)).map(tab => html`
           <button
             class="tab"
             role="tab"
@@ -465,7 +466,7 @@ export class ExamShell extends LitElement {
             .plan="${this.plan}"
             @choose-path="${(e: CustomEvent) => this.choosePath(e.detail.path as PathId)}"
           ></start-here>
-        ` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
+        ` : this.tab === 'guides' ? html`<guides-view></guides-view>` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
           <review-session
             .store="${this.progress}"
             .bank="${this.bank.id}"

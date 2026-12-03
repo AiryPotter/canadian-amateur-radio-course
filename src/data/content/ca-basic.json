@@ -1990,6 +1990,90 @@
       "file": "content/basic/B-008/B-008-005.md"
     }
   },
+  "guides": {
+    "after-you-pass": {
+      "title": "After you pass",
+      "order": 3,
+      "summary": "Getting your certificate and call sign, your first contact, and finding a club.",
+      "checked": "2026-12-03",
+      "html": "<h2>1. Certificate and call sign</h2>\n<ol>\n<li>Your <strong>examiner submits your scores</strong> to ISED.</li>\n<li>ISED <strong>emails you an authentication key</strong>.</li>\n<li>Create a user account on ISED&#39;s <em>Amateur radio operator certificate\nservices</em> site, then complete the <strong>New amateur application</strong> using\nyour key. This applies for your certificate and your <strong>first call sign</strong>.</li>\n<li>Use <strong>Available call sign search</strong> to pick one you like. Call signs are\nassigned by <strong>province</strong> (VE3 or VA3 in Ontario, for example).</li>\n</ol>\n<p>Your <strong>first call sign carries no fee</strong>. Changing it later costs <strong>$60</strong>\n(RIC-9 s. 3.0).</p>\n<p><strong>Don&#39;t transmit until ISED has issued your certificate and call sign.</strong></p>\n<h2>2. Your first contact</h2>\n<ul>\n<li><strong>Listen first.</strong> Spend a few evenings listening to your local repeater to\nlearn its style.</li>\n<li>Identify with your call sign at the <strong>start and end</strong> of each exchange, and\nat least every <strong>30 minutes</strong> (RBR-4 s. 9).</li>\n<li>A simple first call on a repeater: say your call sign and &quot;listening.&quot; Then\nwait.</li>\n<li>Nervous? Many clubs run beginner nets, a scheduled on-air meeting where\nnewcomers are welcome to check in.</li>\n</ul>\n<h2>3. Find your people</h2>\n<ul>\n<li><strong>Radio Amateurs of Canada (RAC)</strong> lists clubs across the country.</li>\n<li>Clubs help with antennas, first radios, Field Day, emergency\ncommunications, and often run courses and exams.</li>\n</ul>\n<h2>4. Keep your record current</h2>\n<p>If you <strong>move</strong>, tell the Amateur Radio Service Centre. Moving to <strong>another\nprovince</strong> gets you a new call sign for that province, at no charge.</p>\n<h2>5. What&#39;s next</h2>\n<ul>\n<li><strong>Basic with Honours (80%)</strong> opens the HF bands below 30 MHz. If you passed\nunder 80%, ask an examiner or the ARSC about rewriting for Honours. RIC-3\nonly describes retests after a failed exam.</li>\n<li><strong>Advanced</strong> adds more power, home-built transmitters, repeaters and club\nstations. <strong>Morse code (5 wpm)</strong> is another route to HF.</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED, Amateurs and clubs (new amateur application, call sign search)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/node/2"
+        },
+        {
+          "label": "ISED, RIC-9 Call Sign Policy, s. 3.0 (no fee for your first call sign; $60 to change one)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-9-call-sign-policy-and-special-event-prefixes"
+        },
+        {
+          "label": "ISED, Amateur radio FAQ (moving; new province)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "RBR-4, s. 9 (station identification)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/regulations-reference-rbr/rbr-4-standards-operation-radio-stations-amateur-radio-service"
+        },
+        {
+          "label": "ISED, RIC-3, s. 4 (Honours gives all bands below 30 MHz) and s. 5.5 (re-examination)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+        },
+        {
+          "label": "Radio Amateurs of Canada, clubs",
+          "url": "https://www.rac.ca/clubs/"
+        }
+      ],
+      "file": "docs/guides/after-you-pass.md"
+    },
+    "book-your-exam": {
+      "title": "Booking your exam",
+      "order": 1,
+      "summary": "Find an accredited examiner, choose in person or virtual, and know what to bring.",
+      "checked": "2026-12-03",
+      "html": "<h2>1. Find an examiner</h2>\n<p>Canadian exams are run by <strong>accredited examiners</strong>: volunteers, clubs and\nschools that ISED has approved. Use ISED&#39;s <strong>Accredited examiner search</strong>\n(by area code, city or province) and contact one directly to set a time.\nThis course never stores examiner names or contact details; always use\nISED&#39;s live search.</p>\n<p><strong>No examiner near you?</strong> ISED&#39;s FAQ says to contact the <strong>Amateur Radio\nService Centre (ARSC)</strong> to talk about your options.</p>\n<h2>2. In person or virtual</h2>\n<p>Since RIC-1 Issue 8 (May 2025), examiners <strong>may hold exams by video</strong>. A\nvirtual exam follows all the same rules as an in-person one, plus:</p>\n<ul>\n<li>a computer with a working <strong>camera, microphone</strong> and a stable internet\nconnection;</li>\n<li>a <strong>one-on-one</strong> video session, where you show <strong>government-issued photo\nID</strong>, and use your camera to show that nothing nearby could help you;</li>\n<li>a blank <strong>answer sheet</strong> the examiner emails you beforehand; you print it,\nfill it in, and send a photo of it as soon as you finish;</li>\n<li>camera and microphone <strong>on the whole time</strong>.</li>\n</ul>\n<p>Not every examiner offers virtual exams, so ask when you book.</p>\n<h2>3. What&#39;s allowed in the exam</h2>\n<ul>\n<li>The exam is <strong>closed book</strong>. The one exception is ISED&#39;s approved sheet,\n<em>Reference Material for Amateur Radio Exam – Basic Qualification</em>\n(formulas and block diagrams). Download it from ISED and study with it.</li>\n<li>A <strong>calculator</strong> is allowed if it can&#39;t store formulas or text.</li>\n<li>There&#39;s <strong>no official time limit</strong>. RIC-1 says most candidates finish\nwithin an hour, and it normally takes no more than two.</li>\n</ul>\n<h2>4. Accessibility</h2>\n<p>You can ask for the exam, or parts of it, to be given <strong>orally</strong>, or split\ninto segments you complete at your own pace (RIC-1 s. 6.4). For anything\nelse, contact the ARSC and tell your examiner.</p>\n<h2>5. Results and retests</h2>\n<ul>\n<li><strong>70%</strong> passes Basic. <strong>80%</strong> gives <strong>Basic with Honours</strong>, which adds the\nHF bands below 30 MHz.</li>\n<li>If you don&#39;t pass, you can <strong>retest as often as you need</strong>. You&#39;ll get a\ndifferent exam each time.</li>\n</ul>\n<h2>Before you book: a checklist</h2>\n<ul>\n<li><input disabled=\"\" type=\"checkbox\"> You score 80% or more on mock exams in this app, more than once</li>\n<li><input disabled=\"\" type=\"checkbox\"> You&#39;ve practised with ISED&#39;s reference sheet</li>\n<li><input disabled=\"\" type=\"checkbox\"> You have government-issued photo ID</li>\n<li><input disabled=\"\" type=\"checkbox\"> For a virtual exam: camera, microphone, printer and a quiet room</li>\n</ul>",
+      "sources": [
+        {
+          "label": "ISED, Accredited examiners (examiner search)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/node/4"
+        },
+        {
+          "label": "ISED, RIC-1 Issue 8, Guide for Examiners (s. 6.4 accessibility, 7.2 exam rules, 7.2.1 virtual exams, 7.3 pass marks)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/40"
+        },
+        {
+          "label": "ISED, Amateur radio FAQ (no examiner nearby; retesting)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions"
+        },
+        {
+          "label": "ISED, Amateur radio exam generator and Downloads (approved reference sheet)",
+          "url": "https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator"
+        }
+      ],
+      "file": "docs/guides/book-your-exam.md"
+    },
+    "field-radios": {
+      "title": "Field radios, FRS/GMRS and amateur handhelds",
+      "order": 2,
+      "summary": "What you can use without a certificate, what needs one, and why a cheap ham handheld isn't an FRS radio.",
+      "checked": "2026-12-03",
+      "html": "<h2>Two different worlds</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th><strong>FRS / GMRS</strong> (&quot;walkie-talkies&quot;)</th>\n<th><strong>Amateur radio</strong></th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Operator certificate</td>\n<td><strong>Not needed</strong></td>\n<td><strong>Needed</strong>: at least Basic (Regulations s. 33, 42)</td>\n</tr>\n<tr>\n<td>Radio licence</td>\n<td>Not needed (licence-exempt)</td>\n<td>Not needed for amateur stations (s. 15.3)</td>\n</tr>\n<tr>\n<td>The radio itself</td>\n<td>Must be <strong>certified</strong> for FRS/GMRS under RSS-210</td>\n<td>Used only on amateur bands, under RBR-4</td>\n</tr>\n<tr>\n<td>Channels</td>\n<td>22 channels near <strong>462–467 MHz</strong></td>\n<td>Many bands, from HF to microwave</td>\n</tr>\n<tr>\n<td>Power</td>\n<td><strong>2 W</strong> e.r.p. (0.5 W on channels 8–14)</td>\n<td>Up to RBR-4&#39;s limits for your qualification</td>\n</tr>\n<tr>\n<td>Antenna</td>\n<td>FRS: <strong>built in</strong>, can&#39;t be removed</td>\n<td>Any antenna you like</td>\n</tr>\n<tr>\n<td>Who you talk to</td>\n<td>Other FRS/GMRS users</td>\n<td>Other <strong>amateur</strong> stations only (s. 47)</td>\n</tr>\n</tbody></table>\n<p>In Canada, GMRS is <strong>licence-exempt</strong> like FRS; both are covered by the same\nannex of RSS-210. (Other countries&#39; rules differ, so check before using\na radio abroad.)</p>\n<h2>The cheap-handheld trap</h2>\n<p>Budget handhelds such as the <strong>UV-5R</strong> or <strong>RT85</strong> are sold as amateur\nradios. If a handheld can be programmed to transmit outside the amateur\nbands, including on FRS/GMRS channels, that doesn&#39;t make it legal there:</p>\n<ul>\n<li>FRS/GMRS radios must be <strong>certified</strong> for those services. FRS radios must\nalso have a <strong>built-in antenna</strong> and must not include transmitters for other\nservices. A detachable-antenna, wide-range ham handheld doesn&#39;t meet those\nrules.</li>\n<li>With your certificate, you may use such a radio <strong>on amateur bands only</strong>,\nand you&#39;re responsible for keeping its signal clean (RBR-4).</li>\n<li>To see whether a model is certified for a licence-exempt service, search\nISED&#39;s <strong>Radio Equipment List (REL)</strong> before you buy.</li>\n</ul>\n<h2>Which should you carry?</h2>\n<ul>\n<li><strong>Family camping, no certificate:</strong> certified FRS/GMRS radios. Simple,\nlegal, short range.</li>\n<li><strong>You hold Basic:</strong> a 2 m / 70 cm handheld reaches local <strong>repeaters</strong>,\nwhich can cover far more ground than FRS. Learn the local repeaters before\nyou need them.</li>\n<li><strong>Emergencies:</strong> amateurs may handle emergency traffic only with other\namateur stations (s. 48). In real distress, anyone may use any means to get\nhelp (B-002-008 in this course explains distress and urgency calls).</li>\n</ul>\n<h2>No scrambling</h2>\n<p>FRS/GMRS radios may not scramble or encrypt (RSS-210). Amateur messages\ncan&#39;t use secret codes or ciphers either (Regulations s. 47(b)). Radio is a\nshared space: assume others can hear you.</p>",
+      "sources": [
+        {
+          "label": "ISED, RSS-210 Issue 11 (2024), Annex E, FRS and GMRS (licence-exempt, certification, power, no scrambling, integral FRS antenna)",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/devices-and-equipment/radio-equipment-standards/radio-standards-specifications-rss/rss-210-licence-exempt-radio-apparatus-category-i-equipment"
+        },
+        {
+          "label": "ISED, Compliance information (Category I equipment and the Radio Equipment List)",
+          "url": "https://ised-isde.canada.ca/site/certification-engineering-bureau/en/publications/compliance-information"
+        },
+        {
+          "label": "Radiocommunication Regulations, ss. 15.3, 33, 42, 47, 48 (amateur stations and operators)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html"
+        }
+      ],
+      "file": "docs/guides/field-radios.md"
+    }
+  },
   "explanations": {
     "B-001-001-001": {
       "html": "<p>The authority to make radio regulations comes from the <strong>Radiocommunication\nAct</strong>. Section 6(1) of the Act lets the Governor in Council make regulations\nabout radio. RBR-4 can&#39;t be the source of that power, because it is itself a\nstandard that sits below the Act and the Regulations. The other two choices\nare not where Canada&#39;s radio rule-making power comes from.</p>",

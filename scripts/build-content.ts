@@ -26,6 +26,9 @@
 //  - no ISED question text copied into our words (the bank is reproduced
 //    verbatim elsewhere; our content must stay separate and original);
 //  - title, status and at least one https source are present.
+//
+// Practical guides (docs/guides/*.md) compile into the same JSON: front matter
+// id/title/order/summary/checked/sources, Markdown body, no raw HTML.
 
 import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
@@ -49,9 +52,20 @@ export interface TopicContent {
   file: string;
 }
 
+export interface GuideContent {
+  title: string;
+  order: number;
+  summary: string;
+  checked: string;
+  html: string;
+  sources: Source[];
+  file: string;
+}
+
 export interface CourseContent {
   licence: string;
   topics: Record<string, TopicContent>;
+  guides: Record<string, GuideContent>;
   explanations: Record<string, { html: string; status: ContentStatus }>;
 }
 
@@ -189,6 +203,7 @@ export function buildContent(root = '.'): { content: CourseContent; errors: stri
   const content: CourseContent = {
     licence: "CC BY 4.0 — Open Source Canadian Amateur's Radio Operator Guild contributors (see LICENSE-CONTENT.md)",
     topics: {},
+    guides: {},
     explanations: {},
   };
   const errors: string[] = [];
@@ -200,7 +215,57 @@ export function buildContent(root = '.'): { content: CourseContent; errors: stri
       Object.assign(content.explanations, r.explanations);
     }
   }
+  for (const file of guideFiles(root)) {
+    const r = compileGuide(relative(root, join(root, file)), readFileSync(join(root, file), 'utf8'));
+    errors.push(...r.errors);
+    if (r.guide && r.id) content.guides[r.id] = r.guide;
+  }
   return { content, errors };
+}
+
+export const GUIDES_DIR = 'docs/guides';
+
+function guideFiles(root: string): string[] {
+  const dir = join(root, GUIDES_DIR);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter(f => f.endsWith('.md') && f !== 'README.md').map(f => join(GUIDES_DIR, f)).sort();
+}
+
+/** Compile one practical guide. Errors are collected, never thrown. */
+export function compileGuide(file: string, text: string): { id: string | null; guide: GuideContent | null; errors: string[] } {
+  const errors: string[] = [];
+  const fail = (msg: string) => errors.push(`${file}: ${msg}`);
+  const fm = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(text);
+  if (!fm) { fail('missing front matter (--- … ---) at the top'); return { id: null, guide: null, errors }; }
+  let meta: Record<string, unknown>;
+  try { meta = (parseYaml(fm[1]!) ?? {}) as Record<string, unknown>; } catch (e) {
+    fail(`front matter is not valid YAML: ${(e as Error).message}`); return { id: null, guide: null, errors };
+  }
+  const body = fm[2]!;
+  const id = String(meta.id ?? '');
+  const stem = file.split('/').pop()!.replace(/\.md$/, '');
+  if (!/^[a-z0-9-]+$/.test(id)) fail('id must be lower-case words joined by hyphens');
+  if (id !== stem) fail(`file name ${stem}.md does not match id ${id}`);
+  const title = typeof meta.title === 'string' ? meta.title.trim() : '';
+  const summary = typeof meta.summary === 'string' ? meta.summary.trim() : '';
+  const order = typeof meta.order === 'number' ? meta.order : NaN;
+  const checked = meta.checked instanceof Date ? meta.checked.toISOString().slice(0, 10) : String(meta.checked ?? '');
+  if (!title) fail('front matter needs a title');
+  if (!summary) fail('front matter needs a one-line summary');
+  if (!Number.isInteger(order)) fail('front matter needs an integer order');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(checked)) fail('front matter needs checked: YYYY-MM-DD (the date the facts were last verified)');
+  const sources: Source[] = [];
+  if (!Array.isArray(meta.sources) || meta.sources.length === 0) fail('front matter needs at least one source (label + https url)');
+  else for (const s of meta.sources as Array<Record<string, unknown>>) {
+    const label = typeof s?.label === 'string' ? s.label.trim() : '';
+    const url = typeof s?.url === 'string' ? s.url.trim() : '';
+    if (!label || !/^https:\/\/\S+$/.test(url)) fail(`source needs a label and an https url: ${JSON.stringify(s)}`);
+    else sources.push({ label, url });
+  }
+  if (RAW_HTML.test(body)) fail('raw HTML is not allowed; use Markdown only');
+  if (body.trim().length < 400) fail('guide body is too short');
+  if (errors.length) return { id, guide: null, errors };
+  return { id, guide: { title, order, summary, checked, html: md(body), sources, file }, errors };
 }
 
 export const serialize = (c: CourseContent) => JSON.stringify(c, null, 2) + '\n';
@@ -221,12 +286,12 @@ function main(): void {
       console.error(`content: ${OUTPUT_PATH} is stale. Run \`npm run content\` and commit the result.`);
       process.exit(1);
     }
-    console.log(`content: OK. ${topics}/100 topics, ${expl}/984 explanations.`);
+    console.log(`content: OK. ${topics}/100 topics, ${expl}/984 explanations, ${Object.keys(content.guides).length} guides.`);
     return;
   }
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, text);
-  console.log(`content: wrote ${OUTPUT_PATH}. ${topics}/100 topics, ${expl}/984 explanations.`);
+  console.log(`content: wrote ${OUTPUT_PATH}. ${topics}/100 topics, ${expl}/984 explanations, ${Object.keys(content.guides).length} guides.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

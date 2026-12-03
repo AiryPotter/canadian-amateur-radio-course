@@ -19,13 +19,31 @@ export interface TopicLesson {
   file: string;
 }
 
+export interface Guide {
+  title: string;
+  order: number;
+  summary: string;
+  checked: string;
+  html: string;
+  sources: { label: string; url: string }[];
+  file: string;
+}
+
 export interface CourseContent {
   licence: string;
   topics: Record<string, TopicLesson>;
+  guides: Record<string, Guide>;
   explanations: Record<string, { html: string; status: ContentStatus }>;
 }
 
 export const COURSE: CourseContent = compiled as CourseContent;
+
+/** The practical guides, in reading order, each with its id. */
+export function guideList(course: CourseContent = COURSE): (Guide & { id: string })[] {
+  return Object.entries(course.guides ?? {})
+    .map(([id, g]) => ({ ...g, id }))
+    .sort((a, b) => a.order - b.order);
+}
 
 /** The lesson for an exam topic (e.g. "B-001-001"), or null if not written yet. */
 export function lessonFor(topic: string, course: CourseContent = COURSE): TopicLesson | null {
