@@ -1,0 +1,14 @@
+{
+  "note": "ISED banks the app does not offer yet, watched for changes by .github/workflows/ised-watch.yml. A change to ca-advanced most likely means ISED has published the rewritten Advanced bank. Checked against ISED's live file on lastCheckedAgainstSource.",
+  "banks": {
+    "ca-advanced": {
+      "title": "Advanced Qualification Question Bank for Amateur Radio Operator Certificate Examinations",
+      "author": "Innovation, Science and Economic Development Canada (ISED)",
+      "sourceUrl": "https://apc-cap.ic.gc.ca/datafiles/amat_adv_quest.zip",
+      "rawFile": "data/raw/ca/advanced/amat_adv_quest_delim.txt",
+      "sha256": "a8e7760fb6828ad3b8af3d53d16e1b8f34acbf3c961e11eeffadd89ef0789fd7",
+      "bytes": 285434,
+      "lastCheckedAgainstSource": "2026-12-03"
+    }
+  }
+}

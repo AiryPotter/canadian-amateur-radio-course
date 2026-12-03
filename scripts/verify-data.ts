@@ -128,6 +128,35 @@ export function verifyData(root = '.'): string[] {
   return errors;
 }
 
+export const WATCH_PATH = 'data/watch.json';
+
+interface WatchEntry { sourceUrl: string; rawFile: string; sha256: string; bytes: number }
+
+/**
+ * Watched banks (data/watch.json): the app doesn't offer them, but the
+ * weekly ISED watch compares ISED's live file with these checksums. The
+ * local raw copy must match, so the watch compares against what we hold.
+ */
+export function verifyWatch(root = '.'): string[] {
+  const errors: string[] = [];
+  let watch: { banks: Record<string, WatchEntry> };
+  try {
+    watch = JSON.parse(readFileSync(join(root, WATCH_PATH), 'utf8')) as { banks: Record<string, WatchEntry> };
+  } catch (e) {
+    return [`${WATCH_PATH} missing or unreadable: ${(e as Error).message}`];
+  }
+  const entries = Object.entries(watch.banks ?? {});
+  if (!entries.length) errors.push(`${WATCH_PATH} lists no banks`);
+  for (const [id, w] of entries) {
+    if (!/^https:\/\/apc-cap\.ic\.gc\.ca\//.test(w.sourceUrl)) errors.push(`${id}: sourceUrl must be ISED's apc-cap.ic.gc.ca`);
+    let buf: Buffer;
+    try { buf = readFileSync(join(root, w.rawFile)); } catch { errors.push(`${id}: raw file ${w.rawFile} missing`); continue; }
+    if (sha256(buf) !== w.sha256) errors.push(`${id}: ${w.rawFile} checksum ≠ ${WATCH_PATH}`);
+    if (buf.length !== w.bytes) errors.push(`${id}: ${w.rawFile} size ${buf.length} ≠ ${WATCH_PATH} ${w.bytes}`);
+  }
+  return errors;
+}
+
 /** Re-stamp the manifest from the data on disk (deliberate updates only). */
 export function writeManifest(root = '.', verifiedOn = new Date().toISOString().slice(0, 10)): Manifest {
   const m = measure(root);
@@ -165,7 +194,7 @@ function main(): void {
     const out = writeManifest();
     console.log(`verify-data: wrote ${MANIFEST_PATH} (sha256 ${out.banks['ca-basic'].sha256.slice(0, 12)}…)`);
   }
-  const errors = verifyData();
+  const errors = [...verifyData(), ...verifyWatch()];
   if (errors.length) {
     console.error(`verify-data: ${errors.length} problem(s):\n - ${errors.join('\n - ')}`);
     process.exit(1);

@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { BANKS, CA_BASIC, type BankDefinition, type ExamQuestion } from '../exam-banks.js';
 import { BASIC_EXAM, BASIC_MODULES, moduleBreakdown, moduleOf } from '../official-structure.js';
 import { ExamSession } from '../../components/exam-session.js';
-import { verifyData } from '../../../scripts/verify-data.js';
+import { verifyData, verifyWatch } from '../../../scripts/verify-data.js';
 
 const basic = BANKS.find(b => b.id === 'ca-basic')!;
 const questions = CA_BASIC as unknown as ExamQuestion[];
@@ -103,5 +103,24 @@ describe('data provenance (data/manifest.json)', () => {
     const errors = verifyData(root);
     expect(errors.some(e => e.includes('checksum changed'))).toBe(true);
     expect(errors.some(e => e.includes('differs from a fresh parse'))).toBe(true);
+  });
+});
+
+describe('watched banks (data/watch.json)', () => {
+  it('the local Advanced copy matches the watched checksum', () => {
+    expect(verifyWatch('.')).toEqual([]);
+  });
+
+  it('an edit to the watched raw file is caught, and a missing watch file fails', () => {
+    const root = mkdtempSync(join(tmpdir(), 'watch-'));
+    expect(verifyWatch(root)[0]).toContain('missing or unreadable');
+    for (const rel of ['data/watch.json', 'data/raw/ca/advanced/amat_adv_quest_delim.txt']) {
+      mkdirSync(join(root, rel, '..'), { recursive: true });
+      cpSync(rel, join(root, rel));
+    }
+    expect(verifyWatch(root)).toEqual([]);
+    const raw = join(root, 'data/raw/ca/advanced/amat_adv_quest_delim.txt');
+    writeFileSync(raw, readFileSync(raw, 'utf8') + 'x');
+    expect(verifyWatch(root).some(e => e.includes('checksum'))).toBe(true);
   });
 });

@@ -1,9 +1,13 @@
 name: Watch ISED question bank
 
-# Weekly: download ISED's official Basic bank and compare it with the
-# verbatim copy recorded in data/manifest.json. A failed run means ISED has
-# published a changed bank: review it, run scripts/fetch-pools.sh with
-# FETCH_POOLS=1, `npm run pools`, then `npm run verify:data -- --write`.
+# Weekly: download ISED's official banks and compare them with our copies.
+#  - compare: the Basic bank vs data/manifest.json. A failure means ISED has
+#    published a changed Basic bank: review it, run scripts/fetch-pools.sh
+#    with FETCH_POOLS=1, `npm run pools`, then `npm run verify:data -- --write`.
+#  - advanced: the Advanced bank vs data/watch.json. The app doesn't offer
+#    Advanced yet; a failure most likely means ISED has published the
+#    rewritten Advanced bank (RAC expected it in 2026). Plan the Advanced
+#    phase in docs/ROADMAP.md before changing any data.
 
 on:
   schedule:
@@ -35,3 +39,25 @@ jobs:
             exit 1
           fi
           echo "ISED Basic bank unchanged."
+
+  advanced:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download the official Advanced bank and compare checksums
+        run: |
+          set -euo pipefail
+          url="$(jq -r '.banks["ca-advanced"].sourceUrl' data/watch.json)"
+          expected="$(jq -r '.banks["ca-advanced"].sha256' data/watch.json)"
+          tmp="$(mktemp -d)"
+          curl -fsSL --retry 3 "$url" -o "$tmp/bank.zip"
+          unzip -q "$tmp/bank.zip" -d "$tmp/bank"
+          actual="$(sha256sum "$tmp/bank/amat_adv_quest_delim.txt" | cut -d' ' -f1)"
+          echo "expected $expected"
+          echo "actual   $actual"
+          if [ "$actual" != "$expected" ]; then
+            echo "::error::ISED's Advanced question bank has changed. This is most likely the rewritten Advanced bank: plan the Advanced phase (docs/ROADMAP.md) before changing data."
+            exit 1
+          fi
+          echo "ISED Advanced bank unchanged."

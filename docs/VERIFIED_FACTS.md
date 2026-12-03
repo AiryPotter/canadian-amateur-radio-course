@@ -119,6 +119,21 @@ issues: RBR-4 Issue 3 (July 2022), RIC-3 Issue 5 (March 2022), RIC-1 Issue 8
 2022), EMCAB-2 Issue 1 (1994), RSS-210 Issue 11 (June 2024), Safety Code 6
 (2015).
 
+## US identification rule for Canadian visitors (checked 2026-12-03)
+
+47 CFR 97.119(g): a station operating in the US under reciprocal authority
+puts the US letter-numeral location indicator **before** its home call sign,
+except that for a licence granted by Canada the indicator goes **after** the
+call sign. At least once per intercommunication it also gives its location
+by city and state (or commonwealth or possession). Checked against the
+official GPO annual edition (CFR 2014, title 47 vol. 5, s. 97.119) and the
+current text, whose amendment history ends at 75 FR 78171 (Dec. 15, 2010),
+so the 2014 official text is still current. 97.119(c): an indicator is
+separated by a slant or a word meaning one. This resolves the open warning
+from the Phase 6 review of B-001-021 (docs/reviews/B-001.md): the exam's
+keyed format (call sign, "portable"/"mobile", US prefix) agrees with the US
+rule, and the lesson now cites it.
+
 ## Sources
 
 - ISED Amateur Radio Exam Generator: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator

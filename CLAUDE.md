@@ -63,7 +63,9 @@ not traced to an official source as unverified.
   `src/data/app-config.ts` holds the edition config and identity.
 - Pipeline: `data/raw/` (verbatim ISED file) → `scripts/parse-ca.ts` →
   `src/data/banks/ca-basic.json` (committed). `data/manifest.json` records
-  checksums and counts. `src/data/official-structure.ts` holds the official
+  checksums and counts; `data/watch.json` holds the checksum of ISED's
+  Advanced bank, which the weekly watch compares (not offered in the app).
+  `src/data/official-structure.ts` holds the official
   exam structure (RIC-3 §5.1). `.github/workflows/ised-watch.yml` checks
   ISED weekly for bank changes.
 - Course content: `content/basic/<module>/<topic>.md` (one file per exam
@@ -77,7 +79,9 @@ not traced to an official source as unverified.
   and shown in the app's **Guides** tab (front matter needs a `checked` date).
 - `public/reference/` holds ISED's two reference sheets, unaltered (see its
   README). Group exam codes and the opt-in 2-hour timer live in
-  `src/lib/exam-options.ts`.
+  `src/lib/exam-options.ts`; `src/components/paper-print.ts` prints a code's
+  paper and answer key. Progress backups (export/import as a JSON file,
+  validated in `src/lib/backup.ts`) are on the Start here tab.
 - The production build trims upstream's US and Canadian Advanced banks and
   their figures (`edition-trim` in `vite.config.ts`); tests and the dev server
   still load them.
