@@ -1,6 +1,8 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { rmSync } from 'node:fs';
+import { resolve } from 'node:path';
 
 // GitHub Pages serves this project at /<repo>/. Override with BASE_PATH for
 // another host (e.g. BASE_PATH=/ for a custom domain root).
@@ -23,6 +25,23 @@ export default defineConfig({
     },
   },
   plugins: [
+    // This edition ships the Canadian Basic bank only (src/data/app-config.ts).
+    // Upstream's US and Canadian Advanced banks stay in the source for their
+    // tests and the data pipeline, but the production build replaces their
+    // data with empty lists and drops their figures, so learners don't
+    // download them. Dev server and tests are unaffected (apply: 'build').
+    {
+      name: 'edition-trim',
+      apply: 'build',
+      enforce: 'pre',
+      load(id: string) {
+        if (/[\\/]src[\\/]data[\\/]banks[\\/](us-tech|us-general|us-extra|ca-advanced)\.json$/.test(id)) return '[]';
+        return undefined;
+      },
+      closeBundle() {
+        rmSync(resolve(__dirname, 'dist', 'figures'), { recursive: true, force: true });
+      },
+    },
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico'],
@@ -43,10 +62,11 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Precache = the app shell, every SHIPPED bank's chunk (the bank data
-        // rides the entry chunks) and every figure emitted into dist (today:
-        // us-tech's). PARKED banks are deliberately absent from the build.
-        globPatterns: ['**/*.{js,css,html,ico,jpg,png,svg,woff2}'],
+        // Precache = the app shell, the Canadian Basic bank and course content
+        // chunks, the icons and ISED's two reference-sheet PDFs. Upstream
+        // banks and their figures are trimmed out (see edition-trim above).
+        globPatterns: ['**/*.{js,css,html,ico,jpg,png,svg,woff2,pdf}'],
+        globIgnores: ['figures/**'],
         // Guard against a stray oversized asset ballooning the precache.
         maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
         // Offline navigations to any subpath of the app fall back to the shell.

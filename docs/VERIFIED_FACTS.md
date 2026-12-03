@@ -17,7 +17,9 @@ you re-verify._
 | Honours | **80% or more** overall; **no per-module minimum** | RIC-3 §5.1 |
 | Time limit | **none set**; most candidates finish within ~1 hour, normally ≤ 2 hours | RIC-3 §5.4 |
 | Reference sheets | ISED publishes a **labelled** formula and block-diagram set for study, and an identical **unlabelled** set usable **during** the exam | ISED Amateur Radio Exam Generator page |
-| Virtual exams | formalized in RIC-1 Issue 8 (May 2025) | ISED Accredited examiners page |
+| Virtual exams | formalized in RIC-1 Issue 8 (May 2025): one-on-one video, photo ID, emailed answer sheet, camera and microphone on throughout | RIC-1 §7.2.1 (checked 2026-12-03) |
+| Exam aids | closed book except the unlabelled ISED sheet; calculators allowed if they can't store formulas or text | RIC-1 §7.2 (checked 2026-12-03) |
+| Reference sheet files | exam sheet SHA-256 `e4e6a0ec…93ae9` (5 pages), training sheet `2e0bf5e3…1a831e` (7 pages), both Version 1 (May 2025) | ISED Downloads ZIP (downloaded 2026-12-03) |
 | RIC-3 | Issue 5, March 2022 (the 2025-07-15 date is the bank's, not RIC-3's) | ISED documents list |
 
 ## Questions per module

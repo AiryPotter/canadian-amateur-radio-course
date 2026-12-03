@@ -50,6 +50,8 @@ export interface ExamSession {
   position: number; // index into questionIdentities the user is on
   questionIdentities: string[];
   answers: (number | null)[]; // chosen choice index per question
+  paperCode?: string; // group-exam code that seeded this paper
+  timeLimitMs?: number; // set only when the learner opted into the timer
 }
 
 export interface ExportBundle {

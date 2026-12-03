@@ -31,7 +31,7 @@ describe('practical guides', () => {
     (cards[1] as HTMLButtonElement).click();
     await el.updateComplete;
     expect(el.shadowRoot!.querySelector('h2')!.textContent).toContain('Field radios');
-    expect(el.shadowRoot!.textContent).toContain('Facts last checked');
+    expect(el.shadowRoot!.textContent).toMatch(/Facts last checked \d{4}-\d{2}-\d{2}/);
     expect(el.shadowRoot!.querySelectorAll('.sources a').length).toBeGreaterThan(0);
     (el.shadowRoot!.querySelector('button.back') as HTMLButtonElement).click();
     await el.updateComplete;

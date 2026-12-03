@@ -45,7 +45,9 @@ Not every examiner offers virtual exams, so ask when you book.
 
 - The exam is **closed book**. The one exception is ISED's approved sheet,
   *Reference Material for Amateur Radio Exam – Basic Qualification*
-  (formulas and block diagrams). Download it from ISED and study with it.
+  (formulas and block diagrams). Both versions, the unlabelled exam sheet
+  and a labelled study sheet, are in this app's **Exam** tab. Practise with
+  the exam version so it's familiar on the day.
 - A **calculator** is allowed if it can't store formulas or text.
 - There's **no official time limit**. RIC-1 says most candidates finish
   within an hour, and it normally takes no more than two.

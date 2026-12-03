@@ -1,25 +1,20 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, existsSync, statSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { createHash } from 'node:crypto';
 
 /**
- * The precache promise, as it actually ships:
+ * The precache promise, as it actually ships (Canadian Basic edition):
  *
- *  - the app shell, the CSS and every SHIPPED bank's chunk are PRECACHED —
- *    the bank question data rides the shipped entry chunks, so a first install
- *    is fully offline for all SHIPPED banks (US Tech/General/Extra + CA
- *    Basic/Advanced today).
- *  - every figure EMITTED INTO DIST is precached (today only the shipped
- *    banks' figures are emitted; the parked banks' figures are not even
- *    copied, so the precache stays lean).
- *  - offline navigations to any subpath of the app fall back to the app shell
- *    (navigateFallback).
- *  - nothing precached may exceed the 2 MiB per-asset cap set in
- *    vite.config.ts (maximumFileSizeToCacheInBytes).
+ *  - the app shell, the CSS, the Canadian Basic bank chunk and the course
+ *    content chunk are PRECACHED, so a first install works fully offline;
+ *  - ISED's two reference-sheet PDFs are precached, unaltered;
+ *  - upstream's US and Canadian Advanced banks and their figures are trimmed
+ *    out of the build (vite.config.ts, edition-trim), so learners never
+ *    download them;
+ *  - every precached asset stays under workbox's 2 MiB per-asset cap.
  *
- * These tests read the ALREADY-BUILT dist/ — the build is never executed
- * inside the vitest process (it belongs to `npm run build` / validate). When
- * dist/ is stale or missing the tests fail with "run npm run build first".
+ * These tests read dist/, so run `npm run build` first.
  */
 describe('pwa precache manifest (after build)', () => {
   const dist = resolve('dist');
@@ -61,20 +56,29 @@ describe('pwa precache manifest (after build)', () => {
     expect(css, 'stylesheet precached').not.toBeNull();
   });
 
-  it('the precache manifest includes every bank’s figures (all five banks now ship)', () => {
+  it('the offline download carries the Canadian Basic edition only', () => {
     const sw = swText();
-    const shipped = ['us-tech', 'us-general', 'us-extra'];
-    for (const bank of shipped) {
-      const figureDir = resolve(dist, 'figures', bank);
-      expect(existsSync(figureDir), `shipped figures emitted to dist: ${bank}`).toBe(true);
-      const figFiles = readdirSync(figureDir).filter(f => f.endsWith('.png'));
-      for (const f of figFiles) {
-        expect(sw).toContain(`figures/${bank}/${f}`);
-      }
+    // no upstream bank figures and no parked bank names in the precache
+    expect(sw).not.toMatch(/figures\//);
+    expect(sw).not.toMatch(/us-tech|us-general|us-extra|ca-advanced/);
+    expect(existsSync(resolve(dist, 'figures'))).toBe(false);
+    // no upstream question data in any shipped script (T1A01 is the first
+    // US Technician question id; B-001-001-001 the first Canadian Basic one)
+    const js = readdirSync(resolve(dist, 'assets')).filter(f => f.endsWith('.js'))
+      .map(f => readFileSync(resolve(dist, 'assets', f), 'utf8')).join('\n');
+    expect(js).not.toContain('"T1A01"');
+    expect(js).toContain('B-001-001-001');
+  });
+
+  it('precaches both ISED reference sheets, unaltered', () => {
+    const sw = swText();
+    for (const [f, sha] of [
+      ['reference/ised-basic-reference-exam-2025.pdf', 'e4e6a0ec35d9ccec2732b6c2a950b3ea721f826d44160b54b4e6298e86b93ae9'],
+      ['reference/ised-basic-reference-training-2025.pdf', '2e0bf5e30a621852db0bf3c1e3954bbd60f906b19c531d97eab9b35c8f1a831e'],
+    ] as const) {
+      expect(sw).toContain(f);
+      expect(createHash('sha256').update(readFileSync(resolve(dist, f))).digest('hex')).toBe(sha);
     }
-    // ca banks carry no figures; the old parked-only state is gone
-    expect(existsSync(resolve(dist, 'figures'))).toBe(true);
-    expect(sw).not.toMatch(/ca-advanced/);
   });
 
   it('course content and the Canadian Basic bank ship in their own precached chunks', () => {

@@ -98,7 +98,7 @@ against the official answer key and cited sources (RIC-3, RBR-4, the
 Radiocommunication Act and Regulations, Safety Code 6). Fixes land, and
 reviewed items move to `reviewed`.
 
-### Phase 7: Practical guides and exam polish (Pushes 22–23)
+### Phase 7: Practical guides and exam polish (Pushes 22–23) ✅
 - **Push 22: Guides** (`docs/guides/`, also shown in the app). How to book
   your exam (in person or virtual; links to ISED's examiner search, no
   personal data stored). Field radios: FRS/GMRS versus amateur handhelds

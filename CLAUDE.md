@@ -73,6 +73,14 @@ not traced to an official source as unverified.
   beside the bank). Rules: [`docs/CONTENT_GUIDE.md`](docs/CONTENT_GUIDE.md).
   When writing content: every claim needs a cited official source, never
   copy question wording, and status stays `draft` until Phase 6 review.
+- Practical guides: `docs/guides/*.md` → compiled into the same content JSON
+  and shown in the app's **Guides** tab (front matter needs a `checked` date).
+- `public/reference/` holds ISED's two reference sheets, unaltered (see its
+  README). Group exam codes and the opt-in 2-hour timer live in
+  `src/lib/exam-options.ts`.
+- The production build trims upstream's US and Canadian Advanced banks and
+  their figures (`edition-trim` in `vite.config.ts`); tests and the dev server
+  still load them.
 - `docs/upstream/` holds Tartanleaf's original specs and plans (history; not
   our plan).
 - Deploy: GitHub Pages at `/canadian-amateur-radio-course/` (`BASE_PATH`

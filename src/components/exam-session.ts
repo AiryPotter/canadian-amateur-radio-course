@@ -16,6 +16,8 @@ import { getLang, onLangChange, t, type Lang } from '../lib/i18n.js';
 import { inFormControl, onWindowKey } from '../lib/keys.js';
 import { moduleBreakdown } from '../data/official-structure.js';
 import { topicTitle } from '../lib/learning-paths.js';
+import { TIME_LIMIT_MS, codeToSeed, formatClock, isValidCode, normalizeCode, randomCode, remainingMs } from '../lib/exam-options.js';
+import { REFERENCE_SHEETS } from '../data/reference-sheets.js';
 import './question-card.js';
 
 /** Bank questions by id (the shipped v1 banks; parked banks resolve empty). */
@@ -60,6 +62,12 @@ export class ExamSession extends LitElement {
   @state() started = false;
   @state() attempts: ExamAttempt[] = [];
   @state() private uiLang: Lang = getLang();
+  /** Group-exam code typed on the intro screen (optional). */
+  @state() codeInput = '';
+  /** Opt-in practice timer (2-hour cap; ISED sets no official limit). */
+  @state() timed = false;
+  @state() private now = Date.now();
+  private ticker: ReturnType<typeof setInterval> | null = null;
   private keyOff: (() => void) | null = null;
   private unsubLang?: () => void;
   private loadRevision = 0;
@@ -82,6 +90,17 @@ export class ExamSession extends LitElement {
     .intro h2 { margin: 0 0 10px; font-size: 20px; }
     .intro p { margin: 0 0 22px; color: var(--tl-text-muted, #255665); font-size: 14px; line-height: 1.5; }
     .intro .resume-note { color: var(--tl-coral, #f58a6a); }
+    .options { display: grid; gap: 8px; justify-items: center; margin: 0 auto 18px; max-width: 420px; font-size: 14px; }
+    .options input[type='text'] {
+      margin-left: 8px; width: 7.5em; padding: 6px 8px; font-family: var(--font-mono, monospace);
+      font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase;
+      border: 1px solid var(--tl-border, #e5e0d5); border-radius: 6px;
+    }
+    .options .hint { font-size: 12.5px; color: var(--tl-text-muted, #255665); }
+    .options input[type='checkbox'] { margin-right: 6px; }
+    .refs { margin: 16px 0 0; font-size: 13px; }
+    .refs a { color: var(--tl-teal, #2f5e5b); }
+    .paper-code, .time-left { font-family: var(--font-mono, monospace); }
 
     button.primary {
       background: var(--tl-teal, #2f5e5b);
@@ -325,13 +344,36 @@ export class ExamSession extends LitElement {
   }
 
   disconnectedCallback(): void {
+    this.stopTicker();
     this.keyOff?.();
     this.keyOff = null;
     super.disconnectedCallback();
   }
 
+  private stopTicker(): void {
+    if (this.ticker) clearInterval(this.ticker);
+    this.ticker = null;
+  }
+
+  /** Run a 1-second clock only while a timed paper is open; submit at zero. */
+  private syncTicker(): void {
+    const s = this.session;
+    const live = this.started && !this.submitted && !!s?.timeLimitMs;
+    if (!live) { this.stopTicker(); return; }
+    if (this.ticker) return;
+    this.ticker = setInterval(() => {
+      this.now = Date.now();
+      const cur = this.session;
+      if (cur && remainingMs(cur.startedAt, cur.timeLimitMs, this.now) === 0 && !this.submitted) {
+        this.stopTicker();
+        void this.submit(true);
+      }
+    }, 1000);
+  }
+
   updated(changed: Map<string, unknown>): void {
     super.updated(changed);
+    this.syncTicker();
     if (changed.has('bankId') || changed.has('store')) {
       const bank = BANKS.find(b => b.id === this.bankId) ?? null;
       const store = this.store;
@@ -395,7 +437,8 @@ export class ExamSession extends LitElement {
     // A click can race the initial saved-session lookup. Once the learner has
     // explicitly started a paper, that older lookup must not replace it.
     this.loadRevision += 1;
-    const sample = ExamSession.sampleQuestions(bank, Math.floor(Math.random() * 2 ** 31));
+    const code = isValidCode(this.codeInput) ? this.codeInput : randomCode();
+    const sample = ExamSession.sampleQuestions(bank, codeToSeed(code));
     const session: StoredSession = {
       bank: bank.id,
       startedAt: Date.now(),
@@ -403,6 +446,8 @@ export class ExamSession extends LitElement {
       position: 0,
       questionIdentities: sample.map(identityOf),
       answers: new Array(sample.length).fill(null),
+      paperCode: code,
+      ...(this.timed ? { timeLimitMs: TIME_LIMIT_MS } : {}),
     };
     this.session = session;
     this.started = true;
@@ -434,13 +479,14 @@ export class ExamSession extends LitElement {
     await this.store?.saveExamSession(this.session);
   }
 
-  private async submit(): Promise<void> {
+  /** Submit the paper. `timeUp` skips the unfinished-paper prompt. */
+  private async submit(timeUp = false): Promise<void> {
     const s = this.session;
-    if (!s) return;
+    if (!s || this.submitted) return;
     // Real-exam discipline: an unfinished paper submits with a warning, and
     // anything unanswered grades as incorrect.
     const unanswered = s.answers.filter(a => a === null).length;
-    if (unanswered > 0) {
+    if (unanswered > 0 && !timeUp) {
       const proceed = window.confirm(t('exam.confirmSubmit', { n: unanswered }));
       if (!proceed) return;
     }
@@ -531,7 +577,32 @@ export class ExamSession extends LitElement {
             ${t('exam.introVerdict', { p: this.bank.passPercent })}${honours !== null ? t('exam.andHonours', { p: honours }) : ''}.
             ${t('exam.introResume')}
           </p>
+          <div class="options">
+            <label class="code-field">
+              ${t('exam.groupCode')}
+              <input
+                type="text"
+                inputmode="text"
+                autocomplete="off"
+                maxlength="6"
+                placeholder="K7Q2MX"
+                .value="${this.codeInput}"
+                @input="${(e: Event) => { this.codeInput = normalizeCode((e.target as HTMLInputElement).value); }}"
+              />
+            </label>
+            <div class="hint">${t('exam.groupCodeHint')}</div>
+            <label class="timer-field">
+              <input type="checkbox" .checked="${this.timed}" @change="${(e: Event) => { this.timed = (e.target as HTMLInputElement).checked; }}" />
+              ${t('exam.timerOpt')}
+            </label>
+          </div>
           <button class="primary" @click="${() => void this.startExam()}">${t('exam.start')}</button>
+          ${this.bank.id === 'ca-basic' ? html`
+            <p class="refs">
+              ${t('exam.refsLead')}
+              <a href="${REFERENCE_SHEETS.exam.href}" target="_blank" rel="noopener">${t('exam.refsExam')}</a> ·
+              <a href="${REFERENCE_SHEETS.study.href}" target="_blank" rel="noopener">${t('exam.refsStudy')}</a>
+            </p>` : nothing}
         </div>
         ${this.attempts.length ? html`
           <div class="history">
@@ -560,6 +631,8 @@ export class ExamSession extends LitElement {
       <div class="bar">
         <span>${t('exam.questionN', { i: s.position + 1, n: s.questionIdentities.length })}</span>
         <span>${t('exam.answeredOf', { a: answeredCount, t: ExamSession.elapsed(s.startedAt) })}</span>
+        ${s.paperCode ? html`<span class="paper-code">${t('exam.paperCode', { c: s.paperCode })}</span>` : nothing}
+        ${s.timeLimitMs ? html`<span class="time-left" role="timer">${t('exam.timeLeft', { t: formatClock(remainingMs(s.startedAt, s.timeLimitMs, this.now) ?? 0) })}</span>` : nothing}
         <button class="primary" @click="${() => void this.submit()}">${t('exam.submit')}</button>
       </div>
       ${q ? html`
@@ -602,6 +675,7 @@ export class ExamSession extends LitElement {
     return html`
       <div class="verdict" role="status">
         <div class="big ${v.passed ? 'pass' : 'fail'}">${Math.round(v.percent)}% — ${v.passed ? t('exam.passWord') : t('exam.failWord')}</div>
+        ${this.session?.paperCode ? html`<div class="paper-code">${t('exam.paperCode', { c: this.session.paperCode })}</div>` : nothing}
         <div>${t('exam.theBar', { c: right, n: total, p: bank.passPercent, h: bank.honoursPercent ? t('exam.honoursSuffix', { p: bank.honoursPercent }) : '' })}</div>
         ${unanswered > 0 ? html`<div class="unanswered">${t('exam.unansweredLine', { n: unanswered })}</div>` : nothing}
         ${v.honours ? html`<div class="honours">${t('exam.honoursBadge', { p: Math.round(v.percent), h: bank.honoursPercent ?? 0 })}</div>` : nothing}

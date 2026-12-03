@@ -72,13 +72,24 @@ where no fees whatsoever are charged.
 > published by the Government of Canada. It has not been produced in
 > affiliation with, or with the endorsement of, the Government of Canada.
 
+## ISED reference sheets
+
+`public/reference/` holds unaltered copies of ISED's two Basic reference
+sheets (the unlabelled exam sheet and the labelled training sheet), which the
+app links to and caches for offline use. They are copies of official works
+published by the Government of Canada, reproduced for non-commercial use under
+the same terms as the question bank above, and they were not produced in
+affiliation with, or with the endorsement of, the Government of Canada.
+Titles, version, source and checksums: `public/reference/README.md`.
+
 ## Other notices
 
 - The upstream **Tartanleaf Ham Exam Trainer** is MIT-licensed:
   https://github.com/gregweir/HamExamTrainer. Its copyright line is kept in
   [`LICENSE`](LICENSE) as the MIT licence requires.
 - The **US NCVEC pools** carried in the codebase are public domain (packaged
-  under Apache-2.0). This edition's app does not show them.
+  under Apache-2.0). This edition's app does not show them, and the
+  production build leaves them out of the download.
 - **Privacy:** the app has no accounts, analytics, ads or server. Progress
   stays in your browser's storage on your device.
 - **No personal data in this repository:** examiner names, emails and phone
