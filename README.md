@@ -14,9 +14,11 @@ Our aim is more Canadian radio amateurs. Anyone should be able to **learn** the
 material, **keep** it, and **rehearse** the real exam using ISED's official
 questions, at no cost and with no account.
 
-> 🚧 **Status: building toward v1.0.0.** The study app works today. The
-> lessons are being written topic by topic. See the
-> [roadmap](docs/ROADMAP.md) and [push schedule](docs/PUSH_SCHEDULE.md).
+> ✅ **Status: v1.0.0.** All 100 topic lessons and 984 explanations are
+> written and independently fact-checked, with three practical guides and
+> ISED's reference sheets. Use it online at
+> **https://airypotter.github.io/canadian-amateur-radio-course/**, or install
+> it and study offline. See the [roadmap](docs/ROADMAP.md) for what's next.
 
 ## What you get
 

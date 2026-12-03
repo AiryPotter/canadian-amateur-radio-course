@@ -109,7 +109,7 @@ reviewed items move to `reviewed`.
   "group exams" so a study group can sit the same paper; leave the unused
   upstream banks out of the offline download.
 
-### Phase 8: Release (Pushes 24–25)
+### Phase 8: Release (Pushes 24–25) ✅
 - **Push 24:** accessibility audit (WCAG 2.1 AA: keyboard, screen reader,
   contrast) and offline audit; tag `v1.0.0-rc.1`.
 - **Push 25:** final compliance review (attribution, verbatim data, no

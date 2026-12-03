@@ -34,7 +34,12 @@ here in the same push.
 | 22 | 2027-02-08 | 7 Guides | Booking your exam (incl. virtual), field radios (FRS/GMRS vs amateur), after you pass | guides in `docs/guides/` and in the app | ✅ 2026-12-03 |
 | 23 | 2027-02-08 | 7 Polish | ISED reference sheets, optional 2-h timer, seeded group exams, trim unused banks from offline download | tests; precache contains Canadian Basic only | ✅ 2026-12-03 |
 | 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; tag pushed | ✅ 2026-12-03 |
-| 25 | 2027-02-15 | 8 Release | Final compliance review; **`v1.0.0`** | checklist in LEGAL_AND_LICENSING.md satisfied; tag pushed | ⏳ |
+| 25 | 2027-02-15 | 8 Release | Final compliance review; **`v1.0.0`** | checklist in LEGAL_AND_LICENSING.md satisfied; tag pushed | ✅ 2026-12-03 |
+
+**Release tags.** `v1.0.0-rc.1` (commit `909559d`) and `v1.0.0` were
+created in the build session, but pushing tags from there was refused (HTTP
+403). They are created on GitHub instead: Releases → Draft a new release →
+type the tag name → pick the commit → Publish.
 
 ## Session checklist (for whoever runs a push)
 

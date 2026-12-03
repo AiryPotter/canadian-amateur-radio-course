@@ -82,6 +82,24 @@ the same terms as the question bank above, and they were not produced in
 affiliation with, or with the endorsement of, the Government of Canada.
 Titles, version, source and checksums: `public/reference/README.md`.
 
+## Release compliance checklist
+
+Run before every release. Result for **v1.0.0** (checked 2026-12-03):
+
+| # | Check | How | v1.0.0 |
+|---|---|---|---|
+| 1 | ISED attribution (title, author, copy-of-official-work, no-affiliation statement) in the app footer, NOTICE, README and this file | `ISED_ATTRIBUTION` in `src/data/app-config.ts`; `src/edition.test.ts` | ✅ |
+| 2 | Bank reproduced verbatim | `npm run verify:data` (checksum, 984 questions, 100 topics, 25/9/21/6/13/13/8/5); round-trip test in `npm test` | ✅ |
+| 3 | Bank still matches ISED's live file | Re-downloaded `amat_basic_quest.zip`: SHA-256 `34c7cd79…cbc284f`, same as `data/manifest.json` | ✅ |
+| 4 | Reference sheets unaltered and current | Re-downloaded ISED's ZIP: both PDFs match `public/reference/README.md`; `src/pwa.test.ts` checks the shipped copies | ✅ |
+| 5 | Course content separate from the bank, original, sourced | `npm run content:check` (no 10-word runs from any stem, https sources, all 100 topics `reviewed`) | ✅ |
+| 6 | No personal data in git | Repository scan for emails and phone numbers (only project/tool addresses found); examiner info only via ISED's live search | ✅ |
+| 7 | Offline-first, zero telemetry | Built `index.html` and scripts load nothing from other hosts (no fonts, CDNs or analytics); offline audit passed | ✅ |
+| 8 | Licences in place | `LICENSE` (MIT, Tartanleaf line kept), `LICENSE-CONTENT.md` (CC BY 4.0), `NOTICE` | ✅ |
+| 9 | Cited official documents still current | RBR-4 Issue 3, RIC-3 Issue 5, RIC-1 Issue 8, RIC-9 Issue 2, CPC-2-0-03 Issue 6, EMCAB-2 Issue 1, RSS-210 Issue 11, Safety Code 6 (2015) | ✅ |
+| 10 | Facts that changed outside ISED's bank are noted | `docs/VERIFIED_FACTS.md` (CHU shortwave ended 2026-06-22) | ✅ |
+| 11 | Accessibility and offline audit | `docs/audits/2026-12-v1.0.0-rc.1.md`: 0 axe violations across 20 runs | ✅ |
+
 ## Other notices
 
 - The upstream **Tartanleaf Ham Exam Trainer** is MIT-licensed:

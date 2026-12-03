@@ -111,6 +111,14 @@ dated note.
   consulted on changes (DGSO-001-26). Re-check the lessons when a new issue
   is published.
 
+## Release re-check (2026-12-03, v1.0.0)
+
+Live ISED bank and reference sheets match their recorded checksums. Current
+issues: RBR-4 Issue 3 (July 2022), RIC-3 Issue 5 (March 2022), RIC-1 Issue 8
+(May 2025), RIC-9 Issue 2 (Provisional, 2005), CPC-2-0-03 Issue 6 (July
+2022), EMCAB-2 Issue 1 (1994), RSS-210 Issue 11 (June 2024), Safety Code 6
+(2015).
+
 ## Sources
 
 - ISED Amateur Radio Exam Generator: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator
