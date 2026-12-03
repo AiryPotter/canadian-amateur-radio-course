@@ -19,6 +19,7 @@ import {
   type ExamQuestion,
 } from '../data/exam-banks.js';
 import { initialThemeMode, cycleThemeMode } from '../lib/theme.js';
+import { nextTabIndex } from '../lib/tablist.js';
 import { ProgressStore } from '../lib/progress.js';
 import { nextSchedule } from '../lib/sm2.js';
 import { contentIdentityFromQuestion } from '../lib/ident.js';
@@ -284,6 +285,7 @@ export class ExamShell extends LitElement {
     }
 
     .mode-btn:hover { border-color: var(--tl-coral, #f58a6a); color: var(--tl-coral, #f58a6a); }
+    .mode-icon { display: block; }
     .mode-btn:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
 
     .bank-chooser {
@@ -426,7 +428,7 @@ export class ExamShell extends LitElement {
           class="mode-btn"
           aria-label="${t('a11y.mode')}"
           @click="${function () { document.documentElement.dataset.mode = cycleThemeMode(); }}"
-        >◐</button>
+        ><svg class="mode-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
         <button
           class="mode-btn install-btn"
           aria-label="Install this app — instructions per device"
@@ -455,17 +457,21 @@ export class ExamShell extends LitElement {
         >${this.uiLang === 'fr' ? 'EN' : 'FR'}</button>`}
       </div>
       <div class="tabs" role="tablist" aria-label="${t('a11y.modes')}">
-        ${(this.edition ? (['start', 'course', 'practice', 'review', 'exam', 'guides'] as const) : (['practice', 'review', 'exam'] as const)).map(tab => html`
+        ${this.tabList().map(tab => html`
           <button
             class="tab"
             role="tab"
+            id="tab-${tab}"
             data-tab="${tab}"
             aria-selected="${this.tab === tab}"
+            aria-controls="panel"
+            tabindex="${this.tab === tab ? 0 : -1}"
             @click="${() => this.goTab(tab)}"
+            @keydown="${(e: KeyboardEvent) => this.onTabKey(e)}"
           >${t(`tab.${tab}`)}</button>
         `)}
       </div>
-      <div class="content">
+      <div class="content" id="panel" role="tabpanel" aria-labelledby="tab-${this.tab}">
         ${this.tab === 'start' ? html`
           <start-here
             .completed="${this.courseCompleted.length}"
@@ -566,6 +572,25 @@ export class ExamShell extends LitElement {
   }
 
   /* --------------------------- learning paths --------------------------- */
+
+  private tabList(): readonly Tab[] {
+    return this.edition
+      ? (['start', 'course', 'practice', 'review', 'exam', 'guides'] as const)
+      : (['practice', 'review', 'exam'] as const);
+  }
+
+  /** Arrow keys, Home and End move between tabs (roving tabindex). */
+  private onTabKey(e: KeyboardEvent): void {
+    const tabs = this.tabList();
+    const next = nextTabIndex(e.key, Math.max(0, tabs.indexOf(this.tab)), tabs.length);
+    if (next === null) return;
+    e.preventDefault();
+    const tab = tabs[next]!;
+    this.goTab(tab);
+    void this.updateComplete.then(() => {
+      (this.renderRoot.querySelector(`#tab-${tab}`) as HTMLElement | null)?.focus();
+    });
+  }
 
   private goTab(tab: Tab): void {
     this.tabTouched = true;

@@ -1,7 +1,7 @@
 /**
  * Theme mode: system preference, inherited from the suite when deployed on
  * the same origin (radiobook.ca shares localStorage with radiobook.ca/trainer/),
- * or overridden in-app via ◐.
+ * or overridden in-app via the theme button.
  *
  * Precedence: trainer's own choice > suite preference > system.
  */
@@ -72,7 +72,7 @@ export function setTrainerMode(mode: ThemeMode): void {
   }
 }
 
-/** The ◐ button: cycle system → light → dark. Returns the new mode. */
+/** The theme button: cycle system → light → dark. Returns the new mode. */
 export function cycleThemeMode(): ThemeMode {
   const current = document.documentElement.dataset.mode ?? initialThemeMode();
   const next: ThemeMode = current === 'system' ? 'light' : current === 'light' ? 'dark' : 'system';

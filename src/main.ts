@@ -8,7 +8,7 @@ import { CA_BASIC } from './data/exam-banks.js';
 import { attachCourseContent } from './data/course-content.js';
 import './components/exam-shell.js';
 
-// theme first: the stored ◐ preference, otherwise the OS preference applies.
+// theme first: the stored theme-button preference, otherwise the OS preference applies.
 applyInitialThemeMode();
 
 // This edition ships one interface language (see src/data/app-config.ts).

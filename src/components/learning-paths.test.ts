@@ -139,3 +139,42 @@ describe('edition: question-first missed drill', () => {
     expect(q(el, '.session-bar')!.textContent).toContain('1 / 3');
   });
 });
+
+describe('edition: keyboard tab pattern (WAI-ARIA tabs)', () => {
+  it('uses a roving tabindex and links the panel to the selected tab', async () => {
+    const el = await shell();
+    const tabs = [...el.shadowRoot!.querySelectorAll('button.tab')] as HTMLElement[];
+    expect(tabs.filter(b => b.tabIndex === 0).map(b => b.dataset.tab)).toEqual(['start']);
+    const panel = q(el, '[role="tabpanel"]')!;
+    expect(panel.getAttribute('aria-labelledby')).toBe('tab-start');
+    expect(tabs.every(b => b.getAttribute('aria-controls') === 'panel')).toBe(true);
+  });
+
+  it('ArrowRight, ArrowLeft, Home and End select and focus tabs', async () => {
+    const el = await shell();
+    const press = async (key: string) => {
+      const cur = q(el, 'button.tab[aria-selected="true"]')!;
+      cur.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+      await settle(el);
+    };
+    await press('ArrowRight');
+    expect(el.tab).toBe('course');
+    expect(el.shadowRoot!.activeElement?.id).toBe('tab-course');
+    await press('ArrowLeft');
+    await press('ArrowLeft');
+    expect(el.tab).toBe('guides'); // wraps
+    await press('Home');
+    expect(el.tab).toBe('start');
+    await press('End');
+    expect(el.tab).toBe('guides');
+    expect(q(el, '[role="tabpanel"]')!.getAttribute('aria-labelledby')).toBe('tab-guides');
+  });
+
+  it('draws the theme icon as an SVG that does not depend on fonts', async () => {
+    const el = await shell();
+    const btn = q(el, 'button.mode-btn')!;
+    expect(btn.querySelector('svg.mode-icon')).not.toBeNull();
+    expect(btn.textContent!.trim()).toBe('');
+    expect(btn.getAttribute('aria-label')).toBeTruthy();
+  });
+});
