@@ -19,6 +19,7 @@ questions, at no cost and with no account.
 > ISED's reference sheets. Use it online at
 > **https://airypotter.github.io/canadian-amateur-radio-course/**, or install
 > it and study offline. See the [roadmap](docs/ROADMAP.md) for what's next.
+> Current state and open items: [docs/STATUS.md](docs/STATUS.md).
 
 ## What you get
 
