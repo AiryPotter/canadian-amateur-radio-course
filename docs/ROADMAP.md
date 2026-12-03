@@ -115,6 +115,18 @@ reviewed items move to `reviewed`.
 - **Push 25:** final compliance review (attribution, verbatim data, no
   personal data, verified facts re-checked); tag **`v1.0.0`**.
 
-## After v1.0.0 (not scheduled)
-- Advanced Qualification, once ISED publishes its rewritten bank.
-- Community features: study-group tools and an instructor mode.
+## v1.1 — community and accessibility (scheduled, Pushes 26–30)
+Reading taken for "continue after v1.0.0": build what doesn't depend on the
+Advanced rewrite. ISED still serves the current Advanced bank, and RAC says
+the rewritten bank is expected in 2026, so Advanced content waits for it.
+
+| Phase | Goal | Pushes | Status |
+|---|---|---|---|
+| 9 Accessibility | Keyboard tab pattern (arrow keys, Home/End) and a font-independent theme icon | 27 | ⏳ |
+| 10 Instructor | Print the paper and the answer key for a group exam code, offline | 28 | ⏳ |
+| 11 Study groups | Back up and restore progress as a file (no accounts, no servers) | 29 | ⏳ |
+| 12 Watch & verify | ISED watch also flags a new Advanced bank; verify the US voice-ID rule | 30 | ⏳ |
+
+## After v1.1 (not scheduled)
+- Advanced Qualification, once ISED publishes its rewritten bank (the weekly
+  watch will flag it).

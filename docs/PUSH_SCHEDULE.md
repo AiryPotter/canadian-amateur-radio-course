@@ -35,6 +35,11 @@ here in the same push.
 | 23 | 2027-02-08 | 7 Polish | ISED reference sheets, optional 2-h timer, seeded group exams, trim unused banks from offline download | tests; precache contains Canadian Basic only | ✅ 2026-12-03 |
 | 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; release published | ✅ 2026-12-03 |
 | 25 | 2027-02-15 | 8 Release | Final compliance review; **`v1.0.0`** | checklist in LEGAL_AND_LICENSING.md satisfied; release published | ✅ 2026-12-03 |
+| 26 | 2026-12-03 | v1.1 Plan | Post-v1 roadmap and push rows | roadmap and schedule updated | ✅ 2026-12-03 |
+| 27 | 2026-12 | 9 Accessibility | Arrow-key/Home/End tab pattern with roving tabindex; SVG theme icon | keyboard tests; axe clean | ⏳ |
+| 28 | 2026-12 | 10 Instructor | Printable paper + separate answer key for a group code | same code → same paper as the exam; print CSS | ⏳ |
+| 29 | 2026-12 | 11 Study groups | Export/import progress as a JSON file | round-trip tests; bad files rejected | ⏳ |
+| 30 | 2026-12 | 12 Watch & verify | ISED watch covers the Advanced bank; verify US voice-ID rule from an official FCC source | workflow; lesson + VERIFIED_FACTS updated | ⏳ |
 
 **Release tags.** Pushing tags from the build session is refused (HTTP 403),
 so both releases were published on GitHub's Releases page on 2026-12-03:
