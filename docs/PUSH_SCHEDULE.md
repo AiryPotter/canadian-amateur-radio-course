@@ -33,7 +33,7 @@ here in the same push.
 | 21 | 2027-02-01 | 6 Fact-check | Independent review of B-005 … B-008 | 〃 | ✅ 2026-12-02 |
 | 22 | 2027-02-08 | 7 Guides | Booking your exam (incl. virtual), field radios (FRS/GMRS vs amateur), after you pass | guides in `docs/guides/` and in the app | ✅ 2026-12-03 |
 | 23 | 2027-02-08 | 7 Polish | ISED reference sheets, optional 2-h timer, seeded group exams, trim unused banks from offline download | tests; precache contains Canadian Basic only | ✅ 2026-12-03 |
-| 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; tag pushed | ⏳ |
+| 24 | 2027-02-15 | 8 Release | Accessibility and offline audits; `v1.0.0-rc.1` | audit findings fixed; tag pushed | ✅ 2026-12-03 |
 | 25 | 2027-02-15 | 8 Release | Final compliance review; **`v1.0.0`** | checklist in LEGAL_AND_LICENSING.md satisfied; tag pushed | ⏳ |
 
 ## Session checklist (for whoever runs a push)

@@ -99,7 +99,7 @@ export class ExamSession extends LitElement {
     .options .hint { font-size: 12.5px; color: var(--tl-text-muted, #255665); }
     .options input[type='checkbox'] { margin-right: 6px; }
     .refs { margin: 16px 0 0; font-size: 13px; }
-    .refs a { color: var(--tl-teal, #2f5e5b); }
+    .refs a { color: var(--tl-link, #2f5e5b); }
     .paper-code, .time-left { font-family: var(--font-mono, monospace); }
 
     button.primary {

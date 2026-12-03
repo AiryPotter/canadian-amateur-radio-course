@@ -1,6 +1,6 @@
 {
   "name": "canadian-amateur-radio-course",
-  "version": "0.2.0",
+  "version": "1.0.0-rc.1",
   "private": true,
   "description": "Open Source Canadian Amateur's Radio Operator Guild: free, open course and offline study app for the ISED Amateur Radio Operator Certificate (Basic Qualification). Built on the MIT-licensed Tartanleaf Ham Exam Trainer.",
   "type": "module",

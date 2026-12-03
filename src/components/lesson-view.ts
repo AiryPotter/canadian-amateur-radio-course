@@ -76,7 +76,7 @@ export class LessonView extends LitElement {
       border-radius: 0 8px 8px 0;
     }
     .body ul { padding-left: 22px; }
-    .body a { color: var(--tl-teal, #2f5e5b); }
+    .body a { color: var(--tl-link, #2f5e5b); }
 
     .sources { margin-top: 18px; font-size: 13px; }
     .sources h3 { font-size: 13px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: 0.06em; }

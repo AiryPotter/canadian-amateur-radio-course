@@ -49,7 +49,7 @@ export class GuidesView extends LitElement {
     .body table { border-collapse: collapse; margin: 12px 0; font-size: 14px; width: 100%; }
     .body th, .body td { border-bottom: 1px solid var(--tl-border, #e5e0d5); padding: 6px 10px; text-align: left; vertical-align: top; }
     .body ul, .body ol { padding-left: 22px; }
-    .body a { color: var(--tl-teal, #2f5e5b); }
+    .body a { color: var(--tl-link, #2f5e5b); }
     .body h2 { font-size: 18px; margin: 20px 0 6px; }
     .sources { margin-top: 18px; font-size: 13px; }
     .sources h3 { font-size: 13px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: 0.06em; }

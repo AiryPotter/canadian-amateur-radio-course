@@ -33,7 +33,7 @@ export class CourseMap extends LitElement {
     summary { cursor: pointer; padding: 12px 16px; display: flex; gap: 10px; align-items: baseline; }
     summary .code { font-family: var(--font-mono, monospace); font-size: 12px; color: var(--tl-text-muted, #255665); }
     summary .title { font-weight: 700; flex: 1; }
-    summary .count { font-family: var(--font-mono, monospace); font-size: 12px; color: var(--tl-teal, #2f5e5b); }
+    summary .count { font-family: var(--font-mono, monospace); font-size: 12px; color: var(--tl-link, #2f5e5b); }
     ol { list-style: none; margin: 0; padding: 0 10px 10px; }
     button.topic {
       width: 100%; display: flex; gap: 10px; align-items: baseline; text-align: left;

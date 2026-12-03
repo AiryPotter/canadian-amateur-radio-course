@@ -67,7 +67,7 @@ else, contact the ARSC and tell your examiner.
 
 ## Before you book: a checklist
 
-- [ ] You score 80% or more on mock exams in this app, more than once
-- [ ] You've practised with ISED's reference sheet
-- [ ] You have government-issued photo ID
-- [ ] For a virtual exam: camera, microphone, printer and a quiet room
+- You score 80% or more on mock exams in this app, more than once
+- You've practised with ISED's reference sheet
+- You have government-issued photo ID
+- For a virtual exam: camera, microphone, printer and a quiet room

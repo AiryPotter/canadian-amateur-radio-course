@@ -297,9 +297,15 @@ export class ExamShell extends LitElement {
 
     .tabs {
       display: flex;
+      flex-wrap: wrap; /* WCAG 1.4.10: no sideways scrolling on a 320 px screen */
       gap: 6px;
       padding: 10px 22px;
       background: var(--tl-chrome-bg, #255665);
+    }
+
+    @media (max-width: 560px) {
+      .tabs { padding: 8px 10px; gap: 4px; }
+      button.tab { padding: 8px 11px; border-radius: 8px; }
     }
 
     button.tab {
@@ -310,14 +316,16 @@ export class ExamShell extends LitElement {
       padding: 8px 18px;
       border-radius: 8px 8px 0 0;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     button.tab:hover { background: rgba(244, 239, 229, 0.16); }
     button.tab:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
     button.tab[aria-selected='true'] {
       background: var(--tl-choice-bg, #1d4258);
-      color: var(--tl-accent-alt, #f58a6a);
+      color: var(--tl-tab-active-fg, #173847);
       font-weight: 600;
+      box-shadow: inset 0 -3px 0 var(--tl-tab-active-line, #2f5e5b);
     }
 
     .content {
@@ -348,7 +356,7 @@ export class ExamShell extends LitElement {
     .ready-num {
       font-size: 22px;
       font-weight: 700;
-      color: var(--tl-teal, #2f5e5b);
+      color: var(--tl-link, #2f5e5b);
     }
 
     .ready-label {

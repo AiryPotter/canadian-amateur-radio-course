@@ -36,7 +36,7 @@ export class SiteFooter extends LitElement {
       text-underline-offset: 2px;
     }
 
-    a:hover { color: var(--tl-teal, #2f5e5b); }
+    a:hover { color: var(--tl-link, #2f5e5b); }
     a:focus-visible { outline: 3px solid var(--tl-navy, #173847); outline-offset: 2px; }
   `;
 

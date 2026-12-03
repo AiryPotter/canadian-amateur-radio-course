@@ -8,6 +8,9 @@ import { resolve } from 'node:path';
 // another host (e.g. BASE_PATH=/ for a custom domain root).
 const base = process.env.BASE_PATH ?? '/canadian-amateur-radio-course/';
 
+// Set by the edition-trim plugin once Vite resolves the build's outDir.
+let trimOutDir = resolve(__dirname, 'dist');
+
 export default defineConfig({
   base,
   build: {
@@ -38,8 +41,11 @@ export default defineConfig({
         if (/[\\/]src[\\/]data[\\/]banks[\\/](us-tech|us-general|us-extra|ca-advanced)\.json$/.test(id)) return '[]';
         return undefined;
       },
+      configResolved(config: { root: string; build: { outDir: string } }) {
+        trimOutDir = resolve(config.root, config.build.outDir);
+      },
       closeBundle() {
-        rmSync(resolve(__dirname, 'dist', 'figures'), { recursive: true, force: true });
+        rmSync(resolve(trimOutDir, 'figures'), { recursive: true, force: true });
       },
     },
     VitePWA({

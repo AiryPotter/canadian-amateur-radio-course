@@ -30,7 +30,7 @@ export class StartHere extends LitElement {
     .icon { font-size: 24px; }
     .name { font-size: 17px; font-weight: 700; }
     .desc { font-size: 14px; line-height: 1.45; color: var(--tl-text-muted, #255665); }
-    .meta { font-family: var(--font-mono, monospace); font-size: 11.5px; color: var(--tl-teal, #2f5e5b); margin-top: auto; }
+    .meta { font-family: var(--font-mono, monospace); font-size: 11.5px; color: var(--tl-link, #2f5e5b); margin-top: auto; }
     .facts { margin-top: 18px; font-size: 13.5px; line-height: 1.55; color: var(--tl-text-muted, #255665);
       border-left: 3px solid var(--tl-sage, #97a28a); padding: 4px 0 4px 12px; }
   `;
