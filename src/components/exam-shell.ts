@@ -31,6 +31,7 @@ import './lesson-view.js';
 import './start-here.js';
 import './course-map.js';
 import './guides-view.js';
+import './progress-backup.js';
 import { COURSE } from '../data/course-content.js';
 import { COURSE_COMPLETED_KEY, STUDY_PLAN_KEY, markCompleted, missedIdentities, nextTopic, studyPlanFromExam, type PathId, type StudyPlan } from '../lib/learning-paths.js';
 import './review-session.js';
@@ -485,6 +486,10 @@ export class ExamShell extends LitElement {
             .plan="${this.plan}"
             @choose-path="${(e: CustomEvent) => this.choosePath(e.detail.path as PathId)}"
           ></start-here>
+          <progress-backup
+            .store="${this.progress}"
+            @progress-restored="${() => { void this.loadPaths(); void this.refreshSectionStats(); }}"
+          ></progress-backup>
         ` : this.tab === 'guides' ? html`<guides-view></guides-view>` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
           <review-session
             .store="${this.progress}"

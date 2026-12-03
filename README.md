@@ -41,7 +41,8 @@ questions, at no cost and with no account.
 - **Three ways to study:** a guided course, question-first drilling (with a
   "missed questions" drill), or test-first with a personal study plan.
 - **Works offline** and installs on phones and computers.
-- **No accounts, no ads, no tracking.** Your progress stays on your device.
+- **No accounts, no ads, no tracking.** Your progress stays on your device;
+  save it to a backup file to keep a copy or move to another device.
 
 ## The exam at a glance
 

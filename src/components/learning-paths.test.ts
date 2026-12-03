@@ -178,3 +178,19 @@ describe('edition: keyboard tab pattern (WAI-ARIA tabs)', () => {
     expect(btn.getAttribute('aria-label')).toBeTruthy();
   });
 });
+
+describe('edition: restoring a backup refreshes the course', () => {
+  it('a restored course.completed list shows on Start here', async () => {
+    const el = await shell();
+    const backup = q(el, 'progress-backup') as any;
+    expect(backup).not.toBeNull();
+    const text = JSON.stringify({
+      app: 'canadian-amateur-radio-course', kind: 'progress-backup', exportedAt: '2026-12-03T00:00:00.000Z',
+      bundle: { version: 1, records: {}, examSessions: [], attempts: [], settings: { 'course.completed': ['B-001-001', 'B-001-002'] } },
+    });
+    expect(await backup.restoreText(text)).toBe(true);
+    await settle(el);
+    await settle(el);
+    expect((q(el, 'start-here') as any).completed).toBe(2);
+  });
+});
