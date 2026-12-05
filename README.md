@@ -33,7 +33,7 @@ also Step 1 on the app's **Start here** tab.
 |---|---|
 | Find an examiner near you | [Accredited examiners](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/accredited-examiners) → *Accredited examiner search* |
 | Take a practice exam online (not official) | [Amateur radio exam generator](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator) → *Basic practice exam* |
-| See all the official questions | [Amateur radio exam generator](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator) → *Print all basic questions* (PDF); also in this repo: [`data/raw/ca/basic/`](data/raw/ca/basic/) |
+| See all the official questions | [Amateur radio exam generator](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator) → *Print all basic questions* (PDF). In this repo: the **[study pack](docs/study-pack/README.md)** (each question with its answer and our explanation) |
 | Get the reference sheet allowed in the exam | Same page → *Reference Material for Amateur Radio Exam – Basic Qualification*; also in [`public/reference/`](public/reference/) |
 | Read the rules examiners follow | [RIC-1, Guide for Examiners](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-1-guide-examiners-accredited-conduct-examinations-amateur-radio-operator-certificates) |
 | Ask ISED about exams or certificates | [Amateur Radio Service Centre](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us) · [District offices (RIC-66)](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-66-addresses-and-telephone-numbers-district-offices) |
@@ -51,6 +51,9 @@ also Step 1 on the app's **Start here** tab.
 - **Plain-language lessons and explanations** for all 100 topics and all
   984 questions, fact-checked against official sources (see
   [content/](content/)).
+- **Study pack:** [one readable page per exam module](docs/study-pack/README.md)
+  with every question, its choices, the correct answer, our explanation and
+  the lesson, generated from ISED's bank so the wording is exact.
 - **For study groups and instructors:** a 6-character group code gives
   everyone the same practice paper, and an instructor can print that paper
   and its answer key straight from the Exam tab. Practice papers are not

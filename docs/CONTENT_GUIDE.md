@@ -111,3 +111,10 @@ these:
 - [ ] every claim traces to a listed source
 - [ ] no question wording copied
 - [ ] `npm run validate` is green
+
+## Study pack
+
+`npm run content` also writes `docs/study-pack/` (one page per module: each
+ISED question verbatim with its choices, the correct answer, the "Why" note
+and the topic's lesson). Never edit those pages: change `content/` and run
+`npm run content`. `npm run content:check` fails if they are out of date.

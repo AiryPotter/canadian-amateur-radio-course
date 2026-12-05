@@ -34,6 +34,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 
 import { dirname, join, relative } from 'node:path';
 import { Marked } from 'marked';
 import { parse as parseYaml } from 'yaml';
+import { buildStudyPack, STUDY_DIR } from './study-pack.js';
 
 export const CONTENT_DIR = 'content/basic';
 export const OUTPUT_PATH = 'src/data/content/ca-basic.json';
@@ -287,10 +288,17 @@ function main(): void {
   const text = serialize(content);
   const topics = Object.keys(content.topics).length;
   const expl = Object.keys(content.explanations).length;
+  const pack = buildStudyPack('.');
   if (check) {
     const current = existsSync(OUTPUT_PATH) ? readFileSync(OUTPUT_PATH, 'utf8') : '';
     if (current !== text) {
       console.error(`content: ${OUTPUT_PATH} is stale. Run \`npm run content\` and commit the result.`);
+      process.exit(1);
+    }
+    const stale = [...pack].filter(([path, page]) => !existsSync(path) || readFileSync(path, 'utf8') !== page).map(([path]) => path);
+    const extra = existsSync(STUDY_DIR) ? readdirSync(STUDY_DIR).map(f => `${STUDY_DIR}/${f}`).filter(f => !pack.has(f)) : [];
+    if (stale.length || extra.length) {
+      console.error(`content: study pack is stale (${[...stale, ...extra].join(', ')}). Run \`npm run content\` and commit the result.`);
       process.exit(1);
     }
     console.log(`content: OK. ${topics}/100 topics, ${expl}/984 explanations, ${Object.keys(content.guides).length} guides.`);
@@ -298,7 +306,9 @@ function main(): void {
   }
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, text);
-  console.log(`content: wrote ${OUTPUT_PATH}. ${topics}/100 topics, ${expl}/984 explanations, ${Object.keys(content.guides).length} guides.`);
+  mkdirSync(STUDY_DIR, { recursive: true });
+  for (const [path, page] of pack) writeFileSync(path, page);
+  console.log(`content: wrote ${OUTPUT_PATH} and ${pack.size} study-pack pages. ${topics}/100 topics, ${expl}/984 explanations, ${Object.keys(content.guides).length} guides.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

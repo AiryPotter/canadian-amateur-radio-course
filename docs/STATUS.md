@@ -8,7 +8,7 @@ _Last updated: 2026-12-05. Version on `main`: **1.1.0**._
 |---|---|
 | v1.0.0 (Phases 1–8, Pushes 1–25) | ✅ Released on GitHub (v1.0.0, v1.0.0-rc.1) |
 | v1.1 (Phases 9–12, Pushes 26–30) | ✅ On `main` and deployed. **Release not yet published** (waiting on the owner's audit) |
-| Content | 100 lessons, 984 explanations (all `reviewed`), 3 guides, ISED reference sheets |
+| Content | 100 lessons, 984 explanations (all `reviewed`), 3 guides, ISED reference sheets, and a generated study pack (`docs/study-pack/`) |
 | Checks at hand-off | `npm run validate` green (209 tests); axe: 0 violations on 20 screens, light and dark, plus the instructor panel and answer key (re-run 2026-12-05 after fixing a dark-mode contrast bug from Pushes 28–29); GitHub Validate, Deploy and ISED-watch runs all green |
 | Live site | https://airypotter.github.io/canadian-amateur-radio-course/ (public repos only on GitHub Free; see below) |
 

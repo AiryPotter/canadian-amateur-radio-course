@@ -73,6 +73,8 @@ not traced to an official source as unverified.
   `src/data/content/ca-basic.json`. `src/data/course-content.ts` exposes
   `lessonFor()` and `attachCourseContent()` (main.ts attaches explanations
   beside the bank). Rules: [`docs/CONTENT_GUIDE.md`](docs/CONTENT_GUIDE.md).
+  The same build writes the study pack, `docs/study-pack/<module>.md`
+  (`scripts/study-pack.ts`): generated only, never edited by hand.
   When writing content: every claim needs a cited official source, never
   copy question wording, and status stays `draft` until Phase 6 review.
 - Practical guides: `docs/guides/*.md` → compiled into the same content JSON
