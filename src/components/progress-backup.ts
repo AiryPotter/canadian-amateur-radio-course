@@ -24,7 +24,7 @@ export class ProgressBackup extends LitElement {
     button, label.file {
       font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 8px; cursor: pointer;
       border: 1px solid var(--tl-border, #e5e0d5);
-      background: var(--tl-card-bg, #fff); color: var(--tl-text, #173847);
+      background: var(--tl-surface, #fff); color: var(--tl-text, #173847);
     }
     button:focus-visible, label.file:focus-within { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
     input[type='file'] { position: absolute; width: 1px; height: 1px; opacity: 0; }

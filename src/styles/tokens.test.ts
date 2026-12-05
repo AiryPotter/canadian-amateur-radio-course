@@ -56,3 +56,19 @@ describe('colour contrast (WCAG 2.1 AA, 4.5:1 for text)', () => {
     expect(contrast(dark['tl-tab-active-line']!, dark['tl-choice-bg']!)).toBeGreaterThanOrEqual(3);
   });
 });
+
+describe('components only use colour tokens that exist', () => {
+  it('every var(--tl-…) in src/components is defined in tokens.css', async () => {
+    const { readFileSync, readdirSync } = await import('node:fs');
+    const tokens = readFileSync('src/styles/tokens.css', 'utf8');
+    const defined = new Set([...tokens.matchAll(/(--tl-[a-z0-9-]+)\s*:/g)].map(m => m[1]));
+    const missing: string[] = [];
+    for (const f of readdirSync('src/components').filter(n => n.endsWith('.ts') && !n.endsWith('.test.ts'))) {
+      const src = readFileSync(`src/components/${f}`, 'utf8');
+      for (const m of src.matchAll(/var\((--tl-[a-z0-9-]+)/g)) {
+        if (!defined.has(m[1]!)) missing.push(`${f}: ${m[1]}`);
+      }
+    }
+    expect([...new Set(missing)]).toEqual([]);
+  });
+});

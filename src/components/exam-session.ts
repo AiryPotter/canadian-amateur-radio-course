@@ -135,7 +135,7 @@ export class ExamSession extends LitElement {
     question-card { margin-bottom: 12px; }
     details.instructor { margin-top: 14px; }
     details.instructor summary { cursor: pointer; }
-    details.instructor button { margin: 4px 8px 0 0; font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 8px; cursor: pointer; border: 1px solid var(--tl-border, #e5e0d5); background: var(--tl-card-bg, #fff); color: var(--tl-text, #173847); }
+    details.instructor button { margin: 4px 8px 0 0; font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 8px; cursor: pointer; border: 1px solid var(--tl-border, #e5e0d5); background: var(--tl-surface, #fff); color: var(--tl-text, #173847); }
     details.instructor button:focus-visible, details.instructor summary:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
 
     .verdict {

@@ -30,7 +30,7 @@ export class PaperPrint extends LitElement {
     button {
       font: inherit; padding: 8px 16px; border-radius: 8px; cursor: pointer;
       border: 1px solid var(--tl-border, #e5e0d5);
-      background: var(--tl-card-bg, #fff); color: var(--tl-text, #173847);
+      background: var(--tl-surface, #fff); color: var(--tl-text, #173847);
     }
     button.primary { background: var(--tl-teal, #2f5e5b); color: #fff; border-color: transparent; font-weight: 600; }
     button:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
