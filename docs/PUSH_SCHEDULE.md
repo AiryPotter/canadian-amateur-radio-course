@@ -43,6 +43,7 @@ here in the same push.
 | 31 | 2026-12-03 | Hand-off | Status page and audit checklist before the owner's review | docs/STATUS.md | ✅ 2026-12-03 |
 | 32 | 2026-12-05 | Exam-first | "How to take the exam" first (Start here Step 1, README); official ISED links; README reference list; print-from-home update | guide, Start here and link tests | ✅ 2026-12-05 |
 | 33 | 2026-12-05 | Fix | Dark-mode contrast of the backup and instructor buttons (undefined colour token since Pushes 28–29) | token guard test; axe incl. instructor panel and key | ✅ 2026-12-05 |
+| 34 | 2026-12-05 | Content fix | B-001-008 lists all seven RIC-3 s. 4.5.1 points, the Honours line, and notes Morse is out of scope | content:check | ✅ 2026-12-05 |
 
 **Release tags.** Pushing tags from the build session is refused (HTTP 403),
 so both releases were published on GitHub's Releases page on 2026-12-03:

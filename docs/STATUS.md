@@ -28,9 +28,7 @@ a verified US identification rule in B-001-021.
 4. **v1.1.0 release** isn't published (target commit `b78facc`).
 5. **Radiocommunication Act amendment of 2026-11-01** not reviewed section by
    section. Penalties (s. 9–10) re-checked and unchanged.
-6. **B-001-008's privileges list** gives 4 of the 7 RIC-3 s. 4.5.1 points
-   (all 7 are taught across B-001); proposed fix pending.
-7. **Advanced Qualification** waits for ISED's rewritten bank
+6. **Advanced Qualification** waits for ISED's rewritten bank
    (`data/watch.json`; the weekly watch fails when it changes).
 
 ## Suggested audit checklist
