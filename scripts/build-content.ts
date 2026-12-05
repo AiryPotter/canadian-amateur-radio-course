@@ -232,6 +232,10 @@ function guideFiles(root: string): string[] {
 }
 
 /** Compile one practical guide. Errors are collected, never thrown. */
+/** Official links in guides open in a new tab, so the app stays open. */
+export const externalLinks = (html: string): string =>
+  html.replace(/<a href="(https:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
+
 export function compileGuide(file: string, text: string): { id: string | null; guide: GuideContent | null; errors: string[] } {
   const errors: string[] = [];
   const fail = (msg: string) => errors.push(`${file}: ${msg}`);
@@ -264,8 +268,11 @@ export function compileGuide(file: string, text: string): { id: string | null; g
   }
   if (RAW_HTML.test(body)) fail('raw HTML is not allowed; use Markdown only');
   if (body.trim().length < 400) fail('guide body is too short');
+  for (const m of body.matchAll(/\]\((\S+?)\)/g)) {
+    if (!/^https:\/\//.test(m[1]!)) fail(`links must be full https URLs: ${m[1]}`);
+  }
   if (errors.length) return { id, guide: null, errors };
-  return { id, guide: { title, order, summary, checked, html: md(body), sources, file }, errors };
+  return { id, guide: { title, order, summary, checked, html: externalLinks(md(body)), sources, file }, errors };
 }
 
 export const serialize = (c: CourseContent) => JSON.stringify(c, null, 2) + '\n';

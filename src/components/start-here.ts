@@ -31,6 +31,14 @@ export class StartHere extends LitElement {
     .name { font-size: 17px; font-weight: 700; }
     .desc { font-size: 14px; line-height: 1.45; color: var(--tl-text-muted, #255665); }
     .meta { font-family: var(--font-mono, monospace); font-size: 11.5px; color: var(--tl-link, #2f5e5b); margin-top: auto; }
+    .exam-first { margin: 0 0 20px; padding: 14px 18px; border-radius: 12px;
+      background: var(--tl-surface, #fff); border: 1px solid var(--tl-border, #e5e0d5);
+      border-left: 4px solid var(--tl-teal, #2f5e5b); font-size: 14.5px; line-height: 1.5; }
+    .exam-first h3, h3.step2 { margin: 0 0 6px; font-size: 16px; }
+    .exam-first p { margin: 0 0 8px; }
+    button.exam-guide { font: inherit; font-weight: 600; padding: 8px 14px; border-radius: 8px; cursor: pointer;
+      border: none; background: var(--tl-teal, #2f5e5b); color: #fff; }
+    button.exam-guide:focus-visible { outline: 3px solid var(--tl-coral, #f58a6a); outline-offset: 2px; }
     .facts { margin-top: 18px; font-size: 13.5px; line-height: 1.55; color: var(--tl-text-muted, #255665);
       border-left: 3px solid var(--tl-sage, #97a28a); padding: 4px 0 4px 12px; }
   `;
@@ -44,6 +52,13 @@ export class StartHere extends LitElement {
     return html`
       <h2>${t('start.title')}</h2>
       <p class="lede">${t('start.lede')}</p>
+      <section class="exam-first" aria-labelledby="step1-h">
+        <h3 id="step1-h">${t('start.step1')}</h3>
+        <p>${t('start.facts')}</p>
+        <p>${t('start.step1Body')}</p>
+        <button class="exam-guide" @click="${() => this.dispatchEvent(new CustomEvent('open-guide', { detail: { id: 'book-your-exam' } }))}">${t('start.step1Btn')} →</button>
+      </section>
+      <h3 class="step2">${t('start.step2')}</h3>
       <div class="cards" role="list">
         <button class="card guided" role="listitem" @click="${() => this.choose('guided')}">
           <span class="icon" aria-hidden="true">🧭</span>
@@ -64,7 +79,6 @@ export class StartHere extends LitElement {
           <span class="meta">${plan ? t('start.testPlan', { n: plan.topics.length }) : t('start.testMeta')}</span>
         </button>
       </div>
-      <p class="facts">${t('start.facts')}</p>
       ${nothing}
     `;
   }

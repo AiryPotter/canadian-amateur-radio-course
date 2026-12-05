@@ -18,6 +18,23 @@ describe('practical guides', () => {
     }
   });
 
+  it('the exam guide comes first and links the official ISED pages', () => {
+    const book = guideList()[0]!;
+    expect(book.id).toBe('book-your-exam');
+    expect(book.title).toBe('How to take the exam');
+    for (const page of ['accredited-examiners', 'amateur-radio-exam-generator', 'contact-us', 'ric-1-guide-examiners', 'ric-66-addresses']) {
+      expect(book.html).toContain(page);
+    }
+    expect(book.html).toContain('no self-serve official exam');
+    expect(book.html).toMatch(/target="_blank" rel="noopener noreferrer"/);
+  });
+
+  it('opens a guide straight away when given initialId', async () => {
+    const el = await fixture<GuidesView>(html`<guides-view .initialId="${'book-your-exam'}"></guides-view>`);
+    await el.updateComplete;
+    expect(el.shadowRoot!.querySelector('h2')!.textContent).toContain('How to take the exam');
+  });
+
   it('never stores examiner personal data, only a link to ISED\'s live search', () => {
     const book = guideList().find(g => g.id === 'book-your-exam')!;
     expect(book.html).not.toMatch(/@|\(\d{3}\)\s?\d{3}-\d{4}|\d{3}-\d{3}-\d{4}/);

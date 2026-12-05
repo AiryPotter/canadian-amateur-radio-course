@@ -3,8 +3,12 @@ id: after-you-pass
 title: After you pass
 order: 3
 summary: Getting your certificate and call sign, your first contact, and finding a club.
-checked: 2026-12-03
+checked: 2026-12-05
 sources:
+  - label: ISED, Amateur radio operator certificate services (print-from-home notice, October 2026)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en
+  - label: ISED, Amateurs and clubs (new amateur application; web profile; authentication key)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateurs-and-clubs
   - label: ISED, Amateurs and clubs (new amateur application, call sign search)
     url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/node/2
   - label: ISED, RIC-9 Call Sign Policy, s. 3.0 (no fee for your first call sign; $60 to change one)
@@ -23,11 +27,17 @@ sources:
 
 1. Your **examiner submits your scores** to ISED.
 2. ISED **emails you an authentication key**.
-3. Create a user account on ISED's *Amateur radio operator certificate
-   services* site, then complete the **New amateur application** using
-   your key. This applies for your certificate and your **first call sign**.
+3. Create a **web profile** on ISED's
+   [Amateur radio operator certificate services](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en)
+   site, then complete the **New amateur application** (under
+   [Amateurs and clubs](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateurs-and-clubs))
+   using your key. This applies for your certificate and your **first call
+   sign**.
 4. Use **Available call sign search** to pick one you like. Call signs are
    assigned by **province** (VE3 or VA3 in Ontario, for example).
+5. **Print your certificate yourself.** Since October 2026 you log in to
+   your web profile and download it as a PDF; ISED no longer prints and
+   mails certificates.
 
 Your **first call sign carries no fee**. Changing it later costs **$60**
 (RIC-9 s. 3.0).

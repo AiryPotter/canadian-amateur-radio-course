@@ -41,6 +41,7 @@ here in the same push.
 | 29 | 2026-12 | 11 Study groups | Export/import progress as a JSON file | round-trip tests; bad files rejected | ✅ 2026-12-03 |
 | 30 | 2026-12 | 12 Watch & verify | ISED watch covers the Advanced bank; verify US voice-ID rule from an official FCC source | workflow; lesson + VERIFIED_FACTS updated | ✅ 2026-12-03 |
 | 31 | 2026-12-03 | Hand-off | Status page and audit checklist before the owner's review | docs/STATUS.md | ✅ 2026-12-03 |
+| 32 | 2026-12-05 | Exam-first | "How to take the exam" first (Start here Step 1, README); official ISED links; README reference list; print-from-home update | guide, Start here and link tests | ✅ 2026-12-05 |
 
 **Release tags.** Pushing tags from the build session is refused (HTTP 403),
 so both releases were published on GitHub's Releases page on 2026-12-03:

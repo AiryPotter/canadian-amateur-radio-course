@@ -194,3 +194,31 @@ describe('edition: restoring a backup refreshes the course', () => {
     expect((q(el, 'start-here') as any).completed).toBe(2);
   });
 });
+
+describe('edition: Start here puts the exam guide first', () => {
+  it('Step 1 comes before the learning paths and opens the exam guide', async () => {
+    const el = await shell();
+    const sh = q(el, 'start-here') as any;
+    await sh.updateComplete;
+    const root = sh.shadowRoot as ShadowRoot;
+    const step1 = root.querySelector('section.exam-first')!;
+    const cards = root.querySelector('.cards')!;
+    expect(step1).not.toBeNull();
+    expect(step1.compareDocumentPosition(cards) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(step1.textContent).toContain('100 multiple-choice questions');
+    (root.querySelector('button.exam-guide') as HTMLButtonElement).click();
+    await settle(el);
+    expect(el.tab).toBe('guides');
+    const gv = q(el, 'guides-view') as any;
+    await gv.updateComplete;
+    expect(gv.shadowRoot.querySelector('h2').textContent).toContain('How to take the exam');
+    // leaving and coming back shows the guide list, not a stale open guide
+    (q(el, 'button.tab[data-tab="start"]') as HTMLButtonElement).click();
+    await settle(el);
+    (q(el, 'button.tab[data-tab="guides"]') as HTMLButtonElement).click();
+    await settle(el);
+    const gv2 = q(el, 'guides-view') as any;
+    await gv2.updateComplete;
+    expect(gv2.shadowRoot.querySelectorAll('button.card').length).toBe(3);
+  });
+});

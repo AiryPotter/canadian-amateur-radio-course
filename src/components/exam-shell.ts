@@ -484,13 +484,14 @@ export class ExamShell extends LitElement {
             .totalTopics="${this.bank.sections.length}"
             .lessons="${Object.keys(COURSE.topics).length}"
             .plan="${this.plan}"
+            @open-guide="${(e: CustomEvent) => this.openGuide(e.detail.id as string)}"
             @choose-path="${(e: CustomEvent) => this.choosePath(e.detail.path as PathId)}"
           ></start-here>
           <progress-backup
             .store="${this.progress}"
             @progress-restored="${() => { void this.loadPaths(); void this.refreshSectionStats(); }}"
           ></progress-backup>
-        ` : this.tab === 'guides' ? html`<guides-view></guides-view>` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
+        ` : this.tab === 'guides' ? html`<guides-view .initialId="${this.guideToOpen}"></guides-view>` : this.tab === 'course' ? this.renderStudy('course') : this.tab === 'practice' ? this.renderStudy('practice') : this.tab === 'review' ? html`
           <review-session
             .store="${this.progress}"
             .bank="${this.bank.id}"
@@ -602,7 +603,16 @@ export class ExamShell extends LitElement {
     });
   }
 
+  /** Guide that the Guides tab opens straight away (set from Start here). */
+  @state() private guideToOpen: string | null = null;
+
+  private openGuide(id: string): void {
+    this.goTab('guides');
+    this.guideToOpen = id;
+  }
+
   private goTab(tab: Tab): void {
+    this.guideToOpen = null;
     this.tabTouched = true;
     this.tab = tab;
     this.view = { kind: 'practice-pick' };

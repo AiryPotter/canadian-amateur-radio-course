@@ -119,6 +119,27 @@ issues: RBR-4 Issue 3 (July 2022), RIC-3 Issue 5 (March 2022), RIC-1 Issue 8
 2022), EMCAB-2 Issue 1 (1994), RSS-210 Issue 11 (June 2024), Safety Code 6
 (2015).
 
+## Exam process and links (checked 2026-12-05)
+
+- The official exam is given by an accredited examiner; ISED's exam
+  generator is "a learning aid for prospective amateurs and administrative
+  tool for accredited examiners" (ISED certificate services home page,
+  modified 2026-11-10). Examiner search: *Accredited examiners* page.
+- **Print-from-home certificates (notice dated 2026-10-28):** the Amateur
+  Radio Service Centre no longer prints and mails certificates; you
+  download a PDF from your web profile. "Account" is now "web profile".
+- New amateurs: examiner submits scores → emailed authentication key → web
+  profile → *New amateur application* (Amateurs and clubs page, modified
+  2026-10-28).
+- *Radiocommunication Act*: current to 2026-11-12, last amended 2026-11-01.
+  s. 9(1)(a)–(b) and s. 10(1) (individual: up to $5,000 and/or one year)
+  re-checked and unchanged. The content of the 2026-11-01 amendment was not
+  reviewed section by section; see docs/STATUS.md.
+- *Radiocommunication Regulations*: current to 2026-11-12, last amended
+  2021-04-01.
+- RIC-66 (district offices), issued 2018-08-30, page modified 2026-09-21.
+  Linked only; no addresses or numbers are copied into this repository.
+
 ## US identification rule for Canadian visitors (checked 2026-12-03)
 
 47 CFR 97.119(g): a station operating in the US under reciprocal authority

@@ -72,6 +72,15 @@ describe('content compiler rules', () => {
     expect(bad.errors.join()).toContain('source');
   });
 
+  it('guide links must be full https URLs and open in a new tab', () => {
+    const base = `---\nid: sample\ntitle: Sample\norder: 1\nsummary: A sample guide.\nchecked: 2026-12-03\nsources:\n  - label: ISED\n    url: https://ised-isde.canada.ca/\n---\n\n${'Plain words about the exam. '.repeat(20)}\n`;
+    const ok = compileGuide('docs/guides/sample.md', base + 'See [ISED](https://ised-isde.canada.ca/site/x).\n');
+    expect(ok.errors).toEqual([]);
+    expect(ok.guide!.html).toContain('<a href="https://ised-isde.canada.ca/site/x" target="_blank" rel="noopener noreferrer"');
+    expect(compileGuide('docs/guides/sample.md', base + 'See [search](http://apc-cap.ic.gc.ca/x).\n').errors.join()).toContain('https');
+    expect(compileGuide('docs/guides/sample.md', base + 'See [here](/local).\n').errors.join()).toContain('https');
+  });
+
   it('checks file name, folder, status and sources', () => {
     expect(compileTopic('content/basic/B-001/B-001-002.md', topicFile(), bank).errors.join()).toContain('does not match topic');
     expect(compileTopic('content/basic/B-002/B-001-001.md', topicFile(), bank).errors.join()).toContain('must live in content/basic/B-001/');

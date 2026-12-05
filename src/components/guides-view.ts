@@ -14,7 +14,13 @@ type GuideEntry = Guide & { id: string };
 @customElement('guides-view')
 export class GuidesView extends LitElement {
   @property({ attribute: false }) guides: GuideEntry[] = guideList();
+  /** Guide to open on first render (e.g. from Start here's Step 1). */
+  @property({ attribute: false }) initialId: string | null = null;
   @state() private openId: string | null = null;
+
+  protected willUpdate(changed: Map<string, unknown>): void {
+    if (changed.has('initialId') && this.initialId) this.openId = this.initialId;
+  }
 
   static styles = css`
     :host {

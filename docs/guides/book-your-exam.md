@@ -1,30 +1,65 @@
 ---
 id: book-your-exam
-title: Booking your exam
+title: How to take the exam
 order: 1
-summary: Find an accredited examiner, choose in person or virtual, and know what to bring.
-checked: 2026-12-03
+summary: Start here. How the official exam works, the official ISED links to find an examiner and practise, and what to bring.
+checked: 2026-12-05
 sources:
+  - label: ISED, Amateur radio operator certificate services (home page)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en
   - label: ISED, Accredited examiners (examiner search)
-    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/node/4
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/accredited-examiners
   - label: ISED, RIC-1 Issue 8, Guide for Examiners (s. 6.4 accessibility, 7.2 exam rules, 7.2.1 virtual exams, 7.3 pass marks)
-    url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/40
+    url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-1-guide-examiners-accredited-conduct-examinations-amateur-radio-operator-certificates
+  - label: ISED, RIC-3 Issue 5, s. 5.1 (the Basic examination)
+    url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service
+  - label: ISED, Amateur radio exam generator (practice exams; reference material)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator
   - label: ISED, Amateur radio FAQ (no examiner nearby; retesting)
     url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions
-  - label: ISED, Amateur radio exam generator and Downloads (approved reference sheet)
-    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator
+  - label: ISED, Amateur Radio Service Centre (contact us)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us
+  - label: ISED, RIC-66, Addresses and Telephone Numbers of District Offices
+    url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-66-addresses-and-telephone-numbers-district-offices
 ---
+
+**Read this first.** The official Basic exam is given by an **ISED-accredited
+examiner**, in person or by video. There is **no self-serve official exam
+online**. ISED's own online exams are for practice only.
+
+## Official links
+
+| You want to… | Official ISED page |
+|---|---|
+| Find an examiner near you | [Accredited examiners](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/accredited-examiners) → *Accredited examiner search* (by area code, city or province) |
+| Take a practice exam online (not official) | [Amateur radio exam generator](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator) → *Basic practice exam* (100 questions) |
+| Get the reference sheet allowed in the exam | [Amateur radio exam generator](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateur-radio-exam-generator) → *Reference Material for Amateur Radio Exam – Basic Qualification* (also in this app's **Exam** tab) |
+| Read the exam rules examiners follow | [RIC-1, Guide for Examiners](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-1-guide-examiners-accredited-conduct-examinations-amateur-radio-operator-certificates) |
+| Ask ISED about exams or certificates | [Amateur Radio Service Centre](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us) |
+| Reach your local ISED district office | [RIC-66, district offices](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-66-addresses-and-telephone-numbers-district-offices) |
+| Apply for your certificate after you pass | [Amateurs and clubs](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateurs-and-clubs); see the **After you pass** guide |
+
+## The exam in brief
+
+- **100 multiple-choice questions**, one from each of the 100 topics in
+  ISED's Basic question bank (RIC-3 s. 5.1). This course follows the same
+  topics.
+- **70%** passes. **80% or more** gives **Basic with Honours**, which adds
+  the bands below 30 MHz.
 
 ## 1. Find an examiner
 
 Canadian exams are run by **accredited examiners**: volunteers, clubs and
 schools that ISED has approved. Use ISED's **Accredited examiner search**
-(by area code, city or province) and contact one directly to set a time.
+(by area code, city or province, on the
+[Accredited examiners](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/accredited-examiners)
+page) and contact one directly to set a time.
 This course never stores examiner names or contact details; always use
 ISED's live search.
 
-**No examiner near you?** ISED's FAQ says to contact the **Amateur Radio
-Service Centre (ARSC)** to talk about your options.
+**No examiner near you?** ISED's FAQ says to contact the
+[Amateur Radio Service Centre (ARSC)](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us)
+to talk about your options.
 
 ## 2. In person or virtual
 
