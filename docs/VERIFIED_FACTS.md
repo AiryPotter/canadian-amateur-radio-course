@@ -155,9 +155,15 @@ September 2007), RBR-4 (Issue 3) and two forms:
   or send it to the ARSC; s. 4.4: also used for renewal. Examiners need
   Basic, Morse code (5 wpm) and Advanced, and must be 18+ (s. 3.2).
 
-Both are XFA (Adobe LiveCycle/Designer) forms: they render only in Adobe
-Acrobat Reader. Their field text couldn't be extracted here, so the course
-describes them by title and by what RIC-1 says, nothing more.
+Both are dynamic XFA forms (`NeedsRendering` true), encrypted with an empty
+open password, and carry Adobe usage rights (UR3). The ordinary PDF page is
+only a "Please wait…" placeholder. Checked 2026-12-07: pdf.js (Firefox's
+viewer) renders both (`isPureXfa`); Firefox enabled XFA in release 93.
+ISED-ISDE2381E's XFA template (read 2026-12-07): request types New,
+Re-examination, Advanced, Morse Code, Address Change, Additional Call Sign,
+Reinstate a Certificate; applicant details and three call sign choices; an
+"Examiner use only" block (scores, examiner number). It is dated 2016/06 and
+still names Industry Canada and an older ARSC email address.
 
 ## US identification rule for Canadian visitors (checked 2026-12-03)
 

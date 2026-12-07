@@ -3,7 +3,7 @@
 The official documents ISED lists for the amateur radio service, with what
 each one is for. Checked against ISED's
 [Amateur radio publications page](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/publications)
-on 2026-12-07. Back to [How to take the exam](../book-your-exam.md).
+on 2026-12-07 (form contents read on the same day). Back to [How to take the exam](../book-your-exam.md).
 
 **Always download forms from ISED** (links below) before you use them, in
 case they have changed. The copies in this folder are for reference only.
@@ -12,13 +12,25 @@ case they have changed. The copies in this folder are for reference only.
 
 | Form | What it is | Who uses it | Official page | Copy here |
 |---|---|---|---|---|
-| **ISED-ISDE2381** (form dated 2016) | *Application and Report for Amateur Radio Operator Certificate and Call Sign* | The paper form behind the certificate application. Examiners send results of successful candidates online or to the Amateur Radio Service Centre (RIC-1, s. 5.2); ask your examiner whether they need this form. | [Form page](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/forms/ised-isde2381-application-and-report-amateur-radio-operator-certificate-and-call-sign) · [PDF](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE2381E.pdf) | [ISED-ISDE2381E.pdf](ISED-ISDE2381E.pdf) |
+| **ISED-ISDE2381E** (2016/06) | *Application and Report for Amateur Radio Operator Certificate and Call Sign*. One page: the request type (new, re-examination, Advanced, Morse code, address change, additional call sign, or reinstating a certificate), the applicant's details and call sign choices, and an "Examiner use only" part for exam scores. | Candidates and examiners on paper. The form dates from 2016 and still names Industry Canada and an older Amateur Radio Service Centre email address, so check ISED's [contact page](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us) for current details. Today examiners send results online or to the Centre (RIC-1, s. 5.2), and new amateurs apply online (see After you pass). | [Form page](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/forms/ised-isde2381-application-and-report-amateur-radio-operator-certificate-and-call-sign) · [PDF](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE2381E.pdf) | [ISED-ISDE2381E.pdf](ISED-ISDE2381E.pdf) |
 | **ISED-ISDE3841** (2022/01) | *Accredited Amateur Examiner Application Form* | People, clubs and schools applying to **become an accredited examiner**, or renewing. Not needed to take the exam. Examiners must hold Basic, Morse code (5 wpm) and Advanced, and be 18 or older (RIC-1, s. 3.2, 4.1, 4.4). | [Form page](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/forms/ised-isde3841-accredited-amateur-examiner-application-form) · [PDF](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE3841E.pdf) | [ISED-ISDE3841E.pdf](ISED-ISDE3841E.pdf) |
 
-**These are fillable Adobe forms.** They open properly only in Adobe Acrobat
-Reader (free). In a web browser or GitHub's preview they show a "Please
-wait…" or "requires Adobe Reader" message: download the file and open it in
-Acrobat Reader.
+**Why these PDFs look blank or say "Please wait…".** Both are dynamic
+*XFA* forms (Adobe LiveCycle Designer). The real form is stored as XML
+inside the file, and the only ordinary PDF page is a placeholder that says
+"Please wait… your PDF viewer may not be able to display this type of
+document". The files are also encrypted (no password to open, but with
+editing restrictions) and carry Adobe "reader extensions" that unlock
+fill-in and save in Acrobat Reader. So:
+
+- **Works:** Adobe Acrobat Reader on a computer (Windows or Mac), and
+  Firefox's built-in PDF viewer on a computer (XFA support since
+  Firefox 93).
+- **Shows only the placeholder:** Chrome, Edge and Safari's built-in
+  viewers, macOS Preview, most phone and tablet PDF apps, and GitHub's file
+  preview.
+
+Download the file first, then open it with Acrobat Reader or Firefox.
 
 | File | Bytes | SHA-256 (as downloaded from ISED, 2026-12-07) |
 |---|---|---|

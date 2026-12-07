@@ -27,6 +27,8 @@ describe('ISED forms beside the exam guide (docs/guides/forms)', () => {
     }
     expect(flat).toContain('not been produced in affiliation with');
     expect(flat).toMatch(/Adobe Acrobat Reader/);
+    expect(flat).toContain('Please wait');
+    expect(flat).toContain('Firefox');
   });
 
   it('the exam guide explains both forms and links the official PDFs', () => {

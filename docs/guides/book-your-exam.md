@@ -48,17 +48,20 @@ You don't need a form to book the exam: you contact an examiner, and after
 you pass you apply online. ISED lists two amateur forms:
 
 - **ISED-ISDE2381, Application and Report for Amateur Radio Operator
-  Certificate and Call Sign**: the paper form behind the certificate
-  application. Examiners send results online or to the Amateur Radio
-  Service Centre (RIC-1, s. 5.2), so ask your examiner whether they need
-  it. [Download from ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE2381E.pdf)
+  Certificate and Call Sign**: the paper version of the certificate
+  application, with a part for the examiner to record your scores. It
+  dates from 2016 and still names Industry Canada. Examiners now send
+  results online or to the Amateur Radio Service Centre (RIC-1, s. 5.2),
+  so ask your examiner whether they need it. [Download from ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE2381E.pdf)
 - **ISED-ISDE3841, Accredited Amateur Examiner Application Form**: for
   people, clubs and schools who want to **become examiners**. Examiners
   must hold Basic, Morse code and Advanced, and be 18 or older (RIC-1,
   s. 3.2). [Download from ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE3841E.pdf)
 
-Both are fillable Adobe forms: open them in Adobe Acrobat Reader, not in a
-web browser. Copies and a list of ISED's other amateur publications are in
+Both are dynamic Adobe (XFA) forms. If you see only "Please wait…",
+your viewer can't show them: download the file and open it in Adobe
+Acrobat Reader or Firefox on a computer. Chrome, Edge, Safari, Preview and
+most phone apps show only that placeholder. Copies and a list of ISED's other amateur publications are in
 this project's
 [forms folder](https://github.com/AiryPotter/canadian-amateur-radio-course/tree/main/docs/guides/forms).
 
