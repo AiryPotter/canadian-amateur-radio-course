@@ -140,6 +140,25 @@ issues: RBR-4 Issue 3 (July 2022), RIC-3 Issue 5 (March 2022), RIC-1 Issue 8
 - RIC-66 (district offices), issued 2018-08-30, page modified 2026-09-21.
   Linked only; no addresses or numbers are copied into this repository.
 
+## ISED amateur forms and publications (checked 2026-12-07)
+
+ISED's amateur *Publications* page (modified 2025-07-15) lists RIC-1
+(Issue 8), RIC-3 (Issue 5), RIC-9 (Issue 2, provisional), RBR-3 (Issue 1,
+September 2007), RBR-4 (Issue 3) and two forms:
+
+- **ISED-ISDE2381**, Application and Report for Amateur Radio Operator
+  Certificate and Call Sign. Form page modified 2010-05-16; PDF created
+  2016-06-29; 91,174 bytes; SHA-256 `a909ca61…a600`.
+- **ISED-ISDE3841** (2022/01), Accredited Amateur Examiner Application
+  Form. Form page modified 2022-03-21; 85,921 bytes; SHA-256 `a111ef2e…2a1f`.
+  RIC-1 s. 4.1: attach it, signed, when applying online for accreditation,
+  or send it to the ARSC; s. 4.4: also used for renewal. Examiners need
+  Basic, Morse code (5 wpm) and Advanced, and must be 18+ (s. 3.2).
+
+Both are XFA (Adobe LiveCycle/Designer) forms: they render only in Adobe
+Acrobat Reader. Their field text couldn't be extracted here, so the course
+describes them by title and by what RIC-1 says, nothing more.
+
 ## US identification rule for Canadian visitors (checked 2026-12-03)
 
 47 CFR 97.119(g): a station operating in the US under reciprocal authority

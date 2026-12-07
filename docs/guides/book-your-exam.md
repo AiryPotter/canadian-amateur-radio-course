@@ -3,7 +3,7 @@ id: book-your-exam
 title: How to take the exam
 order: 1
 summary: Start here. How the official exam works, the official ISED links to find an examiner and practise, and what to bring.
-checked: 2026-12-05
+checked: 2026-12-07
 sources:
   - label: ISED, Amateur radio operator certificate services (home page)
     url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en
@@ -19,6 +19,8 @@ sources:
     url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/frequently-asked-questions
   - label: ISED, Amateur Radio Service Centre (contact us)
     url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us
+  - label: ISED, Amateur radio publications (forms ISED-ISDE2381 and ISED-ISDE3841)
+    url: https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/publications
   - label: ISED, RIC-66, Addresses and Telephone Numbers of District Offices
     url: https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-66-addresses-and-telephone-numbers-district-offices
 ---
@@ -37,7 +39,28 @@ online**. ISED's own online exams are for practice only.
 | Read the exam rules examiners follow | [RIC-1, Guide for Examiners](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-1-guide-examiners-accredited-conduct-examinations-amateur-radio-operator-certificates) |
 | Ask ISED about exams or certificates | [Amateur Radio Service Centre](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/contact-us) |
 | Reach your local ISED district office | [RIC-66, district offices](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-66-addresses-and-telephone-numbers-district-offices) |
+| See ISED's amateur forms (ISED-ISDE2381, ISED-ISDE3841) | [Amateur radio publications](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/publications); see **ISED forms** below |
 | Apply for your certificate after you pass | [Amateurs and clubs](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/amateurs-and-clubs); see the **After you pass** guide |
+
+## ISED forms
+
+You don't need a form to book the exam: you contact an examiner, and after
+you pass you apply online. ISED lists two amateur forms:
+
+- **ISED-ISDE2381, Application and Report for Amateur Radio Operator
+  Certificate and Call Sign**: the paper form behind the certificate
+  application. Examiners send results online or to the Amateur Radio
+  Service Centre (RIC-1, s. 5.2), so ask your examiner whether they need
+  it. [Download from ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE2381E.pdf)
+- **ISED-ISDE3841, Accredited Amateur Examiner Application Form**: for
+  people, clubs and schools who want to **become examiners**. Examiners
+  must hold Basic, Morse code and Advanced, and be 18 or older (RIC-1,
+  s. 3.2). [Download from ISED](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/attachments/2022/ISED-ISDE3841E.pdf)
+
+Both are fillable Adobe forms: open them in Adobe Acrobat Reader, not in a
+web browser. Copies and a list of ISED's other amateur publications are in
+this project's
+[forms folder](https://github.com/AiryPotter/canadian-amateur-radio-course/tree/main/docs/guides/forms).
 
 ## The exam in brief
 

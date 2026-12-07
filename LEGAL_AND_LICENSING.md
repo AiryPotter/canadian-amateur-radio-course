@@ -82,6 +82,18 @@ the same terms as the question bank above, and they were not produced in
 affiliation with, or with the endorsement of, the Government of Canada.
 Titles, version, source and checksums: `public/reference/README.md`.
 
+## ISED forms
+
+`docs/guides/forms/` holds unaltered copies of two ISED forms,
+ISED-ISDE2381 (Application and Report for Amateur Radio Operator
+Certificate and Call Sign) and ISED-ISDE3841 (Accredited Amateur Examiner
+Application Form), for reference beside the exam guide. They are copies of
+official works published by the Government of Canada, reproduced for
+non-commercial use under the same terms as the question bank above, and
+they were not produced in affiliation with, or with the endorsement of, the
+Government of Canada. The guide tells readers to download current versions
+from ISED. Checksums and sources: `docs/guides/forms/README.md`.
+
 ## Release compliance checklist
 
 Run before every release. Result for **v1.0.0** (checked 2026-12-03):
